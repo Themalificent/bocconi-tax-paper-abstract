@@ -1,0 +1,63 @@
+7.5-12 band: poorest 9 29.4 richest 9 45.9 | dissimilarity 30.7
+5-12 band: poorest 9 31.0 richest 9 43.4 | dissimilarity 29.4
+above 7.5 band: poorest 9 28.1 richest 9 49.5 | dissimilarity 32.4
+all ITR-1 band: poorest 9 30.2 richest 9 44.0 | dissimilarity 30.4
+cost share poorest 9 54.7 richest 9 20.8
+cut 7 : pay/gain poorest 43.8 21.4 richest 18.0 39.1
+cut 10 : pay/gain poorest 59.2 32.1 richest 24.2 50.0
+cut 14 : pay/gain poorest 68.3 43.1 richest 31.7 56.9
+population share poorest 9 48.9 richest 9 28.5
+GSDP share 28.2 47.1
+state cost as % of GSDP: poorest 9 0.261 richest 9 0.059
+SASCI 2025-26: aligned share of non-formula 74.31 of FC share 74.28
+2020-21 non-formula: aligned share 100.0 | excl. Manipur 100.0 | time-varying alignment: money 92.4 FC share 58.5
+2021-22 non-formula: aligned share 100.0 | excl. Manipur 100.0 | time-varying alignment: money 100.0 FC share 54.4
+2022-23 non-formula: aligned share 76.0 | excl. Manipur 75.6 | time-varying alignment: money 56.6 FC share 50.7
+2023-24 non-formula: aligned share 70.5 | excl. Manipur 70.1 | time-varying alignment: money 58.0 FC share 46.2
+2024-25 non-formula: aligned share 75.1 | excl. Manipur 74.8 | time-varying alignment: money 75.1 FC share 74.3
+2025-26 non-formula: aligned share 74.3 | excl. Manipur 74.1 | time-varying alignment: money 74.3 FC share 74.3
+            state  al26   nonf   fc      k
+      West Bengal     0    0.0  7.5    0.0
+        Jharkhand     0  136.5  3.3   41.3
+            Bihar     1  675.0 10.1   67.1
+    Uttar Pradesh     1 1591.6 17.9   88.7
+          Haryana     1  100.0  1.1   91.5
+           Odisha     1  480.3  4.5  106.1
+        Karnataka     0  800.2  3.6  219.4
+   Andhra Pradesh     1 1595.9  4.0  394.3
+          Manipur     1  332.0  0.7  463.7
+      Uttarakhand     1  557.5  1.1  498.7
+Arunachal Pradesh     1  888.4  1.8  505.7
+        Telangana     0 1248.0  2.1  593.7
+           Kerala     0 1270.4  1.9  660.0
+   Madhya Pradesh     1 5280.8  7.8  672.7
+      Maharashtra     1 4601.5  6.3  728.4
+        Rajasthan     1 4509.5  6.0  748.3
+          Gujarat     1 2648.1  3.5  761.4
+     Chhattisgarh     1 2650.3  3.4  777.9
+           Punjab     0 1561.9  1.8  864.4
+       Tamil Nadu     0 4258.5  4.1 1044.0
+         Nagaland     1  662.0  0.6 1163.4
+            Assam     1 3847.3  3.1 1230.0
+        Meghalaya     1 1152.0  0.8 1502.0
+ Himachal Pradesh     0 1670.0  0.8 2012.0
+           Sikkim     1  782.5  0.4 2016.8
+          Tripura     1 1453.2  0.7 2052.6
+          Mizoram     0 1294.3  0.5 2588.5
+              Goa     1 1599.0  0.4 4142.5
+year       2021-22  2022-23  2023-24  2024-25  2025-26
+grp                                                   
+aligned19    0.687    0.705    0.738    0.808    0.853
+other6       0.752    0.875    0.768    0.863    0.905
+three        0.967    0.898    0.550    0.000    0.187
+          central_share_released_lakh                                     central_share_approved_lakh                                    
+year                          2021-22  2022-23  2023-24  2024-25  2025-26                     2021-22  2022-23  2023-24  2024-25  2025-26
+grp                                                                                                                                      
+aligned19                     17599.0  23034.0  24819.0  28508.0  30044.0                     25611.0  32692.0  33613.0  35267.0  35214.0
+other6                         2887.0   4458.0   3944.0   4352.0   4964.0                      3839.0   5097.0   5139.0   5045.0   5485.0
+three                          3134.0   3807.0   2329.0      0.0    813.0                      3241.0   4239.0   4238.0   4328.0   4354.0
+year       2021-22  2022-23  2023-24  2024-25  2025-26
+grp                                                   
+aligned19    0.679    0.773    0.724    0.785    0.805
+other6       0.753    0.813    0.745    0.844    0.860
+three        0.947    0.788    0.490    0.000    0.134

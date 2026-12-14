@@ -1,0 +1,249 @@
+{{Short description|Leader of the executive branch of Government of Telangana}}
+{{Use Indian English|date=October 2026}}
+{{Use dmy dates|date=October 2026}}
+{{Infobox official post
+| post = Chief Minister
+| body = Telangana
+| insignia = Emblem of Telangana.svg
+| insignia_size = 125px
+| insignia_caption = [[Emblem of Telangana]]
+| native_name = {{lang|te-Latn|Telaṅgāṇa Mukhya Mantrī}}
+| flag = Flag of India.svg
+| flag_size = 100px
+| flag_caption = [[Flag of India]]
+| flag_border = yes
+| image = Portrait of Telangana CM Revanth Reddy.png
+| image_size = 200px
+| abbreviation = CMoTelangana
+| department = {{ubl|[[Chief Minister (India)|Chief Minister's Office]]|[[Government of Telangana]]}}
+| style = [[The Honourable]]
+| status = [[Head of government]]
+| type = Leader of the Executive
+| reports_to = [[Governor of Telangana]]<br />[[Telangana Legislature]]
+| appointer = [[Governor of Telangana]]
+| appointer_qualified = by [[Political convention|convention]] based on appointees ability to command [[confidence]] in the Legislative Assembly
+| member_of = *[[Telangana Legislature|State Legislature]]
+*[[Telangana Council of Ministers|State Cabinet]]
+| seat = [[Telangana Secretariat|Dr. B. R. Ambedkar State Secretariat]], [[Hyderabad]]
+| residence = [[Praja Bhavan|Praja Bhavan, Hyderabad]]
+| term_length = Five years and subject to no [[term limit]]
+| term_length_qualified = at the confidence of the Legislative Assembly
+| inaugural = [[K. Chandrashekar Rao]]
+| formation = {{start date and age|df=yes|2014|06|02}}
+| deputy = [[List of deputy chief ministers of Telangana|Deputy Chief Minister of Telangana]]
+| salary = {{INRconvert|4|m}}
+| website = [https://cm.telangana.gov.in/ Official website]
+| incumbent = [[Anumula Revanth Reddy]]
+| incumbent_since = 7 December 2023
+| precursor = [[Chief Minister of Andhra Pradesh]]
+| nominator = MLAs of the majority party or alliance
+}}
+
+The '''Chief Minister of Telangana''' is the [[head of government]] of the Indian state of [[Telangana]]. As per the [[Constitution of India]], the [[governor of Telangana]] is the state's ''[[de jure]]'' head, but ''[[de facto]]'' executive authority rests with the chief minister, a template applicable to all other Indian states. Following elections to the [[Telangana Legislative Assembly]], the governor usually invites the political party (or a coalition of political parties) with a majority of assembly seats to form the government in the state. The governor appoints the chief minister, whose [[Cabinet (government)|council of ministers]] is [[Cabinet collective responsibility|collectively responsible]] to the assembly. Given that they have the confidence of the assembly, the chief minister's term is for five years, renewable, and is subject to no [[term limit]]s.<ref>{{cite book|author=Durga Das Basu|author-link=Durga Das Basu|title=Introduction to the Constitution of India|year=1960|edition=20|pages=241-245|publisher=[[LexisNexis|LexisNexis Butterworths Wadhwa]]|isbn=978-81-8038-559-9|quote=Although the text talks about Indian state governments in general, it applies for the specific case of Telangana as well.}}</ref> Usually, the chief minister also serves as the leader of the house in the legislative assembly.<ref>{{cite web|url=https://apuat21.cgg.gov.in/web/legislative-assembly/leader-of-the-house|title=Leader of the House|work=[[Andhra Pradesh Legislative Assembly]]|access-date=1 June 2025}}</ref>
+
+Following the enactment of the [[Andhra Pradesh Reorganisation Act, 2014]], the state of Telangana was officially formed on 2 June 2014.<ref>{{cite web|title=A mixed bag|url=https://frontline.thehindu.com/politics/a-mixed-bag/article7298203.ece|last=Shankar|first=Kunal|date=26 June 2015|work=[[Frontline (magazine)|Frontline]]|url-status=live|archive-url=https://web.archive.org/web/20200202101735/https://frontline.thehindu.com/politics/a-mixed-bag/article7298203.ece|archive-date=2 February 2020|access-date=2 February 2020}}</ref> Following the [[2014 Telangana Legislative Assembly election|2014 assembly elections]], [[Kalvakuntla Chandrashekar Rao]] of the [[Telangana Rashtra Samithi]], was elected as the first chief minister of Telangana.<ref>{{cite news|author1=Amarnath K Menon |title=Telangana is born, KCR to take oath as its first CM |url=https://www.indiatoday.in/india/story/telangana-braces-to-celebrate-its-birthday-celebrations-kcr-195289-2014-06-01 |access-date=14 July 2014 |work=[[India Today]] |date=1 June 2014 |location=Hyderabad |url-status=live |archive-url=https://web.archive.org/web/20141111151025/https://indiatoday.intoday.in/story/telangana-braces-to-celebrate-its-birthday-celebrations-kcr/1/364724.html |archive-date=11 November 2014 }}</ref> He was re-elected to a second term in office after the elections in [[2018 Telangana Legislative Assembly election|2018]]. The [[List of current Indian chief ministers|incumbent]] chief minister is [[Revanth Reddy]] of the [[Indian National Congress]] since 7 December 2023.
+
+==Predecessors==
+{{see|List of chief ministers of Hyderabad State|List of chief ministers of Andhra Pradesh}}
+
+== Chief Ministers of Telangana ==
+
+{| class="wikitable sortable" style="text-align:center; border:1px #aaf solid;"
+! rowspan="2"| #
+! rowspan="2" class="unsortable"| Portrait
+! rowspan="2"| Name
+! rowspan="2"| Constituency
+! rowspan="2"| Election
+! colspan="3"| Tenure in office
+! rowspan="2" colspan="2"| Party
+! rowspan="2"| Ministry
+! rowspan="2" | Appointer<br/>(Governor)
+|- 
+! From
+! To
+! Time in office
+|-
+! rowspan="2"| 1
+| rowspan="2"| [[File:Kalvakuntla Chandrashekar Rao.png|70px]]
+| rowspan="2"| [[K. Chandrashekar Rao]]<br />{{small|(born 1954)}}
+| rowspan="2"| [[Gajwel Assembly constituency|Gajwel]]
+| [[2014 Andhra Pradesh Legislative Assembly election|2014]]
+| rowspan="2"| 2 June 2014
+| rowspan="2"| 6 December 2023
+| rowspan="2"| {{ayd|2 Jun 2014|6 Dec 2023}}
+| rowspan="2" bgcolor="{{party color|Bharat Rashtra Samithi}}"|
+| rowspan="2" style="width:8em"| [[Bharat Rashtra Samithi]]
+| [[First K. Chandrashekar Rao ministry|Rao I]]
+| rowspan="2"| [[E. S. L. Narasimhan]]
+|-
+| [[2018 Telangana Legislative Assembly election|2018]]
+| [[Second K. Chandrashekar Rao ministry|Rao II]]
+|-
+! 2
+| [[File:Portrait of Telangana CM Revanth Reddy.png|70px]]
+| [[Revanth Reddy]]<br />{{small|(born 1969)}}
+| [[Kodangal Assembly constituency|Kodangal]]
+| [[2023 Telangana Legislative Assembly election|2023]]
+| 7 December 2023
+| Incumbent
+| {{ayd|7 Dec 2023}}
+| bgcolor="{{party color|Indian National Congress}}"|
+| [[Indian National Congress]]
+| [[Revanth Reddy ministry|Reddy]]
+| [[Tamilisai Soundararajan]]
+|-
+|}
+
+;Timeline
+
+{{#tag:timeline
+|ImageSize = width:1050 height:auto barincrement:15
+PlotArea  = top:10 bottom:50 right:200 left:20
+AlignBars = late
+
+Colors = 
+ id:brs    value:rgb(0.97254,0.28628,0.58823) legend:BRS
+ id:inc    value:rgb(0.09804,0.66667,0.92941) legend:INC
+ id:vacant value:black legend:Vacant
+ id:gray1  value:gray(0.8)
+ id:gray2  value:gray(0.9)
+
+Define $today = {{#time:d/m/Y}}
+
+DateFormat = dd/mm/yyyy
+Period     = from:02/06/2014 till:$today
+TimeAxis   = orientation:horizontal
+ScaleMinor = gridcolor:gray2 unit:year increment:1 start:2015
+ScaleMajor = gridcolor:gray1 unit:year increment:5 start:2015
+
+Legend = columns:4 left:150 top:24 columnwidth:150
+
+TextData =
+ pos:(20,27) textcolor:black fontsize:M
+ text: Political Party
+
+BarData =
+
+ bar:Vaccant
+ bar:Chandrashekar
+ bar:Revanth
+
+PlotData =
+ width:5 align:left fontsize:S shift:(5,-4) anchor:till
+
+ bar:Chandrashekar
+ from:02/06/2014 till:06/12/2023 color:brs text:"[[K. Chandrashekar Rao]]" fontsize:10
+ bar:Revanth
+ from:06/12/2023 till:$today color:inc text:"[[A. Revanth Reddy]]" fontsize:10
+
+}}
+
+==Statistics==
+{|class="wikitable sortable" style="text-align:center"
+|+By term length
+!No.
+!Name
+!colspan="2"|Party
+!Length of term
+|-
+!1
+|[[K. Chandrashekar Rao]]
+|[[Bharat Rashtra Samithi]]
+|{{party color cell|Bharat Rashtra Samithi}}
+|9 years, 6 months 4 days
+|-
+!2
+|'''[[Anumula Revanth Reddy]]'''
+|'''[[Indian National Congress]]'''
+|{{party color cell|Indian National Congress}}
+|'''{{age in years and days|2023|12|07}}'''
+|}
+
+;Parties by total duration (in days)
+{{#invoke:Chart|bar chart
+|float       = center
+|width       = 800
+|height      = 300
+|stack       = 1
+|group 1     = {{formatnum:{{formatnum:{{#expr:{{age in days|2014|06|02|2023|12|06}}}}}}|R}}:0
+|group 2     = 0:{{formatnum:{{formatnum:{{#expr:{{age in days|2023|12|07}}}}}}|R}}
+|colors      = #F84996:#19AAED
+|group names = [[Bharat Rashtra Samithi|BRS]]:[[Indian National Congress|INC]]
+|x legends   = BRS:INC
+}}
+
+{{#tag:timeline
+|Define $width = 1000
+Define $warning = 845 # $width – 155
+Define $height  = 450 # 13x20 + 160
+
+Define $start = 1954
+Define $end   = 2030
+Define $now   = {{CURRENTYEAR}}
+
+ImageSize = width:$width height:$height
+PlotArea  = right:10 left:19 bottom:80 top:60
+Period    = from:$start till:$end
+TimeAxis  = orientation:horizontal
+Legend = columns:4 left:150 top:24 columnwidth:150
+
+Colors =
+ id:bg value:white
+ id:lightline value:rgb(0.9, 0.9, 0.9)
+ id:lighttext value:rgb(0.5, 0.5, 0.5)
+ id:LIFESPAN  value:rgb(0.88, 0.90, 0.70) Legend: LIFESPAN
+
+ id:CM_BRS    value:rgb(0.97254,0.28628,0.58823) Legend: BRS
+ id:CM_INC    value:rgb(0.09804,0.66667,0.92941) Legend:INC
+
+ id:NAME      value:rgb(0.15, 0.13, 0.05)
+ id:TODAY     value:green
+
+BackgroundColors = canvas:bg
+ScaleMinor = gridcolor:lightline unit:year increment:1 start:$start
+ScaleMajor = gridcolor:lighttext unit:year increment:10 start:1954
+
+Define $dy = -5 # shift text to button side of bar
+
+LineData =
+ at:$now color:TODAY width:0.1
+
+PlotData=
+
+ bar:1 width:20
+ color:LIFESPAN align:center fontsize:M
+ from:1954.1301 till:2014.4178 shift:(-10,$dy) textcolor:NAME text:[[K. Chandrashekar Rao]]
+ color:CM_BRS
+ from:2014.4178 till:2023.9329
+ color:LIFESPAN
+ from:2023.9329 till:$now
+
+ bar:2 width:20
+ color:LIFESPAN align:center fontsize:M
+ from:1969.8534 till:2023.9329 shift:(-10,$dy) textcolor:NAME text:[[A. Revanth Reddy]]
+ color:CM_INC
+ from:2023.9329 till:$now
+ color:LIFESPAN
+ from:$now till:$now
+
+TextData =
+ pos:(320,$height)
+ fontsize:L
+ textcolor:black
+ text:"Lifespan of each chief minister of Telangana"
+}}
+
+
+==References==
+{{reflist}}
+
+== External links ==
+{{commons category|Chief ministers of Telangana}}
+* [https://www.telangana.gov.in//  Official Website of the Office of the Chief Minister]
+
+{{Current Indian chief ministers}}
+{{Telangana}}
+
+[[Category:Lists of chief ministers of Indian states|Telangana]]
+[[Category:Chief ministers of Telangana|*]]
+[[Category:Lists of people from Telangana|Chief ministers]]

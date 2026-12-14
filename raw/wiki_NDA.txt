@@ -1,0 +1,2393 @@
+{{Short description|Indian political alliance led by the BJP}}
+{{for|other organizations of the same name}}
+{{pp-semi-indef|small=yes}}
+{{More citations needed|talk=Tables lack citations|date=May 2026}}
+{{Use dmy dates|date=February 2023}}
+{{Use Indian English|date=September 2023}}
+{{Infobox Indian political party
+| name              = National Democratic Alliance
+| abbreviation      = NDA
+| logo              = [[File:National Democratic Alliance.svg|240px]]
+| flag              =
+| founder           = {{ubl|[[Atal Bihari Vajpayee]]|[[Lal Krishna Advani]]|[[Pramod Mahajan]]}}
+| colorcode         = {{party colour|Bharatiya Janata Party}}
+| chairperson          = [[Amit Shah]]
+| loksabha_leader   = [[Narendra Modi]]<br />([[Prime Minister of India|Prime Minister]])
+| rajyasabha_leader = [[J. P. Nadda]] 
+| national_convener =
+| foundation        = {{start date and age|1998|05|15|df=yes}}
+| ideology          = {{Plainlist|class=nowrap|
+* [[National conservatism]]<ref>{{Cite web |last=Ranjan |first=Prabhash |date=2020-09-24 |title=Narendra Modi's Nationalist-Populism in India and International Law |url=https://www.ejiltalk.org/narendra-modis-nationalist-populism-in-india-and-international-law/ |access-date=2024-08-27 |website=EJIL: Talk! |language=English}}</ref>
+* [[Right-wing populism]]<ref>{{Cite web |last=Pal |first=Amitabh |date=2022-08-11 |title=India at 75: How Modi's Rightwing Populism Threatens Democracy |url=https://progressive.org/latest/modi-rightwing-populism-india-75-pal-081122/ |access-date=2024-08-27 |website=Progressive.org |language=en-us}}</ref>
+* [[Hindutva]] (factions)<ref name="Angana.p">
+* {{Cite book|last1=Chatterji|first1=Angana P.|url=https://books.google.com/books?id=zcObDwAAQBAJ&q=BJP%27s+Hindutva+ideology|title=Majoritarian State: How Hindu Nationalism Is Changing India|last2=Hansen|first2=Thomas Blom|last3=Jaffrelot|first3=Christophe|date=2019|publisher=[[Oxford University Press]]|isbn=978-0-19-007817-1|pages=100–130|author-link=Angana P. Chatterji|author-link2=Thomas Blom Hansen|author-link3=Christophe Jaffrelot|access-date=8 November 2020|archive-url=https://web.archive.org/web/20230414061226/https://books.google.com/books?id=zcObDwAAQBAJ&q=BJP%27s+Hindutva+ideology|archive-date=14 April 2023|url-status=live}}
+* [[Christophe Jaffrelot|Jaffrelot, Christophe]], and Cynthia Schoch. "Conclusion to Part I." In Modi's India: Hindu Nationalism and the Rise of Ethnic Democracy, 148–54. [[Princeton University Press]], 2021. {{doi|10.2307/j.ctv1dc9jzx.12}}.
+* {{cite book|title=Ideology and Identity: The Changing Party Systems of India|last1=Chhibber|first1=Pradeep. K.|last2=Verma|first2=Rahul |isbn=978-0-19-062390-6|lccn=2018001733|url=https://books.google.com/books?id=nJRqDwAAQBAJ|year=2018|publisher=[[Oxford University Press]]|access-date=2 May 2022|archive-date=14 April 2023|archive-url=https://web.archive.org/web/20230414061225/https://books.google.com/books?id=nJRqDwAAQBAJ|url-status=live}}
+* Henrik Berglund. "Religion and Nationalism: Politics of BJP." [[Economic and Political Weekly]] 39, no. 10 (2004): 1064–70. {{JSTOR|4414737}}.
+* Chhibber, Pradeep K. "State Policy, Party Politics, and the Rise of the BJP." In Democracy without Associations: Transformation of the Party System and Social Cleavages in India, 159–76. [[University of Michigan Press]], 1999. {{JSTOR|10.3998/mpub.23136.12}}.</ref>
+}}
+| position          = [[Right-wing politics|Right-wing]]<ref>{{Cite web |title=About Topic |url=https://www.thehindu.com/topic/bharatiya-janata-party/ |website=[[The Hindu]] |access-date=25 December 2022 |archive-date=23 September 2023 |archive-url=https://web.archive.org/web/20230923191420/https://www.thehindu.com/topic/bharatiya-janata-party/ |url-status=live }}</ref>{{efn|Members consists of [[Centre-left politics|centre-left]]<ref name="auto1">{{Britannica|861166 |title=National Democratic Alliance (NDA) }}</ref> to [[Far-right politics|far-right]]<ref name="Davies">{{Cite book |last1=Davies |first1=Peter |url=https://books.google.com/books?id=1-iXGKN1AK4C&q=%22Bharatiya+Janata+Party%22%22far-right%22 |title=The Routledge Companion to Fascism and the Far Right |last2=Lynch |first2=Derek |date=16 August 2005 |publisher=Routledge |isbn=978-1-134-60952-9 |pages=103 |language=en}}</ref> parties.}}
+| loksabha_seats    = {{Composition bar|319|543|hex={{party colour|National Democratic Alliance}}}}
+| rajyasabha_seats  = {{Composition bar|152|245|hex={{party colour|National Democratic Alliance}}}}
+| state2_seats_name  = [[State Legislative Assembly (India)|State Legislative Assemblies]]
+| state2_seats       = {{Composition bar|2534|4126|hex={{party colour|National Democratic Alliance}}}}
+| state_seats_name = [[State Legislative Council (India)|State Legislative Councils]]
+| state_seats      = {{Composition bar|245|426|hex={{party colour|National Democratic Alliance}}}}
+| no_states         = {{Composition bar|22|31|hex={{party colour|National Democratic Alliance}}}}
+|eci=| alliance          = [[List of National Democratic Alliance members|45 parties]]
+* [[North-East Democratic Alliance|NEDA]] ([[Northeast India]])<ref>{{Cite news|date=13 March 2019|title=BJP seals alliances in Northeast, aims 22 LS seats|work=The Hindu Business Line|url=https://www.thehindubusinessline.com/news/national/bjp-seals-alliances-in-northeast-aims-22-ls-seats/article26519732.ece |url-status=live|access-date=17 March 2020|archive-url=https://web.archive.org/web/20200317165853/https://www.thehindubusinessline.com/news/national/bjp-seals-alliances-in-northeast-aims-22-ls-seats/article26519732.ece|archive-date=17 March 2020}}</ref>
+* [[Kutami]] ([[Andhra Pradesh]])
+* [[Meghalaya Democratic Alliance (2018–present)|MDA]] ([[Meghalaya]])
+* [[Maha Yuti|MY]] ([[Maharashtra]])<ref>{{cite web |author1=India Today Video Desk |title=Our alliance is not going to break: Eknath Shinde dismisses rift rumours |url=https://www.indiatoday.in/india/video/our-alliance-is-not-going-to-break-eknath-shinde-dismisses-rift-rumours-2687879-2025-03-02 |website=[[India Today]] |access-date=27 March 2025 |date=2 March 2025}}</ref> 
+* [[AIADMK-led Alliance|AIADMK+]] ([[Tamil Nadu]])                             
+* [[People's Democratic Alliance (Nagaland)|PDA]] ([[Nagaland]])
+}}
+
+{{Bharatiya Janata Party sidebar}}
+The '''National Democratic Alliance''' ('''NDA''') is an Indian [[Political group|multi-party political alliance]], led by the country's biggest political party, the [[Bharatiya Janata Party]] (BJP).<ref name="Right">{{Cite web |date=29 March 2021 |title=Radical shifts: The changing trajectory of politics in West Bengal |url=https://english.mathrubhumi.com/features/politics/radical-shifts-the-changing-trajectory-of-politics-in-west-bengal-1.5554242 |access-date=27 April 2021 |archive-date=15 June 2021 |archive-url=https://web.archive.org/web/20210615003650/https://english.mathrubhumi.com/features/politics/radical-shifts-the-changing-trajectory-of-politics-in-west-bengal-1.5554242 |url-status=dead }}</ref> It was founded on 15 May 1998.<ref>{{Cite web |date=2023-05-29 |title=25 years of NDA: How BJP has made the alliance redundant |url=https://indianexpress.com/article/political-pulse/nda-bjp-vajpayee-modi-amit-shah-8635257/ |access-date=2024-06-10 |website=The Indian Express |language=en}}</ref> It currently has a majority in both the [[Rajya Sabha]] and the [[Lok Sabha]], and controls the [[Government of India]] as well as the governments of 20 out of 28 [[states and union territories of India|Indian states]] and 2 out of 3 [[Union territory|Union territories]] with legislative assemblies.
+
+Its first chairman was then [[Prime Minister of India]], [[Atal Bihari Vajpayee]], who served from 1998 until 2004.  [[L. K. Advani]], the former [[Deputy Prime Minister of India|Deputy Prime Minister]], took over as chairman in 2004 and served until 2014. [[Amit Shah]], the current [[Minister of Home Affairs (India)|Minister of Home Affairs]], has been the chairman since 2014.
+
+The NDA controlled a majority in the Indian Parliament from 1998 to 2004. The alliance returned to power in the [[2014 Indian general election|2014 general elections]] with a combined vote share of 38.5%.<ref>{{Cite news |date=19 May 2014 |title=BJP's 31% lowest vote share of any party to win majority |work=[[The Times of India]] |url=http://timesofindia.indiatimes.com/news/BJPs-31-lowest-vote-share-of-any-party-to-win-majority/articleshow/35315930.cms |url-status=live |access-date=20 April 2015 |archive-url=https://web.archive.org/web/20180614162200/https://timesofindia.indiatimes.com/news/BJPs-31-lowest-vote-share-of-any-party-to-win-majority/articleshow/35315930.cms |archive-date=14 June 2018}}</ref> BJP leader, [[Narendra Modi]], was sworn in as Prime Minister of India on 26 May 2014, his party having won 282 of the 520 seats in the lower house. In the [[2019 Indian general election|2019 general election]], the alliance further increased its tally to 353 seats with a combined vote share of 45.43%.<ref>{{Cite news |last=Ramani |first=Srinivasan |date=23 May 2019 |title=Analysis: Highest-ever national vote share for the BJP |work=The Hindu |url=https://www.thehindu.com/elections/lok-sabha-2019/analysis-highest-ever-national-vote-share-for-the-bjp/article62003609.ece |via=www.thehindu.com |access-date=22 December 2019 |archive-date=11 November 2021 |url-access=limited |archive-url=https://web.archive.org/web/20211111071449/https://www.thehindu.com/elections/lok-sabha-2019/analysis-highest-ever-national-vote-share-for-the-bjp/article27218550.ece |url-status=live }}</ref> The alliance lost 60 seats in the [[2024 Indian general election|2024 general election]], but retained sufficient seats to form a coalition government. On 7 June 2024, Modi confirmed the support of 293 MPs to President [[Droupadi Murmu]]; he was then asked by her to form a government.<ref>{{cite web|url=https://www.indiatoday.in/india/story/president-droupadi-murmu-invites-pm-narendra-modi-form-nda-government-2550435-2024-06-07|title=President invites Narendra Modi to form government, oath ceremony on June 9|date=7 June 2024 }}</ref> This marked Modi's third term as Prime Minister and his first time heading a [[coalition government]],<ref>{{cite web|url=https://www.msn.com/en-in/news/India/president-appoints-narendra-modi-as-pm-designate-oath-on-sunday-evening/ar-BB1nOO8x|title=President appoints Narendra Modi as PM-designate; oath on Sunday evening|website=[[MSN]] }}</ref> with the [[Telugu Desam Party]] of [[Andhra Pradesh]] and [[Janata Dal (United)]] of [[Bihar]] emerging as two main allies.<ref>{{Cite news |last=Ellis-Petersen |first=Hannah |date=2024-06-05 |title=Narendra Modi wins backing of allies to form Indian government |url=https://www.theguardian.com/world/article/2024/jun/05/narendra-modi-wins-backing-of-allies-to-form-indian-government |access-date=2024-06-05 |work=The Guardian |language=en-GB |issn=0261-3077 |archive-date=6 June 2024 |archive-url=https://web.archive.org/web/20240606000854/https://www.theguardian.com/world/article/2024/jun/05/narendra-modi-wins-backing-of-allies-to-form-indian-government |url-status=live }}</ref><ref>{{Cite web |last=Sinha |first=Shishir |date=2024-06-05 |title=NDA elects Modi as leader, President dissolves Lok Sabha |url=https://www.thehindubusinessline.com/news/elections/nda-elects-modi-as-leader-president-dissolves-lok-sabha/article68255830.ece |access-date=2024-06-06 |website=BusinessLine |language=en |archive-date=5 June 2024 |archive-url=https://web.archive.org/web/20240605153429/https://www.thehindubusinessline.com/news/elections/nda-elects-modi-as-leader-president-dissolves-lok-sabha/article68255830.ece |url-status=live }}</ref><ref>{{Cite news |date=2024-06-06 |title=From 'CEO CM' to kingmaker: You can't write off N. Chandrababu Naidu |url=https://economictimes.indiatimes.com/news/elections/lok-sabha/india/from-ceo-cm-to-kingmaker-you-cant-write-off-n-chandrababu-naidu/articleshow/110772110.cms?from=mdr |access-date=2024-06-07 |work=The Economic Times |issn=0013-0389 |archive-date=7 June 2024 |archive-url=https://web.archive.org/web/20240607154946/https://economictimes.indiatimes.com/news/elections/lok-sabha/india/from-ceo-cm-to-kingmaker-you-cant-write-off-n-chandrababu-naidu/articleshow/110772110.cms?from=mdr |url-status=live }}</ref>
+
+== History ==
+[[File:Atal Bihari Vajpayee (crop 2).jpg|thumb|upright|Atal Bihari Vajpayee, first Prime Minister from NDA]]
+[[File:Official Photograph of Prime Minister Narendra Modi Portrait.png|thumb|upright|Narendra Modi, second and current Prime Minister from NDA]]
+The NDA was formed in May 1998 as a coalition to contest the [[1998 Indian general election|general elections]].<ref>{{Cite web |title=Bharatiya Janata Party |url=https://www.bjp.org/historyoftheparty |archive-url=https://web.archive.org/web/20260805063709/https://www.bjp.org/historyoftheparty |archive-date=2026-08-05 |access-date=2026-12-07 |website=Bharatiya Janata Party |language=en}}</ref> The main aim of the NDA was to form an anti-[[Indian National Congress]] coalition. It was led by the [[Bharatiya Janata Party|BJP]], and included several regional parties, including the [[Samata Party]] and the [[All India Anna Dravida Munnetra Kazhagam|AIADMK]], as well as [[Shiv Sena (1966–2022)|Shiv Sena]], but Shiv Sena broke away from the alliance in 2019 to join the [[Maha Vikas Aghadi]] with [[Indian National Congress|Congress]] and the [[Nationalist Congress Party|NCP]]. [[Samata Party]] also broke away from the alliance in 2003 after formation of [[Janata Dal (United)|Janta Dal (United)]]. The Shiv Sena was the only member which shared the [[Hindutva]] ideology of the BJP.<ref name="WSWS">{{Cite web |author=Keith Jones |date=9 October 1999 |title=Hindu chauvinist-led coalition to form India's next government |url=http://www.wsws.org/en/articles/1999/10/bjp-o09.html |url-status=live |archive-url=https://web.archive.org/web/20131024151608/http://www.wsws.org/en/articles/1999/10/bjp-o09.html |archive-date=24 October 2013 |access-date=27 September 2013 |publisher=World Socialist Web Site}}</ref><ref>{{Cite book |last=Sen |first=Amartya |title=The Argumentative Indian |publisher=Penguin |year=2005 |page=254}}</ref>
+
+After the election, it was able to muster a slim majority with outside support from the [[Telugu Desam Party]], allowing [[Atal Bihari Vajpayee]] to return as prime minister.<ref>{{Cite web |title=Rediff on the NeT: TDP helps Vajpayee wins confidence vote. BJP alliance with TDP for a short time for the domestic actionable need 2010 reflected with mass protest against TDP |url=http://www.rediff.com/news/1998/mar/28bjp.html |url-status=live |archive-url=https://web.archive.org/web/20180622192813/http://www.rediff.com/news/1998/mar/28bjp.html |archive-date=22 June 2018 |access-date=4 January 2011 |website=Rediff.com}}</ref>
+
+The government collapsed within a year because [[J. Jayalalithaa]]'s AIADMK withdrew its support. After the entry of a few more regional parties, the NDA proceeded to win the [[1999 Indian general election|1999 elections]] with a larger majority. Vajpayee became Prime Minister for a third time, and this time served a full five-year term.<ref name="Sen 2005">{{Cite book |last=Sen |first=Amartya |title=The Argumentative Indian |publisher=Penguin |year=2005}}</ref>
+
+The NDA then called [[2004 Indian general election|elections in early 2004]], six months ahead of schedule. Its campaign was based around the slogan of "India Shining" which attempted to depict the NDA government as responsible for a rapid economic transformation of the country.<ref>{{Cite web |others=Visit Year 2004 |title=Bharatiya Janata Party |url=https://www.bjp.org/historyoftheparty |archive-url=https://web.archive.org/web/20260805063709/https://www.bjp.org/historyoftheparty |archive-date=2026-08-05 |access-date=2026-12-07 |website=Bharatiya Janata Party |language=en}}</ref> However, the NDA suffered a defeat, winning only a 186 seats in the lower house, the Lok Sabha, compared to 222 of the [[United Progressive Alliance]] led by the [[Indian National Congress|Congress]]. [[Manmohan Singh]] thus succeeded Vajpayee as prime minister, serving for ten years 2004–14. Commentators have argued that the NDA's defeat was due to a failure to reach out to the rural masses.<ref name="Ramesh">{{Cite news |last=Ramesh |first=Randeep |date=14 May 2004 |title=News World news Shock defeat for India's Hindu nationalists |work=The Guardian |url=https://www.theguardian.com/world/2004/may/14/india.randeepramesh |url-status=live |access-date=10 December 2013 |archive-url=https://web.archive.org/web/20180612144006/https://www.theguardian.com/world/2004/may/14/india.randeepramesh |archive-date=12 June 2018}}</ref><ref name="Editorial">{{Cite news |date=14 May 2004 |title=The Meaning of Verdict 2004 |work=[[The Hindu]] |url=http://www.hindu.com/2004/05/14/stories/2004051406131000.htm |url-status=dead |access-date=10 December 2013 |archive-url=https://web.archive.org/web/20111130175702/http://www.hindu.com/2004/05/14/stories/2004051406131000.htm |archive-date=30 November 2011}}</ref> The political situation, however, changed again with the rise of NDA-aligned Gujarati Chief Minister, [[Narendra Modi]], who went on to become India's Prime Minister following the NDA's success in the election of 2014.
+
+== Structure ==
+{{Main|List of National Democratic Alliance members}}
+                
+The National Democratic Alliance does not have a formal governing structure such as an [[Board of directors|executive board]] or [[politburo]]. It has been up to the leaders of the individual parties to make decisions on issues such as sharing of seats in elections, allocation of ministries and other issues that arise in parliament or more broadly. Given the varied ideologies among the parties, there have been many cases of disagreement and split voting amongst the allies making up the Alliance.
+
+Owing to ill health, [[George Fernandes]], who was the NDA convener until 2008, was discharged of his responsibility and replaced by [[Sharad Yadav]], the then national president of the [[Janata Dal (United)|JD(U)]] political party. On 16 June 2013, the JD(U) left the coalition and Sharad Yadav resigned from the role of the NDA convener. Then the [[List of Chief Ministers of Andhra Pradesh|Chief Minister]] of [[Andhra Pradesh]] [[N. Chandrababu Naidu]] was made the NDA convener.<ref>{{Cite news |date=16 June 2013 |title=Live: It was time to remove Cong from Centre, not to break ties, says Rajnath |work=IBN Live |url=http://ibnlive.in.com/news/live-it-was-time-to-remove-cong-from-centre-not-to-break-ties-says-rajnath/399134-37-64.html |url-status=dead |access-date=5 May 2014 |archive-url=https://web.archive.org/web/20140505230842/http://ibnlive.in.com/news/live-it-was-time-to-remove-cong-from-centre-not-to-break-ties-says-rajnath/399134-37-64.html |archive-date=5 May 2014}}</ref> Later in 2018, after the withdrawal of [[Telugu Desam Party|TDP]] from NDA the post of convenor was vacant. However, NDA allies like [[Lok Janashakti Party|LJP]] demanded the appointment of a convenor in 2019 for better coordination of the allies.<ref>{{Cite news |date=2019-11-17 |title=NDA allies demand appointment of convener |work=The Times of India |url=https://timesofindia.indiatimes.com/india/nda-allies-demand-appointment-of-convener/articleshow/72098935.cms |access-date=2023-02-06 |issn=0971-8257 |archive-date=23 September 2023 |archive-url=https://web.archive.org/web/20230923191416/https://timesofindia.indiatimes.com/india/nda-allies-demand-appointment-of-convener/articleshow/72098935.cms |url-status=live }}</ref>
+
+On 27 July 2017, JD(U) with the help of BJP formed the government in Bihar. Later, on 19 August 2017, JD(U) formally rejoined the NDA after 4 years.<ref>{{Cite news |date=19 August 2017 |title=Nitish Kumar-led JD(U) passes resolution to join NDA |publisher=The Economy Times |url=http://economictimes.indiatimes.com/news/politics-and-nation/nitish-kumar-led-jdu-passes-resolution-to-join-nda/articleshow/60131545.cms |url-status=live |access-date=19 August 2017 |archive-url=https://web.archive.org/web/20170821083313/http://economictimes.indiatimes.com/news/politics-and-nation/nitish-kumar-led-jdu-passes-resolution-to-join-nda/articleshow/60131545.cms |archive-date=21 August 2017}}</ref>
+
+'''List of Chairmen'''
+# [[Atal Bihari Vajpayee]] {{ndash}} 1998 to 2004.
+# [[L. K. Advani]] {{ndash}} 2004 to 2014.
+# [[Amit Shah]] {{ndash}} 2014 to date.
+
+'''List of Convenors'''
+# [[George Fernandes]] {{ndash}} 1998 to 2008.
+# [[Sharad Yadav]] {{ndash}} 2008 to 2013.
+# [[N. Chandrababu Naidu]] {{ndash}} 2013 to 2018.
+
+== Strength in parliament ==
+
+=== Party wise ===
+{{static row numbers}}
+{{sort under}}
+{{Table alignment}}
+{{row hover highlight}}
+
+{| class="wikitable sortable static-row-numbers static-row-header-text sort-under-center hover-highlight" "style="font-size: 100%"
+|-
+! colspan="2" style="width:17px;" |Party
+! style="width:17px;" |[[Lok Sabha]]
+! style="width:17px;" |[[Rajya Sabha]]
+! style="width:17px;" |States/UTs
+|-
+| style="background-color:{{party color|Bharatiya Janata Party}}; color:white;" |
+|[[Bharatiya Janata Party]]
+|240
+|117
+|[[Bharatiya Janata Party|National party]]
+|-
+| style="background-color:{{party color|Nationalist Citizens Party of India}}; color:white;" |
+|[[Nationalist Citizens Party of India]]
+|20
+|0
+|[[West Bengal]]
+|-
+| style="background-color:{{party color|Telugu Desam Party}}; color:white;" |
+|[[Telugu Desam Party]]
+|16
+|4
+|[[Andhra Pradesh]]
+|-
+|style="background-color:{{party color|Shiv Sena}}; color:white;" |
+|[[Shiv Sena (2022–present)|Shiv Sena]]
+|13
+|2
+|[[Maharashtra]]
+|-
+|style="background-color:{{party color|Janata Dal (United)}}; color:white;" |
+|[[Janata Dal (United)]]
+|12
+|4
+|[[Bihar]]
+|-
+| style="background-color:{{party color|Lok Janshakti Party (Ram Vilas)}}; color:white;" |
+|[[Lok Janshakti Party (Ram Vilas)]]
+|5
+|0
+|[[Bihar]]
+|-
+| style="background-color:{{party color|Rashtriya Lok Dal}}; color:white;" |
+|[[Rashtriya Lok Dal]]
+|2
+|1
+|[[Uttar Pradesh]]
+|-
+| style="background-color:{{party color|Janasena Party}}; color:white;" |
+|[[Janasena Party]]
+|2
+|1
+|[[Andhra Pradesh]]
+|-
+| style="background-color:{{party color|Janata Dal (Secular)}}; color:white;" |
+|[[Janata Dal (Secular)]]
+|2
+|0
+|[[Karnataka]]
+|-
+| style="background-color:{{party color|Nationalist Congress Party }}; color:white;" |
+|[[Nationalist Congress Party]]
+|1
+|4
+|[[Maharashtra]]
+|-
+| style="background:#89CFF0; color:white;" |
+|[[Asom Gana Parishad]]
+|1
+|1
+|[[Assam]]
+|-
+| style="background-color:{{party color|All Jharkhand Students Union}}; color:white;" |
+|[[All Jharkhand Students Union]]
+|1
+|0
+|[[Jharkhand]]
+|-
+| style="background-color:#FF33CC; color:white;" |
+|[[Apna Dal (Sonelal)]]
+|1
+|0
+|[[Uttar Pradesh]]
+|-
+| style="background-color:{{party color|Hindustani Awam Morcha}}; color:white;" |
+|[[Hindustani Awam Morcha]]
+|1
+|0
+|[[Bihar]]
+|-
+| style="background-color:{{party color|Sikkim Krantikari Morcha}}; color:white;" |
+|[[Sikkim Krantikari Morcha]]
+|1
+|0
+|[[Sikkim]]
+|-
+|style="background-color:{{party color|Shiromani Akali Dal}};"|
+|[[Shiromani Akali Dal]]
+|1
+|0
+|[[Punjab]]
+|-
+| style="background-color:{{party color|All India Anna Dravida Munnetra Kazhagam}}; color:white;" |
+|[[All India Anna Dravida Munnetra Kazhagam]]
+|0
+|4
+|[[Tamil Nadu]]
+|-
+| style="background-color:{{party color|Rashtriya Lok Morcha}}; color:white;" |
+|[[Rashtriya Lok Morcha]]
+|0
+|1
+|[[Bihar]]
+|-
+| style="background-color:{{party color|National People's Party (India)}}; color:white;" |
+|[[National People's Party (India)|National People's Party]]
+|0
+|1
+|[[National People's Party (India)|National party]]
+|-
+| style="background-color:{{party color|Republican Party of India (Athvale)}}; text-align: center; color:white;" |
+|[[Republican Party of India (Athawale)]]
+|0
+|1
+|[[Maharashtra]]
+|-
+| style="background-color:{{party color|Pattali Makkal Katchi}}; color:white;" |
+|[[Pattali Makkal Katchi]]
+|0
+|1
+|[[Tamil Nadu]]
+|-
+| style="background-color:{{party color|Bodoland People's Front}}; color:white;" |
+|[[Bodoland People's Front]]
+|0
+|0
+|[[Assam]]
+|-
+| style="background-color:{{party color|Amma Makkal Munnetra Kazhagam}}; color:white;" |
+|[[Amma Makkal Munnetra Kazhagam]]
+|0
+|0
+|[[Tamil Nadu]]
+|-
+| style="background-color:{{party color|Naga People's Front}};color:white;" |
+|[[Naga People's Front]]
+|0
+|0
+|[[Nagaland]]
+|-
+|style="background-color:{{party color|Suheldev Bharatiya Samaj Party}}; color:white;" |
+|[[Suheldev Bharatiya Samaj Party]]
+|0
+|0
+|[[Uttar Pradesh]]
+|-
+|style="background-color:{{party color|Maharashtrawadi Gomantak Party}}; color:white;" |
+|[[Maharashtrawadi Gomantak Party]]
+|0
+|0
+|[[Goa]]
+|-
+|style="background-color:{{party color|All India N.R. Congress}}; color:white;" |
+|[[All India N. R. Congress]]
+|0
+|0
+|[[Puducherry (union territory)|Puducherry]]
+|-
+|style="background-color:{{party color|Bharath Dharma Jana Sena}}; color:white;" |
+|[[Bharath Dharma Jana Sena]]
+|0
+|0
+|[[Kerala]]
+|-
+|style="background-color:{{party color|Twenty20 Kizhakkambalam}}; color:white;" |
+|[[Twenty20 Kizhakkambalam]]
+|0
+|0
+|[[Kerala]]
+|-
+|style="background-color:{{party color|Indigenous People's Front of Tripura}}; color:white;" |
+|[[Indigenous People's Front of Tripura]]
+|0
+|0
+|[[Tripura]]
+|-
+|style="background-color:{{party color|Rashtriya Samaj Paksha}}; color:white;" |
+|[[Rashtriya Samaj Paksha]]
+|0
+|0
+|[[Maharashtra]]
+|-
+|style="background-color:{{party color|Hill State People's Democratic Party}}; color:white;" |
+|[[Hill State People's Democratic Party]]
+|0
+|0
+|[[Meghalaya]]
+|-
+|style="background-color:{{party color|Haryana Lokhit Party}}; color:white;" |
+|[[Haryana Lokhit Party]]
+|0
+|0
+|[[Haryana]]
+|-
+|style="background-color:{{party color|Kerala Kamaraj Congress}}; color:white;" |
+|[[Kerala Kamaraj Congress]]
+|0
+|0
+|[[Kerala]]
+|-
+|style="background-color:{{party color|Gorkha National Liberation Front}}; color:white;" |
+|[[Gorkha National Liberation Front]]
+|0
+|0
+|[[West Bengal]]
+|-
+|style="background-color:{{party color|Jan Surajya Shakti}}; color:white;" |
+|[[Vinay Kore|Jan Surajya Shakti]]
+|0
+|0
+|[[Maharashtra]]
+|-
+| style="background-color:#CDCDCD;  color:white;" |
+|[[Independent politician|Independent]]
+|0
+|3
+|[[Haryana]]<br />[[Odisha]]<br />[[Jharkhand]]
+|-
+| style="background-color:#000000;  color:white;" |
+|NOM
+|0
+|7
+|None
+|-
+|Colspan=2|'''Total'''
+|'''319'''
+|'''152'''
+|'''[[India]]'''
+|}
+
+=== State/UT wise MPS ===
+{| class="wikitable sortable" style="text-align:center"
+|+Source:<ref>{{Cite web|url=https://sansad.in/phistory|title=Digital Sansad|publisher=National Informatics Centre|website=Digital Sansad}}</ref>
+|-
+! rowspan=2|State/UT
+! colspan=2|Seats
+! colspan=2| BJP
+! Colspan=4| NDA Allies
+!rowspan=2|Overall Tally
+|-
+!LS
+!RS
+!LS
+!RS
+!colspan=2|Party
+!LS
+!RS
+|-
+!Colspan=10|States
+|-
+| rowspan=2|[[List of members of the 18th Lok Sabha#Andhra Pradesh|Andhra Pradesh]]
+| rowspan=2|25
+| rowspan=2|11
+| rowspan=2|3
+| rowspan=2|2
+|{{party name with color|Telugu Desam Party}}
+|16
+| 4
+|rowspan=2|{{Composition bar|21|25|hex=#FF9933}}{{Composition bar|7|11|hex=#FF9933}}
+|-
+|{{party name with color|Janasena Party}}
+|2
+|1
+|-
+|[[List of members of the 18th Lok Sabha#Arunachal Pradesh|Arunachal Pradesh]]
+|2
+|1
+|2
+|1
+|Colspan="4" |''None''
+|{{Composition bar|2|2|hex=#FF9933}}{{Composition bar|1|1|hex=#FF9933}}
+|-
+|[[List of members of the 18th Lok Sabha#Assam|Assam]]
+|14
+|7
+|10
+|4
+|{{party name with color|Asom Gana Parishad}}
+|1
+|1
+|{{Composition bar|11|14|hex=#FF9933}} <br> {{Composition bar|5|7|hex=#FF9933}}
+|-
+| rowspan=4|[[List of members of the 18th Lok Sabha#Bihar|Bihar]]
+| rowspan=4|40
+| rowspan=4|16
+| rowspan=4|12
+| rowspan=4|7
+|{{party name with color|Janata Dal (United)}}
+|12
+|4
+|rowspan=4|{{Composition bar|30|40|hex=#FF9933}} <br> {{Composition bar|12|16|hex=#FF9933}}
+|-
+|{{party name with color|Lok Janshakti Party (Ram Vilas)}}
+|5
+|0
+|-
+|{{party name with color|Hindustani Awam Morcha}}
+|1
+|0
+|-
+|{{party name with color|Rashtriya Lok Morcha}}
+|0
+|1
+|-
+|[[List of members of the 18th Lok Sabha#Chhattisgarh|Chhattisgarh]]
+|11
+|5
+|10
+|2
+|Colspan="4" |''None''
+|
+<br> {{Composition bar|10|11|hex=#FF9933}} <br>{{Composition bar|2|5|hex=#FF9933}}
+|-
+|[[List of members of the 18th Lok Sabha#Goa|Goa]]
+|2
+|1
+|1
+|1
+|Colspan="4" |''None''
+|{{Composition bar|1|2|hex=#FF9933}}{{Composition bar|1|1|hex=#FF9933}}
+|-
+|[[List of members of the 18th Lok Sabha#Gujarat|Gujarat]]
+|26
+|11
+|25
+|11
+|Colspan="4" |''None''
+|{{Composition bar|25|26|hex=#FF9933}}{{Composition bar|11|11|hex=#FF9933}}
+|-
+|[[List of members of the 18th Lok Sabha#Haryana|Haryana]]
+|10
+|5
+|5
+|3
+|bgcolor=#CDCDCD|
+|Independent
+|0
+|1
+|{{Composition bar|5|10|hex=#FF9933}}{{Composition bar|4|5|hex=#FF9933}}
+|-
+|[[List of members of the 18th Lok Sabha#Himachal Pradesh|Himachal Pradesh]]
+|4
+|3
+|4
+|2
+|Colspan="4" |''None''
+|{{Composition bar|4|4|hex=#FF9933}}{{Composition bar|2|3|hex=#FF9933}}
+|-
+|[[List of members of the 18th Lok Sabha#Jharkhand|Jharkhand]]
+|14
+|6
+|8
+|3
+|{{Party name with color|All Jharkhand Students Union}}
+|1
+|0
+|{{Composition bar|9|14|hex=#FF9933}}<br>{{Composition bar|3|6|hex=#FF9933}}
+|-
+|[[List of members of the 18th Lok Sabha#Karnataka|Karnataka]]
+|28
+|12
+|17
+|5
+|{{Party name with color|Janata Dal (Secular)}}
+|2
+|0
+|{{Composition bar|19|28|hex=#FF9933}}{{Composition bar|5|12|hex=#FF9933}}
+|-
+|[[List of members of the 18th Lok Sabha#Kerala|Kerala]]
+|20
+|9
+|1
+|0
+|Colspan="4" |''None''
+|{{Composition bar|1|20|hex=#FF9933}}{{Composition bar|0|9|hex=#FF9933}}
+|-
+|[[List of members of the 18th Lok Sabha#Madhya Pradesh|Madhya Pradesh]]
+|29
+|11
+|29
+|9
+|Colspan="4" |''None''
+|{{Composition bar|29|29|hex=#FF9933}}{{Composition bar|9|11|hex=#FF9933}}
+|-
+|rowspan=3|[[List of members of the 18th Lok Sabha#Maharashtra|Maharashtra]]
+| rowspan=3|48
+| rowspan=3|19
+| rowspan=3|9
+| rowspan=3|8
+|{{party name with color|Shiv Sena (2022–present)}}
+|13
+|2
+|rowspan=3|{{Composition bar|23|48|hex=#FF9933}}{{Composition bar|15|19|hex=#FF9933}}
+|-
+|{{party name with color|Nationalist Congress Party }}
+|1
+|4
+|-
+|{{party name with color|Republican Party of India (Athawale)}}
+|0
+|1
+|-
+|[[List of members of the 18th Lok Sabha#Manipur|Manipur]]
+|2
+|1
+|0
+|1
+|Colspan="4" |''None''
+|{{Composition bar|0|2|hex=#FF9933}}{{Composition bar|1|1|hex=#FF9933}}
+|-
+|[[List of members of the 18th Lok Sabha#Meghalaya|Meghalaya]]
+|2
+|1
+|0
+|0
+|{{party name with color|National People's Party (India)}}
+|0
+|1
+|{{Composition bar|0|2|hex=#FF9933}}{{Composition bar|1|1|hex=#FF9933}}
+|-
+|[[List of members of the 18th Lok Sabha#Mizoram|Mizoram]]
+|1
+|1
+|0
+|0
+|Colspan="4" |''None''
+|{{Composition bar|0|1|hex=#FF9933}}{{Composition bar|0|1|hex=#FF9933}}
+|-
+|[[List of members of the 18th Lok Sabha#Nagaland|Nagaland]]
+|1
+|1
+|0
+|1
+|Colspan="4" |''None''
+|{{Composition bar|0|1|hex=#FF9933}}{{Composition bar|1|1|hex=#FF9933}}
+|-
+|[[List of members of the 18th Lok Sabha#Odisha|Odisha]]
+|21
+|10
+|20
+|5
+|Colspan="4" |''None''
+|{{Composition bar|20|21|hex=#FF9933}}{{Composition bar|5|10|hex=#FF9933}}
+|-
+|[[List of members of the 18th Lok Sabha#Punjab|Punjab]]
+|13
+|7
+|0
+|6
+|{{Party name with color|Shiromani Akali Dal}}
+|1
+|0
+|{{Composition bar|1|13|hex=#FF9933}}{{Composition bar|6|7|hex=#FF9933}}
+|-
+|[[List of members of the 18th Lok Sabha#Rajasthan|Rajasthan]]
+|25
+|10
+|14
+|5
+|Colspan="4" |''None''
+|{{Composition bar|14|25|hex=#FF9933}}{{Composition bar|5|10|hex=#FF9933}}
+|-
+|[[List of members of the 18th Lok Sabha#Sikkim|Sikkim]]
+|1
+|1
+|0
+|1
+|{{Party name with color|Sikkim Krantikari Morcha}}
+|1
+|0
+|{{Composition bar|1|1|hex=#FF9933}}{{Composition bar|1|1|hex=#FF9933}}
+|-
+|rowspan=2|[[List of members of the 18th Lok Sabha#Tamil Nadu|Tamil Nadu]]
+|rowspan=2|39
+|rowspan=2|18
+|rowspan=2|0
+|rowspan=2|0
+|{{Party name with color|All India Anna Dravida Munnetra Kazhagam}}
+|0
+|4
+|rowspan=2|{{Composition bar|0|39|hex=#FF9933}}{{Composition bar|5|18|hex=#FF9933}}
+|-
+|{{Party name with color|Pattali Makkal Katchi}}
+|0
+|1
+|-
+|[[List of members of the 18th Lok Sabha#Telengana|Telangana]]
+|17
+|7
+|8
+|0
+|Colspan="4" |''None''
+|{{Composition bar|8|17|hex=#FF9933}}{{Composition bar|0|7|hex=#FF9933}}
+|-
+|[[List of members of the 18th Lok Sabha#Tripura|Tripura]]
+|2
+|1
+|2
+|1
+|Colspan="4" |''None''
+|{{Composition bar|2|2|hex=#FF9933}}{{Composition bar|1|1|hex=#FF9933}}
+|-
+|rowspan=2|[[List of members of the 18th Lok Sabha#Uttar Pradesh|Uttar Pradesh]]
+|rowspan=2|80
+|rowspan=2|31
+|rowspan=2|33
+|rowspan=2|24
+|{{Party name with color|Rashtriya Lok Dal}}
+|2
+|1
+|rowspan=2|{{Composition bar|36|80|hex=#FF9933}}{{Composition bar|25|31|hex=#FF9933}}
+|-
+|{{Party name with color|Apna Dal (Soneylal)}}
+|1
+|0
+|-
+|[[List of members of the 18th Lok Sabha#Uttarakhand|Uttarakhand]]
+|5
+|3
+|5
+|3
+|Colspan="4" |''None''
+|{{Composition bar|5|5|hex=#FF9933}}{{Composition bar|3|3|hex=#FF9933}}
+|-
+|[[List of members of the 18th Lok Sabha#West Bengal|West Bengal]]
+|42
+|16
+|11
+|7
+|{{Party name with color|Nationalist Citizens Party of India}}
+|20
+|0
+|{{Composition bar|31|42|hex=#FF9933}}{{Composition bar|7|16|hex=#FF9933}}
+|-
+!Colspan=10|Union Territories
+|-
+|[[List of members of the 18th Lok Sabha#Andaman and Nicobar Islands|Andaman and Nicobar Islands]]
+|1
+!
+|1
+!
+|Colspan="4" |''None''
+|{{Composition bar|1|1|hex=#FF9933}}
+|-
+|[[List of members of the 18th Lok Sabha#Chandigarh|Chandigarh]]
+|1
+!
+|0
+!
+|Colspan="4" |''None''
+|{{Composition bar|0|1|hex=#FF9933}}
+|-
+|[[List of members of the 18th Lok Sabha#Dadra and Nagar Haveli and Daman and Diu|Dadra and Nagar Haveli and Daman and Diu]]
+|2
+!
+|1
+!
+|Colspan="4" |''None''
+|{{Composition bar|1|2|hex=#FF9933}}
+|-
+|[[List of members of the 18th Lok Sabha#Delhi|Delhi]]
+|7
+|3
+|7
+|1
+|Colspan="4" |''None''
+|{{Composition bar|7|7|hex=#FF9933}}{{Composition bar|1|3|hex=#FF9933}}
+|-
+|[[List of members of the 18th Lok Sabha#Jammu and Kashmir|Jammu and Kashmir]]
+|5
+|4
+|2
+|1
+|Colspan="4" |''None''
+|{{Composition bar|2|5|hex=#FF9933}}{{Composition bar|1|4|hex=#FF9933}}
+|-
+|[[List of members of the 18th Lok Sabha#Ladakh|Ladakh]]
+|1
+!
+|0
+!
+|Colspan="4" |''None''
+|{{Composition bar|0|1|hex=#FF9933}}
+|-
+|[[List of members of the 18th Lok Sabha#Lakshadweep|Lakshadweep]]
+|1
+!
+|0
+!
+|Colspan="4" |''None''
+|{{Composition bar|0|1|hex=#FF9933}}
+|-
+|[[List of members of the 18th Lok Sabha#Puducherry|Puducherry]]
+|1
+|1
+|0
+|1
+|Colspan="4" |''None''
+|{{Composition bar|0|1|hex=#FF9933}}{{Composition bar|1|1|hex=#FF9933}}
+|-
+|[[List of nominated members of the Rajya Sabha|Nominated]]
+!
+|12
+!
+|5
+|bgcolor=#000000|
+|Nom
+!
+|7
+|{{Composition bar|12|12|hex=#FF9933}}
+|-
+!Total
+!543
+!245
+!241
+!118
+!Colspan=2|Allies
+!78
+!35
+!{{Composition bar|320|543|hex=#FF9933}}<br> {{Composition bar|153|245|hex=#FF9933}}
+|}
+
+== State governments ==
+{{See also|List of chief ministers from the Bharatiya Janata Party|List of current Indian deputy chief ministers}}
+
+[[File:NDA Governmental States 2026.png|thumb|States run by the NDA government as of May 2026|right]]
+
+The NDA is currently in power in 20 states and 2 union territories of India (out of 28 states and 3 union territories).
+
+The NDA has never been in power in two states: [[Kerala]] and [[Telangana]] (between 1999 and 2004, BJP in alliance with [[Telugu Desam Party|TDP]] ruled a [[Andhra Pradesh (1956–2014)|united Andhra Pradesh]]). But BJP led NDA has ruled many local governing institutions including corporations, municipalities, [[Panchayati raj|panchayats]] and has also been elected to many Lok Sabha constituencies, state assembly constituencies and local body divisions and wards in these 2 states.
+
+17 states and 1 union territory currently have a [[Chief minister (India)#Deputy Chief Minister|deputy chief minister]], with 9 of them having two deputy chief ministers each. 12 of these states have deputy ministers from NDA, making for 23 of 28 incumbents.
+
+{{clear}}
+
+{| class="wikitable sortable" style="text-align:center"
+! colspan="1" rowspan="2" |S.No
+! colspan="1" rowspan="2" |State/UT
+! rowspan="2"             |NDA Govt since
+! colspan="7" |Chief Minister
+! colspan="2" rowspan="2" |Alliance Partners
+! colspan="1" rowspan="2" |Seats
+! colspan="1" rowspan="2" |Last election
+|-
+! Portrait
+! Name <br /> Cabinet
+! colspan="2" |Party
+! Seats
+! Since
+! Deputy(s)
+|-
+|rowspan=2| 1
+|rowspan=2| [[Andhra Pradesh Legislative Assembly|Andhra Pradesh]]<br />{{small|([[List of chief ministers of Andhra Pradesh|list]])}}
+|rowspan=2| 12 June 2024
+| rowspan="2" | [[File:The portrait of CM Shri Nara Chandrababu Naidu.jpg|80px|border]]
+| rowspan="2" | [[N. Chandrababu Naidu]] <br />{{small|[[Fourth N. Chandrababu Naidu ministry|Naidu IV]]}}
+|{{Party name with color|Telugu Desam Party|rowspan=2}}
+|rowspan=2 | 135
+|rowspan=2 | 12 June 2024
+|rowspan=2 | [[File: Shri Konidela Pawan Kalyan.jpg|80px]]<br>[[Pawan Kalyan]]  ([[Jana Sena Party|JSP]])
+|{{Party name with color|Janasena Party}} (21)
+|rowspan=2 | 164/175
+|rowspan=2 | [[2024 Andhra Pradesh Legislative Assembly election|4 June 2024]]
+|-
+|{{Party name with color|Bharatiya Janata Party}} (8)
+|-
+| 2
+| [[Arunachal Pradesh Legislative Assembly|Arunachal Pradesh]]<br />{{small|([[List of chief ministers of Arunachal Pradesh|list]])}}
+| 16 September 2016
+| [[File:Pema Khandu in July 2016.jpg|80px|border]]
+| [[Pema Khandu]] <br />{{small|[[Fifth Pema Khandu Ministry|Khandu V]]}}
+|{{Party name with color|Bharatiya Janata Party}}
+| 46
+| 16 September 2016
+|[[File:The Agriculture Minister of Arunachal Pradesh, Shri Chowna Mein calling on the Union Minister for Agriculture, Shri Radha Mohan Singh, in New Delhi on September 17, 2014 (cropped).jpg|80px]]<br>[[Chowna Mein]]     
+| colspan="2" | '''None'''
+| 46/60
+| [[2024 Arunachal Pradesh Legislative Assembly election|4 June 2024]]
+|-
+| rowspan="2" | 3
+| rowspan="2" | [[Assam Legislative Assembly|Assam]]<br />{{small|([[List of chief ministers of Assam|list]])}}
+| rowspan="2" | 19 May 2016
+| rowspan="2" | [[File:Himanta Biswa Sarma in 2025.jpg|80px|border]]
+| rowspan="2" | [[Himanta Biswa Sarma]] <br />{{small|[[First Sarma ministry|Sarma I]]}} &nbsp; {{small|[[Second Sarma ministry|Sarma II]]}}
+| {{Party name with color|Bharatiya Janata Party|rowspan=2}}
+| rowspan="2" | 82
+| rowspan="2" | 10 May 2021
+| rowspan="2" | Vacant
+| {{Party name with color|Asom Gana Parishad}} (10)
+| rowspan="2" | 102/126
+| rowspan="2" | [[2026 Assam Legislative Assembly election|4 May 2026]]
+|-
+|{{Party name with color|Bodoland People's Front}} (10)
+|-
+| rowspan="4" |4
+| rowspan="4" |[[Bihar Legislative Assembly|Bihar]]<br />{{small|([[List of chief ministers of Bihar|list]])}}
+| rowspan="4" |28 January 2024
+| rowspan="4" | [[File:Nitish Kumar, Samrat Chaudhary and Vijay Sinha boarding on Patna Metro (cropped).jpg|border|109x109px]]
+| rowspan="4" | [[Samrat Choudhary]] <br />{{small|[[Choudhary ministry|Chaudhary]]}}
+| {{Party name with color|Bhartiya Janata Party|rowspan=4}}
+| rowspan="4" | 88
+| rowspan="4" | 15 April 2026
+| rowspan="4" | [[File:Vijay Kumar Chaudhary 2022.jpg|80px|border]]<br/>[[File:Bijendra Yadav.jpg|80px|border]]  [[Vijay Kumar Chaudhary]] <br/> [[Bijendra Prasad Yadav]]<br>(JDU)
+| {{Party name with color|Janata Dal (United)}} (85)
+| rowspan="4" |201/243
+| rowspan="4" | [[2025 Bihar Legislative Assembly election|14 November 2025]]
+|-
+|{{Party name with color|Lok Janshakti Party (Ram Vilas)}} (19)
+|-
+|{{Party name with color|Hindustani Awam Morcha}} (5)
+|-
+| {{Party name with color|Rashtriya Lok Morcha}} (4)
+|-
+| 5
+| [[Chhattisgarh Legislative Assembly|Chhattisgarh]]<br />{{small|([[List of chief ministers of Chhattisgarh|list]])}}
+| 13 December 2023
+| [[File:Vishnudeo Sai.jpg|80px|border]]
+| [[Vishnu Deo Sai]] <br />{{small|[[Sai ministry|Sai]]}}
+| {{Party name with color|Bharatiya Janata Party}}
+| 54
+| 13 December 2023
+| [[File:Arun Sao BJP.jpg|80px|border]][[File:Vijay Sharma BJP.jpg|80px|border]] [[Arun Sao]] <br/>[[Vijay Sharma (politician)|Vijay Sharma]]
+| colspan="2" | '''None'''
+| 54/90
+| [[2023 Chhattisgarh Legislative Assembly election|3 December 2023]]
+|-
+| 6
+| [[Delhi Legislative Assembly|Delhi]]<br />{{small|([[List of chief ministers of Delhi|list]])}}
+| 20 February 2025
+| [[File:Chief Minister of Delhi, Smt. Rekha Gupta.jpg|80px|border]] 
+| [[Rekha Gupta]] <br />{{small|[[Rekha Gupta ministry|Gupta]]}}
+| {{Party name with color|Bharatiya Janata Party}}
+| 48
+| 20 February 2025
+| Vacant
+|  Colspan=2 | '''None'''
+| 48/70
+|[[2025 Delhi Legislative Assembly election|05 February 2025]]
+|-
+| rowspan="2" | 7
+| rowspan="2" | [[Goa Legislative Assembly|Goa]]<br />{{small|([[List of chief ministers of Goa|list]])}}
+| rowspan="2" | 6 March 2012
+| rowspan="2" | [[File:Pramod Sawant at the inauguration of the Chhatrapati Shivaji Maharaj Chair in Goa University (cropped).jpg|80px|border]]
+| rowspan="2" | [[Pramod Sawant]] <br />{{small|[[Second Pramod Sawant ministry|Sawant II]]}}
+| {{Party name with color|Bharatiya Janata Party|rowspan=2}}
+| rowspan="2" | 27
+| rowspan="2" | 19 March 2019
+| rowspan="2" | Vacant
+|  {{Party name with color|Maharashtrawadi Gomantak Party}} (2)
+| rowspan="2" | 32/40
+| rowspan="2" | [[2022 Goa Legislative Assembly election|10 March 2022]]
+|-
+| {{Party name with color|Independent politician|shortname=IND}} (3)
+|-
+| 8
+| [[Gujarat Legislative Assembly|Gujarat]]<br />{{small|([[List of chief ministers of Gujarat|list]])}}
+| 28 February 1998
+| [[File:Bhupendrabhai Patel accompanies Narendra Modi at Rajkot (cropped).jpg|80px|border]]
+| [[Bhupendrabhai Patel]] <br />{{small|[[Second Bhupendrabhai Patel ministry|Patel II]]}}
+| {{Party name with color|Bharatiya Janata Party}}
+| 162
+| 13 September 2021
+| [[File:Harsh Sanghavi.jpg|80px]] [[Harsh Sanghavi]]
+| {{Party name with color|Independent politician|shortname=IND}} (2)
+| 164/182
+| [[2022 Gujarat Legislative Assembly election|8 December 2022]]
+|-
+| 9
+| [[Haryana Legislative Assembly|Haryana]]<br />{{small|([[List of chief ministers of Haryana|list]])}}
+| 19 October 2014
+| [[File:Nayab Singh Saini 2018.jpg|80px|border]]
+| [[Nayab Singh Saini]] <br />{{small|[[Second Saini ministry|Saini II]]}}
+| {{Party name with color|Bharatiya Janata Party}}
+| 48
+| 12 March 2024
+| Vacant
+| {{Party name with color|Independent politician|shortname=IND}} (3)
+| 51/90
+| [[2024 Haryana Legislative Assembly election|8 October 2024]]
+|-
+| 10
+| [[Madhya Pradesh Legislative Assembly|Madhya Pradesh]]<br />{{small|([[List of chief ministers of Madhya Pradesh|list]])}}
+| 23 March 2020
+| [[File:PM attends swearing in ceremony of Mohan Yadav and his deputies at Bhopal, in Madhya Pradesh.jpg|80px|border]]
+| [[Mohan Yadav]] <br />{{small|[[Mohan Yadav ministry|Yadav]]}}
+| {{Party name with color|Bharatiya Janata Party}}
+| 165
+| 13 December 2023
+| [[File:DCM Jagdish Dewda.jpeg|80px|border]][[File:DCM Rajendra Sukula.jpeg|80px|border]] [[Jagdish Devda]] <br/>[[Rajendra Shukla (politician)|Rajendra Shukla]]
+|  Colspan=2 | '''None'''
+| 165/230
+| [[2023 Madhya Pradesh Legislative Assembly election|3 December 2023]]
+|-
+| rowspan=7| 11
+| rowspan=7| [[Maharashtra Legislative Assembly|Maharashtra]]<br />{{small|([[List of chief ministers of Maharashtra|list]])}}
+| rowspan=7| 30 June 2022
+| rowspan="7" | [[File:Devendra Fadnavis @Vidhan Sabha 04-03-2021.jpg|101x101px]]
+| rowspan="7" | [[Devendra Fadnavis]] <br />{{small|[[Third Fadnavis ministry|Fadnavis III]]}}
+| {{Party name with color|Bharatiya Janata Party|rowspan=7}}
+| rowspan=7| 132
+| rowspan=7| 5 December 2024
+| rowspan="7" | [[File:Eknath Shinde with PM Narendra Modi Cropped.jpg|80px|border]] [[Eknath Shinde]] (SHS)<br>[[File:President of India, Pratibha Patil (left) with Sunetra Ajitdada Pawar (right) at Rashtrapati Bhavan (cropped) (2).jpg|border|80px]][[Sunetra Pawar]] (NCP)
+| {{Party name with color|Shiv Sena (2022–present)}} (57)
+| rowspan=7| 237/288
+| rowspan=7| [[2024 Maharashtra Legislative Assembly election|23 November 2024]]
+|-
+|{{Party name with color|Nationalist Congress Party }} (41)
+|-
+|{{Party name with color|Jan Surajya Shakti}} (2)
+|-
+|{{Party name with color|Rashtriya Samaj Paksha}} (1)
+|-
+|{{party name with color|Rajendra Patil|shortname=RSVA|color=#F58E7D}} (1)
+|-
+|{{party name with color|Ravi Rana|shortname=RYSP|color=#1A34BB}} (1)
+|-
+|{{Party name with color|Independent politician|shortname=IND}} (2)
+|-
+|rowspan=4| 12
+|rowspan=4| [[Manipur Legislative Assembly|Manipur]]<br />{{small|([[Chief Minister of Manipur|list]])}}
+|rowspan=4| 4 February 2026
+| rowspan="4" | [[File:YumnamKhemchandSingh.webp|center|97x97px]]
+| rowspan="4" | [[Yumnam Khemchand Singh]] <br />{{small|[[Yumnam Khemchand Singh ministry|Singh]]}}
+| {{Party name with color|Bharatiya Janata Party|rowspan=4}}
+|rowspan=4| 37
+|rowspan=4| 4 February 2026
+| rowspan="4" | [[Nemcha Kipgen]] (BJP)<br/>[[Losii Dikho]] (NPF)
+| {{Party name with color|Naga People's Front}} (5)
+|rowspan=4 | 52/60
+|rowspan=4 | [[2022 Manipur Legislative Assembly election|10 March 2022]]
+|-
+|{{Party name with color|National People's Party (India)}} (6)
+|-
+|{{Party name with color|Janata Dal (United)}} (1)
+|-
+|{{Party name with color|Independent politician|shortname=IND}} (3)
+|-
+|Rowspan=3 | 13
+|Rowspan=3 | [[Meghalaya Legislative Assembly|Meghalaya]]<br />{{small|([[List of chief ministers of Meghalaya|list]])}}
+|Rowspan=3 | 6 March 2018
+| rowspan="3" | [[File:The Chief Minister of Meghalaya, Shri Conrad Sangma.JPG|80px|border]]
+| rowspan="3" | [[Conrad Sangma]] <br />{{small|[[Second Conrad Sangma ministry|Sangma II]]}}
+| {{Party name with color|National People's Party (India)|rowspan=3}}
+|Rowspan=3 | 33
+|Rowspan=3 | 6 March 2018
+| rowspan="3" | [[File:A delegation from North Eastern States led by the Minister General Administration Home (Civil Defence And Home Guards) Public Health Engineering Relief And Rehabilitation (cropped).jpg|80px|border]][[File:DCM Sniawbhalang Dhar.jpg|80px|border]] [[Prestone Tynsong]] [[Sniawbhalang Dhar]]<br>(NPP)
+| {{Party name with color|Bharatiya Janata Party}} (10)
+| rowspan="3" |51/60
+| rowspan="3" |[[2023 Meghalaya Legislative Assembly election|2 March 2023]]
+|-
+| {{Party name with color|Hill State People's Democratic Party}} (2)
+|-
+| {{Party name with color|Independent politician|shortname=IND}} (2)
+|-
+| rowspan="5" | 14
+| rowspan="5" | [[Nagaland Legislative Assembly|Nagaland]]<br />{{small|([[List of chief ministers of Nagaland|list]])}}
+| rowspan="5" | 8 March 2018
+| rowspan="5" | [[File:NeiphiuRio.jpg|80px|border]]
+| rowspan="5" | [[Neiphiu Rio]] <br />{{small|[[Fifth Rio ministry|Rio V]]}}
+| {{Party name with color|Naga People's Front|rowspan=5}}
+| rowspan="5" | 34
+| rowspan="5" | 8 March 2018
+| rowspan="5" | [[File:T._R._Zeliang_(cropped).jpg|80px|border]] [[T.R. Zeliang]]<br>(NPF)[[File:The Nagaland Home Minister, Shri Yanthungo Patton meeting the Minister of State for Home Affairs, Shri Hansraj Gangaram Ahir, in New Delhi on November 09, 2016 (cropped).jpg|80px|border]] [[Yanthungo Patton]]<br>(BJP)
+| {{Party name with color|Bharatiya Janata Party}} (12)
+| rowspan="5" | 60/60
+| rowspan="5" | [[2023 Nagaland Legislative Assembly election|2 March 2023]]
+|-
+|{{Party name with color|National People's Party (India)}} (5)
+|-
+|{{Party name with color|Republican Party of India (Athawale)}} (2)
+|-
+|{{Party name with color|Lok Janshakti Party (Ram Vilas)}} (2)
+|-
+|{{Party name with color|Independent politician|shortname=IND}} (5)
+|-
+| 15
+| [[Odisha Legislative Assembly|Odisha]]<br />{{small|([[List of chief ministers of Odisha|list]])}}
+| 12 June 2024
+| [[File:ଶ୍ରୀ ମୋହନ ଚରଣ ମାଝୀ.jpg|80px]]
+| [[Mohan Charan Majhi]] <br />{{small|[[Majhi ministry|Majhi]]}}
+| {{Party name with color|Bharatiya Janata Party}}
+| 79
+| 12 June 2024
+| [[File:Kanak_Vardhan_Singh_Deo_2024.jpg|80px|border]][[File:Pravati_Parida_in_2025.jpg|80px|border]] [[Kanak Vardhan Singh Deo]] [[Pravati Parida]]
+|{{Party name with color|Independent politician|shortname=IND}} (14)
+| 93/147
+| [[2024 Odisha Legislative Assembly election|4 June 2024]]
+|-
+|Rowspan=4 | 16
+|Rowspan=4 | [[Puducherry Legislative Assembly|Puducherry]]<br />{{small|([[List of chief ministers of Puducherry|list]])}}
+|Rowspan=4 | 7 May 2021
+| rowspan="4" | [[File:N Rangaswamy.jpg|80px]]
+| rowspan="4" | [[N. Rangaswamy]] <br />{{small|[[Fifth Rangaswamy ministry|Rangaswamy V]]}}
+|{{Party name with color|All India N.R. Congress|rowspan=4}}
+|Rowspan=4 | 12
+|Rowspan=4 | 7 May 2021
+| rowspan="4" | Vacant
+|{{Party name with color|Bharatiya Janata Party}} (7)
+|Rowspan=4 | 18/30
+|Rowspan=4 | [[2021 Puducherry Legislative Assembly election|2 May 2021]]
+|-
+|{{Party name with color|All India Anna Dravida Munnetra Kazhagam|shortname=AIADMK}} (1)
+|-
+|{{Party name with color|Latchiya Jananayaka Katchi|shortname=LJK}} (1)
+|-
+|{{Party name with color|Independent politician|shortname=IND}} (2)
+|-
+|Rowspan=3 | 17
+|Rowspan=3 | [[Rajasthan Legislative Assembly|Rajasthan]]<br />{{small|([[List of chief ministers of Rajasthan|list]])}}
+|Rowspan=3 | 15 December 2023
+| rowspan="3" | [[File:Bhajan Lal Sharma.jpg|70px]]
+| rowspan="3" | [[Bhajan Lal Sharma]] <br />{{small|[[Bhajan Lal Sharma ministry|Sharma]]}}
+|{{Party name with color|Bharatiya Janata Party|rowspan=3}}
+|Rowspan=3 | 118
+|Rowspan=3 | 15 December 2023
+| rowspan="3" | [[File:The Deputy Chief Minister of Rajasthan, Shrimathi Diya Kumari & her colleague meet VP of India with their head.jpg|80px|border]][[File:Prem Chand Bairwa (cropped).jpg|75px]] [[Diya Kumari]] [[Prem Chand Bairwa]]
+|{{Party name with color|Shiv Sena (2022–present)}} (2)
+|Rowspan=3 | 127/200
+|Rowspan=3 | [[2023 Rajasthan Legislative Assembly election|3 December 2023]]
+|-
+|{{Party name with color|Rashtriya Lok Dal}} (1)
+|-
+|{{Party name with color|Independent politician|shortname=IND}} (6)
+|-
+| 18
+| [[Sikkim Legislative Assembly|Sikkim]]<br />{{small|([[List of chief ministers of Sikkim|list]])}}
+| 27 May 2019
+|[[File:Prem Singh Tamang.jpg|80px|border]]
+|[[Prem Singh Tamang]] <br />{{small|[[Second Tamang ministry|Tamang II]]}}
+| {{Party name with color|Sikkim Krantikari Morcha}}
+| 32
+| 27 May 2019
+| rowspan="3" | Vacant
+| Colspan=2 | '''None'''
+| 32/32
+| [[2024 Sikkim Legislative Assembly election|2 June 2024]]
+|-
+| rowspan="2"|19
+| rowspan="2"|[[Tripura Legislative Assembly|Tripura]]<br />{{small|([[List of chief ministers of Tripura|list]])}}
+| rowspan="2"|9 March 2018
+| rowspan="2" |[[File:Manik Saha Official Portrait 2023.jpg|80px|border]]
+| rowspan="2" |[[Manik Saha]]<br/>{{small|[[Second Saha ministry|Saha II]]}}
+| {{Party name with color|Bharatiya Janata Party|rowspan=2}}
+| rowspan="2"|33
+| rowspan="2"|15 May 2022
+|{{Party name with color|Tipra Motha Party}} (13)
+| rowspan="2"|47/60
+| rowspan="2"|[[2023 Tripura Legislative Assembly election|2 March 2023]]
+|-
+|{{Party name with color|Indigenous People's Front of Tripura}} (1)
+|-
+|Rowspan=5 | 20
+|Rowspan=5 | [[Uttar Pradesh Legislative Assembly|Uttar Pradesh]]<br />{{small|([[List of chief ministers of Uttar Pradesh|list]])}}
+|Rowspan=5 | 17 March 2017
+| rowspan="5" | [[File:Yogiji in 2023.jpg|80px|border]]
+| rowspan="5" | [[Yogi Adityanath]] <br />{{small|[[Second Yogi Adityanath ministry|Yogi Adityanath II]]}}
+| {{Party name with color|Bharatiya Janata Party|rowspan=5}}
+|Rowspan=5 | 258
+|Rowspan=5 | 17 March 2017
+| rowspan="5" | [[File:Shri Keshav Prasad Maurya (cropped).jpg|80px|border]][[File:Brajesh Pathak.jpg|80px|border]] [[Keshav Prasad Maurya]] [[Brajesh Pathak]]
+|{{Party name with color|Apna Dal (Sonelal)}} (13)
+|Rowspan=5 | 291/403
+|Rowspan=5 | [[2022 Uttar Pradesh Legislative Assembly election|10 March 2022]]
+|-
+|{{Party name with color|Rashtriya Lok Dal}} (9)
+|-
+|{{Party name with color|Suheldev Bharatiya Samaj Party}} (6)
+|-
+|{{Party name with color|NISHAD Party}} (5)
+|-
+|{{Party name with color|Independent politician|shortname=IND}} (3)
+|-
+| 21
+| [[Uttarakhand Legislative Assembly|Uttarakhand]]<br />{{small|([[List of chief ministers of Uttarakhand|list]])}}
+| 18 March 2017
+| [[File:Pushkar Dhami.jpg|80px|border]]
+| [[Pushkar Singh Dhami]] <br />{{small|[[Second Dhami ministry|Dhami II]]}}
+| {{Party name with color|Bharatiya Janata Party}}
+| 47
+| 3 July 2021
+
+| rowspan="2" | Vacant
+|  Colspan=2 | '''None'''
+| 47/70
+|[[2022 Uttarakhand Legislative Assembly election|10 March 2022]]
+|-
+| 22
+| [[West Bengal Legislative Assembly|West Bengal]]<br />{{small|([[List of chief ministers of West Bengal|list]])}}
+| 9 May 2026
+| [[File:The_Chief_Minister_of_West_Bengal,_Shri_Suvendu_Adhikari_at_Rashtrapati_Bhavan_on_May_22,_2026_(cropped).jpg|80px|border]]
+| [[Suvendu Adhikari]] <br />{{small|[[Suvendu Adhikari ministry|Adhikari]]}}
+| {{Party name with color|Bharatiya Janata Party}}
+| 209
+| 9 May 2026
+|  Colspan=2 | '''None'''
+| 209/294
+|[[2026 West Bengal Legislative Assembly election|23 & 29 April 2026]]
+|}
+
+== Strength in legislative assemblies ==
+The following is a list of the current number of Members of Legislative Assembly (MLAs) from the BJP as well as other political parties in the NDA in each of the 28 Indian states and 3 Union territories with legislative assemblies. The NDA currently holds a majority of the seats in 20 states and two Union territories, out of which the BJP on its own holds a majority of the seats in 16 states and one Union territory.<ref>{{Cite web |title=Full List Of Chief Ministers In India 2026: NDA In Power In 22 States And Union Territories |url=https://www.ndtvprofit.com/india/full-list-of-chief-ministers-in-india-2026-nda-rules-22-states-and-union-territories-11477173 |access-date=2026-12-07 |website=www.ndtvprofit.com |language=en}}</ref>   
+{| class="wikitable sortable" style="text-align:center"
+|+Source: Digital Sansad <ref>{{Cite web|url=https://sansad.in/poi/state-legislatures|title=Digital Sansad|publisher=National Informatics Centre|website=Digital Sansad}}</ref>
+|-
+!State/UT
+!Total
+!BJP
+! Colspan=2 | NDA (Other)
+!Overall NDA Tally
+! {{nowrap|CM}} from
+!Last Election
+|-
+| rowspan=2|[[Andhra Pradesh Legislative Assembly|Andhra Pradesh]]
+| rowspan=2|175
+| rowspan=2|8
+|{{party name with color|Telugu Desam Party}} (135)
+|rowspan=2|{{Composition bar|164|175|hex=#FF9933}}
+| rowspan=2|[[Telugu Desam Party|'''TDP''']]
+| rowspan="2" |[[2024 Andhra Pradesh Legislative Assembly election|2024]]
+|-
+|{{party name with color|Janasena Party}} (21)
+|-
+| rowspan=4| [[Arunachal Pradesh Legislative Assembly|Arunachal Pradesh]]
+| rowspan=4| 60
+| rowspan=4| 46
+|{{Party name with color|People's Party of Arunachal}} (6)
+| rowspan=4|{{Composition bar|59|60|hex=#FF9933}}
+| rowspan=4| [[Bharatiya Janata Party|'''BJP''']]
+| rowspan="4" |[[2024 Arunachal Pradesh Legislative Assembly election|2024]]
+|-
+|{{Party name with color|Nationalist Congress Party }} (3)
+|-
+|{{Party name with color|National People's Party (India)}} (1)
+|-
+|{{Party name with color|Independent|shortname=IND}} (3)
+|-
+|Rowspan=2 | [[Assam Legislative Assembly|Assam]]
+|Rowspan=2 | 126
+|Rowspan=2 | 82
+|{{Party name with color|Asom Gana Parishad}} (10)
+| rowspan=2|{{Composition bar|102|126|hex=#FF9933}}
+|Rowspan=2| [[Bharatiya Janata Party|'''BJP''']]
+| rowspan="2" |[[2026 Assam Legislative Assembly election|2026]]
+|-
+|{{Party name with color|Bodoland People's Front}} (10)
+|-
+| Rowspan=4|[[Bihar Legislative Assembly|Bihar]]
+| Rowspan=4| 243
+| Rowspan=4| 88
+|{{party name with color|Janata Dal (United)}} (84)
+| Rowspan=4|{{Composition bar|200|243|hex=#FF9933}}
+| Rowspan=4| [[Bhartiya Janata Party|'''BJP''']]
+| rowspan="4" |[[2025 Bihar Legislative Assembly election|2025]]
+|-
+|{{party name with color|Lok Janshakti Party (Ram Vilas)}} (19)
+|-
+|{{party name with color|Hindustani Awam Morcha}} (5)
+|-
+|{{party name with color|Rashtriya Lok Morcha}} (4)
+|-
+| [[Chhattisgarh Legislative Assembly|Chhattisgarh]]
+| 90
+| 53
+| Colspan=2 | '''None'''
+|{{Composition bar|53|90|hex=#FF9933}}
+| [[Bharatiya Janata Party|'''BJP''']]
+|[[2023 Chhattisgarh Legislative Assembly election|2023]]
+|-
+| [[Delhi Legislative Assembly|Delhi]]
+| 70
+| 48
+| Colspan=2 | '''None'''
+|{{Composition bar|48|70|hex=#FF9933}}
+| [[Bharatiya Janata Party|'''BJP''']]
+|[[2025 Delhi Legislative Assembly election|2025]]
+|-
+| rowspan=2| [[Goa Legislative Assembly|Goa]]
+| rowspan=2| 40
+| rowspan=2| 26
+|{{Party name with color|Maharashtrawadi Gomantak Party}} (2)
+| rowspan=2|{{Composition bar|31|40|hex=#FF9933}}
+| rowspan=2| [[Bharatiya Janata Party|'''BJP''']]
+| rowspan="2" |[[2022 Goa Legislative Assembly election|2022]]
+|-
+|{{Party name with color|Independent|shortname=IND}} (3)
+|-
+| [[Gujarat Legislative Assembly|Gujarat]]
+| 182
+| 162
+|{{Party name with color|Independent|shortname=IND}} (2)
+|{{Composition bar|164|182|hex=#FF9933}}
+| [[Bharatiya Janata Party|'''BJP''']]
+|[[2022 Gujarat Legislative Assembly election|2022]]
+|-
+| [[Haryana Legislative Assembly|Haryana]]
+| 90
+| 48
+|{{Party name with color|Independent|shortname=IND}} (3)
+|{{Composition bar|51|90|hex=#FF9933}}
+| [[Bharatiya Janata Party|'''BJP''']]
+|[[2024 Haryana Legislative Assembly election|2024]]
+|-
+| [[Himachal Pradesh Legislative Assembly|Himachal Pradesh]]
+| 68
+| 28
+| Colspan=2 | '''None'''
+|{{Composition bar|28|68|hex=#FF9933}}
+|[[Indian National Congress|INC]]
+|[[2022 Himachal Pradesh Legislative Assembly election|2022]]
+|-
+| [[Jammu and Kashmir Legislative Assembly|Jammu and Kashmir]]
+| 90
+| 29
+| Colspan=2 | '''None'''
+|{{Composition bar|29|90|hex=#FF9933}}
+|[[Jammu and Kashmir National Conference|JKNC]]
+|[[2024 Jammu and Kashmir Legislative Assembly election|2024]]
+|-
+|Rowspan=3| [[Jharkhand Legislative Assembly|Jharkhand]]
+|Rowspan=3| 81
+|Rowspan=3| 21
+|{{party name with color|All Jharkhand Students Union}} (1)
+|Rowspan=3|{{Composition bar|24|81|hex=#FF9933}}
+|Rowspan=3| [[Jharkhand Mukti Morcha|JMM]]
+| rowspan="3" |[[2024 Jharkhand Legislative Assembly election|2024]]
+|-
+|{{party name with color|Janata Dal (United)}} (1)
+|-
+|{{Party name with color|Lok Janshakti Party (Ram Vilas)}} (1)
+|-
+| [[Karnataka Legislative Assembly|Karnataka]]
+| 224
+| 63
+|{{party name with color|Janata Dal (Secular)}} (18)
+|{{Composition bar|81|224|hex=#FF9933}}
+| [[Indian National Congress|INC]]
+|[[2023 Karnataka Legislative Assembly election|2023]]
+|-
+| [[Kerala Legislative Assembly|Kerala]]
+| 140
+| 3
+| Colspan=2 | '''None'''
+|{{Composition bar|3|140|hex=#FF9933}}
+| [[Indian National Congress|INC]]
+|[[2026 Kerala Legislative Assembly election|2026]]
+|-
+| [[Madhya Pradesh Legislative Assembly|Madhya Pradesh]]
+| 230
+| 165
+|Colspan=2 |'''None'''
+|{{Composition bar|165|230|hex=#FF9933}}
+| '''[[Bharatiya Janata Party|BJP]]'''
+|[[2023 Madhya Pradesh Legislative Assembly election|2023]]
+|-
+| rowspan="7" |[[Maharashtra Legislative Assembly|Maharashtra]]
+| rowspan="7" |288
+| rowspan="7" |132
+|{{party name with color|Shiv Sena (2022–present)}} (57)
+| rowspan="7" | {{Composition bar|237|288|hex=#FF9933}}
+| rowspan="7" |'''[[Bharatiya Janata Party|BJP]]'''
+| rowspan="7" |[[2024 Maharashtra Legislative Assembly election|2024]]
+|-
+|{{Party name with color|Nationalist Congress Party }} (41)
+|-
+|{{Party name with color|Jan Surajya Shakti}} (2)
+|-
+|{{Party name with color|Rashtriya Samaj Paksha}} (1)
+|-
+|{{party name with color|Rajendra Patil|shortname=RSVA|color=#F58E7D}} (1)
+|-
+|{{party name with color|Ravi Rana|shortname=RYSP|color=#1A34BB}} (1)
+|-
+|{{Party name with color|Independent|shortname=IND}} (2)
+|-
+| rowspan="4" | [[Manipur Legislative Assembly|Manipur]]
+| rowspan="4" | 60
+| rowspan="4" | 36
+|{{Party name with color|National People's Party (India)}} (6)
+| rowspan="4" |{{Composition bar|51|60|hex=#FF9933}}
+| rowspan="4" | '''[[Bharatiya Janata Party|BJP]]'''
+| rowspan="4" |[[2022 Manipur Legislative Assembly election|2022]]
+|-
+|{{Party name with color|Naga People's Front}} (5)
+|-
+|{{party name with color|Janata Dal (United)}} (1)
+|-
+|{{party name with color|Independent|shortname=IND}} (3)
+|-
+| rowspan="3" | [[Meghalaya Legislative Assembly|Meghalaya]]
+| rowspan="3" | 60
+| rowspan="3" | 10
+|{{Party name with color|National People's Party (India)}} (36)
+| rowspan="3" |{{Composition bar|50|60|hex=#FF9933}}
+| rowspan="3" |'''[[National People's Party (India)|NPP]]'''
+| rowspan="3" |[[2023 Meghalaya Legislative Assembly election|2023]]
+|-
+|{{party name with color|Hill State People's Democratic Party}} (2)
+|-
+|{{party name with color|Independent|shortname=IND}} (2)
+|-
+| [[Mizoram Legislative Assembly|Mizoram]]
+| 40
+| 2
+| Colspan=2 | '''None'''
+|{{Composition bar|2|40|hex=#FF9933}}
+| [[Zoram People's Movement|ZPM]]
+|[[2023 Mizoram Legislative Assembly election|2023]]
+|-
+| rowspan="4" | [[Nagaland Legislative Assembly|Nagaland]]
+| rowspan="4" | 60
+| rowspan="4" | 12
+|{{Party name with color|Naga People's Front}} (39)
+| rowspan="4" |{{Composition bar|60|60|hex=#FF9933}}
+| rowspan="4" | '''[[Naga People's Front|NPF]]'''
+| rowspan="4" |[[2023 Nagaland Legislative Assembly election|2023]]
+|-
+|{{Party name with color|Republican Party of India (Athawale)}} (2)
+|-
+|{{Party name with color|Lok Janshakti Party (Ram Vilas)}} (2)
+|-
+|{{Party name with color|Independent|shortname=IND}} (5)
+|-
+| [[Odisha Legislative Assembly|Odisha]]
+| 147
+| 79
+|{{Party name with color|Independent|shortname=IND}} (3)
+|{{Composition bar|82|147|hex=#FF9933}}
+| [[Bharatiya Janata Party|'''BJP''']]
+|[[2024 Odisha Legislative Assembly election|2024]]
+|-
+|Rowspan=4|[[Puducherry Legislative Assembly|Puducherry]]
+|Rowspan=4| 33
+|Rowspan=4| 4
+|{{Party name with color|All India N.R. Congress}} (12)
+|Rowspan=4|{{Composition bar|18|33|hex=#FF9933}}
+|Rowspan=4|'''[[All India N. R. Congress|AINRC]]'''
+|Rowspan=4|[[2026 Puducherry Legislative Assembly election|2026]]
+|-
+|{{party name with color|All India Anna Dravida Munnetra Kazhagam}} (1)
+|-
+|{{party name with color|Jose Charles Martin|shortname=LJK|color=#012395}} (1)
+|-
+|{{Party name with color|Independent|shortname=IND}} (1)
+|-
+|[[Punjab Legislative Assembly|Punjab]]
+|117
+|2
+|{{party name with color|Shiromani Akali Dal}} (1)
+|{{Composition bar|3|117|hex=#FF9933}}
+|[[Aam Aadmi Party|AAP]]
+|[[2022 Punjab Legislative Assembly election|2022]]
+|-
+|Rowspan=3 |[[Rajasthan Legislative Assembly|Rajasthan]]
+|Rowspan=3 | 200
+|Rowspan=3 | 117
+|{{party name with color|Shiv Sena (2022–present)}} (2)
+|rowspan=3 |{{Composition bar|126|200|hex=#FF9933}}
+|rowspan=3 | '''[[Bharatiya Janata Party|BJP]]'''
+| rowspan="3" |[[2023 Rajasthan Legislative Assembly election|2023]]
+|-
+|{{party name with color|Rashtriya Lok Dal}} (1)
+|-
+|{{party name with color|Independent|shortname=IND}} (6)
+|-
+| [[Sikkim Legislative Assembly|Sikkim]]
+| 32
+| 0
+|{{party name with color|Sikkim Krantikari Morcha}} (32)
+|{{Composition bar|32|32|hex=#FF9933}}
+| '''[[Sikkim Krantikari Morcha|SKM]]'''
+|[[2024 Sikkim Legislative Assembly election|2024]]
+|-
+|rowspan=2|[[Tamil Nadu Legislative Assembly|Tamil Nadu]]
+|rowspan=2|234
+|rowspan=2|1
+|{{party name with color|All India Anna Dravida Munnetra Kazhagam}} (41)
+|rowspan=2|{{Composition bar|46|234|hex=#FF9933}}
+|rowspan=2|[[Tamilaga Vettri Kazhagam|TVK]]
+|rowspan="2"|[[2026 Tamil Nadu Legislative Assembly election|2026]]
+|-
+|{{party name with color|Pattali Makkal Katchi}} (4)
+|-
+| [[Telangana Legislative Assembly|Telangana]]
+| 119
+| 8
+| Colspan=2 | '''None'''
+|{{Composition bar|8|119|hex=#FF9933}}
+| [[Indian National Congress|INC]]
+|[[2023 Telangana Legislative Assembly election|2023]]
+|-
+| rowspan=2|[[Tripura Legislative Assembly|Tripura]]
+| rowspan=2|60
+| rowspan=2|33
+|{{party name with color|Tipra Motha Party}} (13)
+|rowspan=2|{{Composition bar|46|60|hex=#FF9933}}
+| rowspan=2|'''[[Bharatiya Janata Party|BJP]]'''
+| rowspan="2" |[[2023 Tripura Legislative Assembly election|2023]]
+|-
+|{{party name with color|Indigenous People's Front of Tripura}} (1)
+|-
+| rowspan="5" | [[Uttar Pradesh Legislative Assembly|Uttar Pradesh]]
+| rowspan="5" | 403
+| rowspan="5" | 256
+|{{party name with color|Apna Dal (Soneylal)}} (13)
+| rowspan="5" |{{Composition bar|292|403|hex=#FF9933}}
+| rowspan="5" | '''[[Bharatiya Janata Party|BJP]]'''
+| rowspan="5" |[[2022 Uttar Pradesh Legislative Assembly election|2022]]
+|-
+|{{party name with color|Rashtriya Lok Dal}} (9)
+|-
+|{{party name with color|Suheldev Bharatiya Samaj Party}} (6)
+|-
+|{{party name with color|NISHAD Party}} (5)
+|-
+|{{party name with color|Independent|shortname=IND}} (3)
+|-
+| [[Uttarakhand Legislative Assembly|Uttarakhand]]
+| 70
+| 47
+| Colspan=2 | '''None'''
+|{{Composition bar|47|70|hex=#FF9933}}
+| '''[[Bharatiya Janata Party|BJP]]'''
+|[[2022 Uttarakhand Legislative Assembly election|2022]]
+|-
+| [[West Bengal Legislative Assembly|West Bengal]]
+| 294
+| 209
+| Colspan=2 | '''None'''
+|{{Composition bar|209|294|hex=#FF9933}}
+| '''[[Bhartiya Janta Party|BJP]]''' 
+|[[2026 West Bengal Legislative Assembly election|2026]]
+|-
+! Total
+! 4,126
+! 1,818
+! Colspan=2 |692
+! {{Composition bar|2511|4126|hex=#FF9933}}
+! NDA (22)
+!
+|}
+
+== List of presidents  ==
+Note that it refers to nomination by alliance, as the offices of President are apolitical.
+
+=== Presidents ===
+{{further|List of presidents of India}}
+{| class="wikitable sortable" style="text-align:center; width:98%; margin-top:0.5em"
+|-
+! scope="col" |{{Abbr|No.|Number}}
+! scope="col" class="unsortable" | Portrait
+! scope="col" width="17%" |Name<br />(birth–death)
+! colspan="2" |Term of office
+Electoral mandates
+
+Time in office
+! scope="col" | Previous post
+! scope="col" | Vice president
+! colspan="2" scope="col" class="unsortable" | Party<ref>{{Cite web |title=List of Presidents of India since India became republic {{!}} My India |url=https://www.mapsofindia.com/my-india/government/list-of-presidents-of-india |url-status=live |archive-url=https://web.archive.org/web/20170828205416/https://www.mapsofindia.com/my-india/government/list-of-presidents-of-india |archive-date=28 August 2017 |access-date=25 October 2017 |website=www.mapsofindia.com |language=en}}</ref>
+|-
+|-
+! rowspan="4" |[[Presidency of A. P. J. Abdul Kalam|11]]
+| rowspan="4" |[[File:A. P. J. Abdul Kalam.jpg|100px]]
+| rowspan="4" scope="row" |'''[[A. P. J. Abdul Kalam]]'''<br />{{small|(1931–2015)}}
+| 25 July 2002
+| 25 July 2007
+| rowspan="3" |[[Principal Scientific Adviser to the Government of India]]
+| rowspan="3" |[[Krishan Kant]] (2002)
+----
+[[Bhairon Singh Shekhawat]]
+(2002–2007)
+| rowspan="3" |[[Independent politician|Independent]]
+| rowspan="3" style="background:{{party color|Independent politician}};" |&nbsp;
+|-
+| colspan="2" |[[2002 Indian presidential election|2002]]
+|-
+| colspan="2" |5 years
+|-
+| colspan="6" |<small>Kalam was an educator and engineer who played a leading role in the development of India's ballistic missile and nuclear weapons programs.<ref>{{Cite book |last1=Ramana |first1=M. V. |url=https://books.google.com/books?id=IjZA-bQde1wC&q=%22Abdul+Kalam%22+%22%22Pokhran-II%22&pg=RA1-PA169 |title=Prisoners of the Nuclear Dream |last2=Reddy, C. Rammanohar |publisher=Orient Longman |year=2002 |isbn=978-81-250-2477-4 |location=New Delhi |page=169 |archive-url=https://web.archive.org/web/20140921180803/http://books.google.com/books?id=IjZA-bQde1wC&pg=RA1-PA169&dq=%22Abdul+Kalam%22+%22%22Pokhran-II%22 |archive-date=21 September 2014 |url-status=live}}</ref> He also received the [[Bharat Ratna]]. He was popularly known as "People's President".<ref name="Misra">{{Cite book |last1=Tyagi |first1=Kavita |url=https://books.google.com/books?id=N3ixJ62qwqcC&pg=PA124 |title=Basic Technical Communication |last2=Misra |first2=Padma |date=23 May 2011 |publisher=PHI Learning Pvt. Ltd. |isbn=978-81-203-4238-5 |page=124 |access-date=2 May 2012 |archive-url=https://web.archive.org/web/20140103071204/http://books.google.com/books?id=N3ixJ62qwqcC&pg=PA124 |archive-date=3 January 2014 |url-status=live}}</ref><ref>{{Cite news |date=24 July 2007 |title='Kalam was real people's President' |work=Hindustan Times |agency=Indo-Asian News Service |url=http://www.hindustantimes.com/StoryPage/FullcoverageStoryPage.aspx?id=d1dfada8-d9b3-4783-ad6a-44f56165dd9fWho%20will%20be%20India%27s%20next%20President_Special |url-status=dead |access-date=2 May 2012 |archive-url=https://web.archive.org/web/20090511002324/http://www.hindustantimes.com/StoryPage/FullcoverageStoryPage.aspx?id=d1dfada8-d9b3-4783-ad6a-44f56165dd9fWho%20will%20be%20India%27s%20next%20President_Special |archive-date=11 May 2009}}</ref><ref>{{Cite news |last=Perappadan |first=Bindu Shajan |date=14 April 2007 |title=The people's President does it again |work=[[The Hindu]] |location=Chennai, India |url=http://www.hindu.com/2007/04/14/stories/2007041411130100.htm |url-status=dead |access-date=2 May 2012 |archive-url=https://web.archive.org/web/20120125233936/http://www.hindu.com/2007/04/14/stories/2007041411130100.htm |archive-date=25 January 2012}}</ref></small>
+|-
+! rowspan="4" |[[Presidency of Ram Nath Kovind|14]]
+| rowspan="4" |[[File:Ram Nath Kovind official portrait.jpg|100px]]
+| rowspan="4" scope="row" |'''[[Ram Nath Kovind]]'''<br />{{small|(b.1945)}}
+| 25 July 2017
+| 25 July 2022
+| rowspan="3" |[[List of Governors of Bihar|Governor of Bihar]]
+| rowspan="3" |[[Mohammad Hamid Ansari]] (2017)
+----
+[[Venkaiah Naidu]] (2017–2022)
+| rowspan="3" |[[Bharatiya Janata Party]]
+| rowspan="3" style="background:{{party color|Bharatiya Janata Party}};" |&nbsp;
+|-
+| colspan="2" |[[2017 Indian presidential election|2017]]
+|-
+| colspan="2" |5 years
+|-
+| colspan="6" |<small>Kovind was [[governor of Bihar]] from 2015 to 2017 and a [[Member of Parliament, Rajya Sabha|Member of Parliament]] from 1994 to 2006. He is the second [[Dalit]] president (after [[K. R. Narayanan]]) and is the first president from the [[Bharatiya Janata Party]] (BJP) and is an active member of [[Rashtriya Swayamsevak Sangh]] (RSS) since his youth.<ref>{{Cite web |title=PresidentofIndia |url=http://presidentofindia.nic.in/profile-of-the-president.htm |url-status=live |archive-url=https://web.archive.org/web/20170909215104/http://presidentofindia.nic.in/profile-of-the-president.htm |archive-date=9 September 2017 |access-date=25 October 2017 |website=Presidents Secretariat |publisher=Government of India |language=en}}</ref></small>
+|-
+! rowspan="4" |[[Presidency of Droupadi Murmu|15]]
+| rowspan="4" |[[File:Droupadi Murmu POI official portrait.jpg|150x150px]]
+| rowspan="4" scope="row" |'''[[Droupadi Murmu]]'''<br />{{small|(b.1958)}}
+| 25 July 2022
+| ''Incumbent''
+| rowspan="3" |[[List of Governors of Jharkhand|Governor of Jharkhand]]
+| rowspan="3" |[[Venkaiah Naidu]] (2022)
+----
+[[Jagdeep Dhankhar]] (2022–2025)
+----
+[[C. P. Radhakrishnan]](2025-)
+| rowspan="3" |[[Bharatiya Janata Party]]
+| rowspan="3" style="background:{{party color|Bharatiya Janata Party}};" |&nbsp;
+|-
+| colspan="2" |[[2022 Indian presidential election|2022]]
+|-
+| colspan="2" |{{age in years and days|2022|07|25}}
+|-
+| colspan="6" |<small>Murmu was [[governor of Jharkhand]] from 2015 to 2021 and the [[Member of the Legislative Assembly (India)|Member]] of the [[Odisha Legislative Assembly]] from 2000 to 2009. She held several ministerial portfolios in [[Government of Odisha]]. She is the first [[Tribal]] and second female [[President of India]] and is the second president from the [[Bharatiya Janata Party]].</small>
+|}
+
+== List of vice presidents ==
+{{further|List of vice presidents of India}}
+{|class="wikitable sortable" style="text-align:center; margin-top:0.5em"
+|-
+!{{Tooltip|#|}}
+!class="unsortable"|Portrait
+!width=15%|Name<br>{{small|(birth–death)}}<ref>{{Cite web|title=Former Vice Presidents|url=https://vicepresidentofindia.nic.in/former-vice-Presidents|url-status=live|archive-url=https://web.archive.org/web/20180830100438/http://vicepresidentofindia.nic.in/former-vice-Presidents|archive-date=30 August 2018|access-date=2 March 2019|website=Vice President of India}}</ref>
+!Elected<br><small>(% votes)</small>
+!From
+!To
+!Time in office 
+!President
+! colspan="2" scope="col" class="unsortable" |Party
+|-
+!11
+|[[File:The Vice President Shri Bhairon Singh Shekhawat in a Traditional Rajasthani Turban during a book release function in New Delhi on January 27, 2004.jpg|100px|alt=Bhairon Singh Shekhawat]]
+|'''{{Sort|Shekhawat|[[Bhairon Singh Shekhawat]]}}'''<br><small>(1923–2010)</small>
+|[[2002 Indian vice presidential election|2002]]<br><small>(59.82%)</small>
+|19 August 2002
+|21 July 2007{{efn|name=Resigned|Resigned}}
+|{{age in years and days|2002|8|19|2007|7|21}}
+|{{Sort|Kalam|[[A. P. J. Abdul Kalam]]}}
+|rowspan="4"|[[Bharatiya Janata Party]]
+|rowspan=4 {{party color cell|Bharatiya Janata Party}}
+|-
+!13
+|[[File:Venkaiah Naidu official portrait.jpg|100px|alt=Venkaiah Naidu]]
+|'''{{Sort|Naidu|[[Venkaiah Naidu]]}}'''<br><small>(b. 1949)</small>
+|[[2017 Indian vice presidential election|2017]]<br><small>(67.89%)</small>
+|11 August 2017
+|11 August 2022
+|5 years
+|{{Sort|Kovind|[[Ram Nath Kovind]]}}
+|-
+!14
+|[[File:Shri Jagdeep Dhankhar official portrait (2) (cropped).jpg|alt=Jagdeep Dhankhar|123x123px]]
+|'''{{Sort|Dhankhar|[[Jagdeep Dhankhar]]}}'''<br><small>(b. 1951)</small>
+|[[2022 Indian vice presidential election|2022]]<br><small>(74.5%)</small>
+|11 August 2022
+|21 July 2025{{efn|name=Resigned}}
+|{{age in years and days|2022|8|11|2025|07|21}}
+|rowspan=2|{{Sort|Murmu|[[Droupadi Murmu]]}}
+|-
+!15
+|[[File:Shri C P Radhakrishnan, Honourable Vice President of India.jpg|100x|alt=C. P. Radhakrishnan|120x120px]]
+|'''{{Sort|Radhakrishnan|[[C. P. Radhakrishnan]]}}'''<br><small>(b. 1957)</small>
+|[[2025 Indian vice presidential election|2025]]<br><small>(60.10%)</small>
+|12 September 2025
+|Incumbent 
+|{{age in years and days|2025|09|12|}}
+|}
+Note that it refers to nomination by alliance, as the offices of Vice President are apolitical.
+
+== List of prime ministers ==
+{{further|List of prime ministers of India}}
+{| class="wikitable sortable" style="text-align:center; width:100%; margin-top:0.5em"
+|- style="text-align: center; vertical-align: middle;"
+!{{Abbr|#|No.}}
+!Portrait
+!Name
+{{Small|<br/>(born {{ndash}} died)}}
+!From
+!To
+!Time in office 
+!Lok Sabha
+!Ministry
+!Constituency
+!Colspan=2|Party 
+|- style="text-align: center; vertical-align: middle;"
+| rowspan="3" |'''[[Premiership of Atal Bihari Vajpayee|1]]'''
+| rowspan="3" |[[File:Atal Bihari Vajpayee (crop 2).jpg|100px]]
+| rowspan="3" |[[Atal Bihari Vajpayee]]
+{{Small|<br/>(1924 {{ndash}} 2018)}}
+|{{efn|name=Form|that time, alliance weren't formed}}16 May 1996
+|1 June 1996{{efn|name=Form}}{{Efn|Resigned}}
+| rowspan="3" |6 years, 80 days
+|[[11th Lok Sabha|11th]]
+| [[First Vajpayee ministry|Vajpayee l]]
+| rowspan="3" |[[Lucknow (Lok Sabha constituency)|Lucknow]]
+| rowspan="6" |[[Bharatiya Janata Party]]
+| rowspan="6" style="background:{{party color|Bharatiya Janata Party}};" |&nbsp;
+|- style="vertical-align: middle; text-align: center;"
+| 19 March 1998
+| 13 October 1999
+| [[12th Lok Sabha|12th]]
+| [[Second Vajpayee ministry|Vajpayee II]]
+|- style="vertical-align: middle; text-align: center;"
+| 13 October 1999
+| 22 May 2004
+| [[13th Lok Sabha|13th]]
+| [[Third Vajpayee ministry|Vajpayee III]]
+|- style="vertical-align: middle; text-align: center;"
+| rowspan="3" |'''[[Premiership of Narendra Modi|2]]'''
+| rowspan="3" |[[File:Prime Minister of India Narendra Modi.jpg|100px]]
+| rowspan="3" |[[Narendra Modi]]
+{{Small|<br/>(born 1950)}}
+|26 May 2014
+|30 May 2019
+| rowspan="3" |{{age in years and days|2014|5|26}}
+| [[16th Lok Sabha|16th]]
+| [[First Modi ministry|Modi I]]
+| rowspan="3" |[[Varanasi (Lok Sabha constituency)|Varanasi]]
+|- style="vertical-align: middle; text-align: center;"
+| 30 May 2019
+| 9 June 2024
+| [[17th Lok Sabha|17th]]
+| [[Second Modi ministry|Modi II]]
+|- style="vertical-align: middle; text-align: center;"
+| 9 June 2024
+| [[Incumbent]]
+| [[18th Lok Sabha|18th]]
+|  [[Third Modi ministry|Modi III]]
+|}
+
+=== List of deputy prime ministers ===
+{{further|List of deputy prime ministers of India}}
+{| class="wikitable sortable"
+|-
+! rowspan="2" style="background:#f93; color:white;"| No.
+! rowspan="2" style="background:#f93; color:white;"| Deputy Prime minister
+! rowspan="2" style="background:#f93; color:white;"| Portrait
+! colspan="3" style="background:#f93; color:white;"| Term in office
+! rowspan="2" style="background:#f93; color:white;"| Lok Sabha
+! rowspan="2" style="background:#f93; color:white;"| Prime Minister
+! rowspan="2" style="background:#f93; color:white;"| Constituency
+|-
+! style="background:#f93; color:white;"| Start
+! style="background:#f93; color:white;"| End
+! style="background:#f93; color:white;"| Tenure
+|- style="text-align: center;"        |- style="text-align: center;"
+| rowspan="2" |1
+| rowspan="2" |[[L. K. Advani]]
+| rowspan="2" |[[File:Lkadvani.jpg|100px]]
+| rowspan="2" |29 June 2002
+| rowspan="2" |22 May 2004
+| rowspan ="2" | {{age in years and days|2002|6|29|2004|5|22}}
+|[[13th Lok Sabha|13th]]
+| [[Atal Bihari Vajpayee]]
+| rowspan="2" |[[Gandhinagar (Lok Sabha constituency)|Gandhinagar]]
+|} {{notelist}}
+
+==List of current chairpersons (with their deputies) and speakers (with their deputies)==
+
+===Rajya Sabha===
+{| class="wikitable" style="text-align:center;"
+! House
+! [[List of vice presidents of India|Chairperson]]{{efn|[[Vice President of India]] is the ''[[ex-officio]]'' Chairperson of the Rajya Sabha.}}
+! colspan="2" scope="col" | Party
+! [[Deputy Chairperson of the Rajya Sabha|Deputy Chairperson]]
+! colspan="2" scope="col" | Party 
+|-
+| [[Rajya Sabha]]
+| [[C. P. Radhakrishnan]]
+| [[Bharatiya Janata Party|BJP]]
+| style="background-color: {{party color|Bharatiya Janata Party}}"|
+| [[Harivansh Narayan Singh|Harivansh]]
+| [[List of nominated members of the Rajya Sabha|NOM]]
+| style="background-color: {{party color|Nominated (India)}}"|
+|}
+
+===Lok Sabha===
+{| class="wikitable" style="text-align:center;"
+! House
+! [[Speaker of the Lok Sabha|Speaker]]
+! colspan="2" scope="col" | Party
+! [[Deputy Speaker of the Lok Sabha|Deputy Speaker]]
+! colspan="2" scope="col" | Party 
+|-
+| [[Lok Sabha]]
+| [[Om Birla]]
+| [[Bharatiya Janata Party|BJP]]
+| style="background-color: {{party color|Bharatiya Janata Party}}"|
+| ''Vacant''
+| N/A
+| style="background-color: {{party color|Vacant}}"|
+|}
+
+===State Legislative Councils===
+This is the list of current Chairpersons and Deputy Chairpersons of the [[State legislative councils of India|legislative councils]] of the [[States of India|Indian states]]:
+
+{| class="wikitable" style="text-align:center;"
+|-
+! State
+! Chairperson
+! colspan="2" scope="col" | Party
+! Deputy Chairperson                          
+! colspan="2" scope="col" | Party
+|-
+| [[Chairperson of the Bihar Legislative Council|Bihar]]
+| [[Awadhesh Narain Singh ]]<br />
+| [[Bhartiya Janata Party|BJP]]
+| style="background-color: {{party color|Bhartiya Janata Party}}"|                                   
+| Ram Bachan Rai                                   
+| [[Janata Dal (United)|JD(U)]]
+| style="background-color: {{party color|Janata Dal (United)}}"|
+|-
+| [[Chairperson of the Maharashtra Legislative Council|Maharashtra]]
+| [[Ram Shinde]]                                  
+| [[Bharatiya Janata Party|BJP]]
+| style="background-color: {{party color|Bharatiya Janata Party}}"|
+| [[Sachin Ahir]]                                   
+| [[Shiv Sena (2022-present)|SS]]
+| style="background-color: {{party color|Shiv Sena}}"|
+|-
+| [[Chairperson of the Uttar Pradesh Legislative Council|Uttar Pradesh]]
+|[[Kunwar Manvendra Singh]]
+| [[Bharatiya Janata Party|BJP]]
+| style="background-color: {{party color|Bharatiya Janata Party}}"|
+| ''Vacant''
+| N/A
+| style="background-color: {{party color|Vacant}}"|
+|}
+
+===Legislative Assemblies===
+This is the list of current Speakers and Deputy Speakers of the [[State legislative assemblies of India|legislative assemblies]] of the [[States and union territories of India|Indian states and union territories]]:<ref>{{cite web |url=http://legislativebodiesinindia.nic.in/Presidingofficer.htm |title=LIST OF CHAIRMEN / SPEAKERS/ DEPUTY CHAIRMEN / DEPUTY SPEAKERS / SECRETARIES GENERAL / PRINCIPAL SECRETARIES / SECRETARIES OF PARLIAMENT AND STATE / UNION TERRITORY LEGISLATURES IN INDIA |date=23 August 2021 |website=legislativebodiesinindia.nic.in}}</ref>
+
+{| class="wikitable" style="text-align:center;"
+|-
+! States
+! Speaker
+! colspan="2" scope="col" | Party
+!Deputy Speaker                   
+! colspan="2" scope="col" | Party
+|-
+| [[List of speakers of the Andhra Pradesh Legislative Assembly|Andhra Pradesh]]
+| [[Chintakayala Ayyanna Patrudu]]
+| [[Telugu Desam Party|TDP]]
+| style="background-color: {{party color|Telugu Desam Party}}"|
+| [[Raghu Rama Krishna Raju]]
+| [[Telugu Desam Party|TDP]]
+| style="background-color: {{party color|Telugu Desam Party}}"|
+|-
+| [[List of speakers of the Arunachal Pradesh Legislative Assembly|Arunachal Pradesh]]
+| [[Tesam Pongte]]
+| [[Bharatiya Janata Party|BJP]]
+| style="background-color: {{party color|Bharatiya Janata Party}}"|
+| [[Kardo Nyigyor]]
+| [[Bharatiya Janata Party|BJP]]
+| style="background-color: {{party color|Bharatiya Janata Party}}"|
+|-
+| [[List of speakers of the Assam Legislative Assembly|Assam]]
+| [[Ranjeet Kumar Dass]]
+| [[Bharatiya Janata Party|BJP]]
+| style="background-color: {{party color|Bharatiya Janata Party}}"|
+|[[Habbey Teron]]
+| [[Bharatiya Janata Party|BJP]]
+| style="background-color: {{party color|Bharatiya Janata Party}}"|
+|-
+| [[List of speakers of the Bihar Legislative Assembly|Bihar]]
+| [[Prem Kumar (politician)|Prem Kumar]]
+| [[Bharatiya Janata Party|BJP]]
+| style="background-color: {{party color|Bharatiya Janata Party}}"|
+| [[Narendra Narayan Yadav]]
+| [[Janata Dal (United)|JD(U)]]
+| style="background-color: {{party color|Janata Dal (United)}}"|
+|-
+| [[List of speakers of the Chhattisgarh Legislative Assembly|Chhattisgarh]]
+| [[Raman Singh]]
+| [[Bharatiya Janata Party|BJP]]
+| style="background-color: {{party color|Bharatiya Janata Party}}"|
+| ''Vacant''
+| N/A
+| 
+|-
+| [[List of speakers of the Goa Legislative Assembly|Goa]]
+| [[Ganesh Gaonkar]]
+| [[Bharatiya Janata Party|BJP]]
+| style="background-color: {{party color|Bharatiya Janata Party}}"|
+|[[Joshua D'Souza]]
+| [[Bharatiya Janata Party|BJP]]
+| style="background-color: {{party color|Bharatiya Janata Party}}"| 
+|-
+| [[List of speakers of the Gujarat Legislative Assembly|Gujarat]]
+| [[Shankar Chaudhary]]
+| [[Bharatiya Janata Party|BJP]]
+| style="background-color: {{party color|Bharatiya Janata Party}}"|
+| [[Purnesh Modi]]
+| [[Bharatiya Janata Party|BJP]]
+| style="background-color: {{party color|Bharatiya Janata Party}}"|
+|-
+| [[List of speakers of the Haryana Legislative Assembly|{{visible anchor|Haryana}}]]
+| [[Harvinder Kalyan]]
+| [[Bharatiya Janata Party|BJP]]
+| style="background-color: {{party color|Bharatiya Janata Party}}"|
+| [[Krishan Lal Middha]]
+| [[Bharatiya Janata Party|BJP]]
+| style="background-color: {{party color|Bharatiya Janata Party}}"|
+|-
+| [[List of speakers of the Madhya Pradesh Legislative Assembly|Madhya Pradesh]]
+| [[Narendra Singh Tomar]]
+| [[Bharatiya Janata Party|BJP]]
+| style="background-color: {{party color|Bharatiya Janata Party}}"|
+| ''Vacant''
+| N/A
+| style="background-color: {{party color|Vacant}}"|
+|-
+| [[List of speakers of the Maharashtra Legislative Assembly|Maharashtra]]
+| [[Rahul Narwekar]]
+| [[Bharatiya Janata Party|BJP]]
+| style="background-color: {{party color|Bharatiya Janata Party}}"|
+| [[Anna Bansode]]
+| [[Nationalist Congress Party|NCP]]
+|style="background-color: {{party color|Nationalist Congress Party }}"|
+|- 
+| [[List of speakers of the Manipur Legislative Assembly|Manipur]]
+| [[Thokchom Satyabrata Singh]]
+| [[Bharatiya Janata Party|BJP]]
+| style="background-color: {{party color|Bharatiya Janata Party}}"|
+| [[Kongkham Robindro Singh]]
+| [[Bharatiya Janata Party|BJP]]
+| style="background-color: {{party color|Bharatiya Janata Party}}"|
+|-
+| [[List of speakers of the Meghalaya Legislative Assembly|Meghalaya]]
+| [[Thomas A. Sangma]]
+| [[National People's Party (India)|NPP]]
+| style="background-color: {{party color|National People's Party (India)}}"|
+| [[Limison D. Sangma]]
+| [[National People's Party (India)|NPP]]
+| style="background-color: {{party color|National People's Party (India)}}"|
+|-
+| [[List of speakers of the Nagaland Legislative Assembly|Nagaland]]
+| [[Sharingain Longkümer]]
+| [[Naga People's Front|NPF]]
+| style="background-color: {{party color|Naga People's Front}}"|
+| [[S. Toiho Yeptho]]
+| [[Naga People's Front|NPF]]
+| style="background-color: {{party color|Naga People's Front}}"|
+|-
+| [[List of speakers of the Odisha Legislative Assembly|Odisha]]
+| [[Surama Padhy]]
+| [[Bharatiya Janata Party|BJP]]
+| style="background-color: {{party color|Bharatiya Janata Party}}"|
+| [[Bhabani Shankar Bhoi]]
+|  [[Bharatiya Janata Party|BJP]]
+| style="background-color: {{party color|Bharatiya Janata Party}}"|
+|-
+| [[List of speakers of the Rajasthan Legislative Assembly|Rajasthan]]
+| [[Vasudev Devnani]]
+| [[Bharatiya Janata Party|BJP]]
+| style="background-color: {{party color|Bharatiya Janata Party}}"|
+| ''Vacant''
+| N/A 
+| style="background-color: {{party color|Vacant}}"|
+|-
+| [[List of speakers of the Sikkim Legislative Assembly|Sikkim]]
+| [[Mingma Narbu Sherpa]]
+| [[Sikkim Krantikari Morcha|SKM]]
+| style="background-color: {{party color|Sikkim Krantikari Morcha}}"|
+| [[Raj Kumari Thapa]]
+| [[Sikkim Krantikari Morcha|SKM]]
+| style="background-color: {{party color|Sikkim Krantikari Morcha}}"|
+|-
+| [[List of speakers of the Tripura Legislative Assembly|Tripura]]
+| [[Ram Pada Jamatia]]
+| [[Bharatiya Janata Party|BJP]]
+| style="background-color: {{party color|Bharatiya Janata Party}}"|
+| [[Ram Prasad Paul]]
+| [[Bharatiya Janata Party|BJP]]
+| style="background-color: {{party color|Bharatiya Janata Party}}"|
+|-
+| [[List of speakers of the Uttarakhand Legislative Assembly|Uttarakhand]]
+| [[Ritu Khanduri Bhushan]]
+| [[Bharatiya Janata Party|BJP]]
+| style="background-color: {{party color|Bharatiya Janata Party}}"|
+| ''Vacant''
+| N/A 
+| style="background-color: {{party color|Vacant}}"|
+|-
+| [[List of speakers of the Uttar Pradesh Legislative Assembly|Uttar Pradesh]]
+| [[Satish Mahana]]
+| [[Bharatiya Janata Party|BJP]]
+| style="background-color: {{party color|Bharatiya Janata Party}}"|
+| ''Vacant''
+| N/A
+| style="background-color: {{party color|Vacant}}"|
+|-
+|[[West Bengal Legislative Assembly|West Bengal]]
+|[[Rathindra Bose]]
+| [[Bharatiya Janata Party|BJP]]
+| style="background-color: {{party color|Bharatiya Janata Party}}"|
+| ''Vacant''
+| N/A
+| style="background-color: {{party color|Vacant}}"|
+|}
+{| class="wikitable" style="text-align:center;"
+|-
+! Union Territories
+! Speaker
+! colspan="2" scope="col" | Party
+!Deputy Speaker                   
+! colspan="2" scope="col" | Party
+                   
+|-
+| [[List of speakers of the Delhi Legislative Assembly|Delhi]]
+| [[Vijendra Gupta]]
+| [[Bharatiya Janata Party|BJP]]
+| style="background-color: {{party color|Bharatiya Janata Party}}"|
+| [[Mohan Singh Bisht]]
+| [[Bharatiya Janata Party|BJP]]
+| style="background-color: {{party color|Bharatiya Janata Party}}"|   
+|-
+| [[List of speakers of the Puducherry Legislative Assembly|Puducherry]]
+| ''Vacant''
+| N/A
+| style="background-color: {{party color|Vacant}}"|
+| ''Vacant''
+| N/A
+| style="background-color: {{party color|Vacant}}"|            
+|}
+
+==List of opposition leaders==
+
+===State Legislative Councils===
+This is the list of current opposition leaders in the [[State legislative councils of India|legislative councils]] of the [[States of India|Indian states]]: 
+{| class="wikitable" style="text-align:center;"
+! State
+!Portrait
+! Name
+! colspan="2" scope="col" | Party
+|-
+| [[List of leaders of the opposition in the Karnataka Legislative Council|Karnataka]]
+|  [[File:Blank.svg|90x90px]]<!-- Do not use image placeholders per WP:IPH -->
+| [[Chalavadi Narayanaswamy]]
+| [[Bharatiya Janata Party]] 
+| style="background-color: {{party color|Bharatiya Janata Party}}"|           
+|-
+|}
+
+===State Legislative Assemblies===
+This is the list of current opposition leaders in the [[State legislative assemblies of India|legislative assemblies]] of the [[States and union territories of India|Indian states and union territories]]:<ref>{{Cite web|url=https://sansad.in/|title=Digital Sansad|website=Digital Sansad}}</ref>
+
+{| class="wikitable" style="text-align:center;"
+! State/UT 
+!Portrait
+! Name
+! colspan="2" scope="col" | Party 
+|-
+| [[List of leaders of the opposition in the Himachal Pradesh Legislative Assembly|Himachal Pradesh]]
+| [[File:Jai Ram Thakur (1).jpg|96x96px]]
+ | [[Jai Ram Thakur]]
+| rowspan="4" | [[Bharatiya Janata Party]]         
+| rowspan="4" style="background-color: {{party color|Bharatiya Janata Party}}"|      
+|-
+| [[List of leaders of the opposition in the Jammu and Kashmir Legislative Assembly|Jammu and Kashmir]]
+| [[File:Sunil Sharma.jpg|90x90px]]
+| [[Sunil Kumar Sharma (Jammu and Kashmir)|Sunil Kumar Sharma]]
+|-
+| [[List of leaders of the opposition in the Jharkhand Legislative Assembly|Jharkhand]]
+| [[File:Babulal Marandi.jpg|90px]]
+| [[Babulal Marandi]]
+|-
+| [[List of leaders of the opposition in the Karnataka Legislative Assembly|Karnataka]]
+| [[File:R. Ashoka.jpg|75px]]
+| [[R. Ashoka]] 
+|}
+
+== Member parties ==
+
+{{Main|List of National Democratic Alliance members}}
+
+As of March 2025, there are 39 political parties that are members of the alliance. The [[Bharatiya Janata Party]] and the [[National People's Party (India)|National People's Party]] are the only two political parties being recognised by the [[Election Commission of India]] as [[List of political parties in India|national parties]].<ref>{{Cite web |title=Here's the list of national parties in India now after Election Commission's rejig |url=https://www.indiatoday.in/india/story/full-list-of-national-political-parties-india-election-commission-bjp-congress-aam-aadmi-party-2358255-2023-04-10 |access-date=2023-07-18 |website=India Today |date=10 April 2023 |language=en |archive-date=23 September 2023 |archive-url=https://web.archive.org/web/20230923191417/https://www.indiatoday.in/india/story/full-list-of-national-political-parties-india-election-commission-bjp-congress-aam-aadmi-party-2358255-2023-04-10 |url-status=live }}</ref> Other parties in the alliance are either recognised as state level parties or unrecognised parties.
+
+== Candidates in elections ==
+=== Lok Sabha general elections ===
+{{Lists of National Democratic Alliance candidates in Indian general elections}}
+==Electoral performance==
+
+{{See also|National Democratic Alliance in Indian general elections}}
+
+{|class="wikitable sortable"
+|-
+!align=center|Election
+!Seats won
+!Change
+!Total votes
+!Share of votes
+!Swing
+!align=center|Status
+!NDA Leader
+|-
+|[[1998 Indian general election|1998]]
+|{{composition bar|265|543|hex={{party color|National Democratic Alliance}}}}
+|''New''
+|150,679,142
+|40.90%
+|''New''
+|{{yes2|Government}}
+| rowspan="3" |[[Atal Bihari Vajpayee]]
+|-
+|[[1999 Indian general election|1999]]
+|{{composition bar|302|543|hex={{party color|National Democratic Alliance}}}}
+|{{increase}}37
+|149,823,824
+|41.12%
+|{{increase}}3.84%
+|{{yes2|Government}}
+|-
+|[[2004 Indian general election|2004]]
+|{{composition bar|188|543|hex={{party color|National Democratic Alliance}}}}
+|{{decrease}}114
+|141,623,671
+|36.34%
+|{{decrease}}2.52%
+|{{no2|Opposition}}
+|-
+|[[2009 Indian general election|2009]]
+|{{composition bar|158|543|hex={{party color|National Democratic Alliance}}}}
+|{{decrease}}30
+|101,361,535
+|24.30%
+|{{decrease}}4.94%
+|{{no2|Opposition}}
+|[[L. K. Advani]]
+|-
+|[[2014 Indian general election|2014]]
+|{{composition bar|336|543|hex={{party color|National Democratic Alliance}}}}
+|{{increase}}178
+|211,784,403
+|38.66%
+|{{increase}}12.00%
+|{{yes2|Government}}
+| rowspan="3" |[[Narendra Modi]]
+|-
+|[[2019 Indian general election|2019]]
+|{{composition bar|353|543|hex={{party color|National Democratic Alliance}}}}
+|{{increase}}17
+|272,836,794
+|44.90%
+|{{increase}}10.28%
+|{{yes2|Government}}
+|-
+|[[2024 Indian general election|2024]]
+|{{composition bar|293|543|hex={{party color|National Democratic Alliance}}}}
+|{{decrease}}60
+|312,010,926
+|44.29%
+|{{decrease}}0.61%
+|{{yes2|Government}}
+|}
+{{Vertical bar chart|1998|265|1999|302|2004|188|2009|158|2014|336|2019|353|2024|318|full_name=All time-NDA Lok Sabha seat count|type=demographic|color=orange}}
+
+== Electoral performances since 2024 ==
+
+Since the [[2024 Indian general election]], 11 states and union territories have held their assembly elections. NDA has formed the government for 7 of those elections, including a return to power in [[Delhi]] and forming the government in [[West Bengal]] for the first time.
+
+{| class="wikitable sortable"
+! align="center" |Election
+!Year
+!Seats won
+!Change
+!Total votes
+!Share of votes
+!Swing
+! align="center" |Status
+!Leadership
+|-
+|[[Haryana]]
+|[[2024 Haryana Legislative Assembly election|2024]]
+|{{composition bar|48|90|hex={{party color|National Democratic Alliance}}}}
+|{{increase}} 8
+|5,548,800
+|39.94%
+|{{increase}} 3.45%
+|{{yes2|Government}}
+|[[Nayab Singh Saini]]
+|-
+|[[Jammu and Kashmir (union territory)|Jammu and Kashmir]]
+|[[2024 Jammu and Kashmir Legislative Assembly election|2024]]
+|{{composition bar|29|90|hex={{party color|National Democratic Alliance}}}}
+|''{{increase}}'' 4
+|14,62,225
+|25.63%
+| ''New'' |New
+|{{no|Opposition}}
+|[[Ravinder Raina]]
+|-
+|[[Maharashtra]]
+|[[2024 Maharashtra Legislative Assembly election|2024]]
+|{{composition bar|235|288|hex={{party color|National Democratic Alliance}}}}
+|''{{increase}}'' 49
+|31,849,405
+|49.30%
+| ''New'' |{{increase}} 7.14%
+|{{yes2|Government}}
+|[[Devendra Fadnavis]], [[Ajit Pawar]], [[Eknath Shinde]]
+|-
+|[[Jharkhand]]
+|[[2024 Jharkhand Legislative Assembly election|2024]]
+|{{composition bar|24|81|hex={{party color|National Democratic Alliance}}}}
+|{{decrease}} 3
+|6,807,719
+|38.14%
+|{{decrease}} 4.68%
+|{{no|Opposition}}
+|[[Babulal Marandi]]
+|-
+|[[Delhi]]
+|[[2025 Delhi Legislative Assembly election|2025]]
+|{{composition bar|48|70|hex={{party color|National Democratic Alliance}}}}
+|''{{increase}}'' 40
+|4,473,899
+|47.15%
+|{{increase}} 8.64%
+|{{yes2|Government}}
+|[[Rekha Gupta]]
+|-
+|[[Bihar]]
+|[[2025 Bihar Legislative Assembly election|2025]]
+|{{composition bar|202|243|hex={{party color|National Democratic Alliance}}}}
+|''{{increase}}'' 81
+|23,383,298
+|46.56%
+|''{{increase}}'' 9.30%
+|{{yes2|Government}}
+|[[Nitish Kumar]]
+|-
+|[[Assam]]
+|[[2026 Assam Legislative Assembly election|2026]]
+|{{composition bar|102|126|hex={{party color|National Democratic Alliance}}}}
+|''{{increase}}'' 27
+|1,04,03,165
+|48.01%
+|''{{increase}}'' 3.61%
+|{{yes2|Government}}
+|[[Himanta Biswa Sarma]]
+|-
+|[[Kerala]]
+|[[2026 Kerala Legislative Assembly election|2026]]
+|{{composition bar|3|140|hex={{party color|National Democratic Alliance}}}}
+|''{{increase}}'' 3
+|30,66,385
+|14.20%
+|''{{increase}}'' 1.79%
+|{{partial|Others}}
+|[[Rajeev Chandrasekhar]]
+|-
+|[[Puducherry (union territory)|Puducherry]]
+|[[2026 Puducherry Legislative Assembly election|2026]]
+|{{composition bar|18|30|hex={{party color|National Democratic Alliance}}}}
+|''{{increase}}'' 2
+| 335,177
+| 38.7%
+|''{{decrease}}'' 5.5%
+|{{yes2|Government}}
+|[[N. Rangaswamy]]
+|-
+|[[Tamil Nadu]]
+|[[2026 Tamil Nadu Legislative Assembly election|2026]]
+|{{composition bar|53|234|hex={{party color|National Democratic Alliance}}}}
+|''{{decrease}}'' 22
+|13,425,260
+|27.21%
+|''{{decrease}}'' 14.85%
+|{{partial|Others}}
+|[[Edappadi K. Palaniswami]]
+|-
+|[[West Bengal]] 
+|[[2026 West Bengal Legislative Assembly election|2026]]
+|{{composition bar|208|294|hex={{party color|National Democratic Alliance}}}}
+|''{{increase}}'' 130
+|29,224,804
+|45.92%
+|''{{increase}}'' 7.95%
+|{{yes2|Government}}
+|[[Suvendu Adhikari]]
+|}
+NDA retained in [[Haryana]], [[Maharashtra]], [[Bihar]], [[Assam]] and [[Puducherry (union territory)|Puducherry]]. It became opposition in [[Jammu and Kashmir (union territory)|Jammu & Kashmir]] and [[Jharkhand]]. It neither become in power nor in opposition in [[Kerala]] and [[Tamil Nadu]]. It returned to power in [[Delhi]] and formed the government formed the government formed the first time in [[West Bengal]].
+
+== Timeline ==
+{{Incomplete list|date=September 2020}}
+
+=== 1998 ===
+* The [[Bharatiya Janata Party]] (BJP) led National Democratic Alliance (NDA), as a pre-poll alliance, was formally launched on 15 May 1998, under the leadership of [[Atal Bihari Vajpayee]].
+* The [[Telugu Desam Party]] (TDP) extended outside support to the NDA, allowing Atal Bihari Vajpayee to become the first BJP Prime Minister.<ref>{{Cite web |date=1999-10-25 |title=Andhra Pradesh elections: Chandrababu Naidu sweeps polls, but reforms yet to pay off |url=https://www.indiatoday.in/magazine/states/story/19991025-andhra-pradesh-elections-chandrababu-naidu-sweeps-polls-but-reforms-yet-to-pay-off-781692-1999-10-24 |access-date=2024-10-09 |website=India Today |language=en}}</ref><ref>{{Cite web |title=Rediff On The NeT: Naidu says no to slice of government |url=https://m.rediff.com/election/1999/oct/11tdp.htm |access-date=2024-10-09 |website=m.rediff.com}}</ref>
+
+=== 1999 ===
+* The [[All India Anna Dravida Munnetra Kazhagam]] leader [[J. Jayalalithaa]] on 14 April 1999 withdrew from the NDA, leading to the collapse of the [[Second Vajpayee ministry]].
+
+=== 2004 ===
+* TDP withdrew from the NDA.<ref>{{Cite news |last=SHARMA |first=NIDHI |date=2015-02-18 |title=Balancing act? TDP talks of leaving NDA if TRS joins the government |url=https://economictimes.indiatimes.com/news/politics-and-nation/balancing-act-tdp-talks-of-leaving-nda-if-trs-joins-the-government/articleshow/46280719.cms?from=mdr |access-date=2024-10-09 |work=The Economic Times |issn=0013-0389}}</ref>
+
+=== 2009 ===
+* The [[Telangana Rashtra Samithi]] in [[United Andhra Pradesh]], joined the NDA on 10 May 2009<ref>{{Cite web |date=2009-05-10 |title=TRS formally joins NDA fold |url=https://www.hindustantimes.com/india/trs-formally-joins-nda-fold/story-ADLEUYShtslTdj2BnaOjWP.html |access-date=2023-03-12 |website=Hindustan Times |language=en |archive-date=23 September 2023 |archive-url=https://web.archive.org/web/20230923191926/https://www.hindustantimes.com/india-news |url-status=live }}</ref><ref>{{Cite web |title=Discontent in TRS over joining NDA |url=https://www.indiatoday.in/elections-south/andhra-pradesh/story/discontent-in-trs-over-joining-nda-47292-2009-05-12 |access-date=2023-03-12 |website=India Today |date=13 May 2009 |language=en |archive-date=23 September 2023 |archive-url=https://web.archive.org/web/20230923191929/https://www.indiatoday.in/elections-south/andhra-pradesh/story/discontent-in-trs-over-joining-nda-47292-2009-05-12 |url-status=live }}</ref> and subsequently denied the fact that it joined NDA and clarified that they only extended the support.<ref>{{Cite web |title=TRS denies joining NDA |url=https://www.indiatoday.in/election-news/story/trs-denies-joining-nda-47196-2009-05-10 |access-date=2023-03-12 |website=India Today |date=11 May 2009 |language=en |archive-date=23 September 2023 |archive-url=https://web.archive.org/web/20230923191923/https://www.indiatoday.in/election-news/story/trs-denies-joining-nda-47196-2009-05-10 |url-status=live }}</ref>
+* [[Indian National Lok Dal]] in [[Haryana]], joined the NDA on 19 September 2009,<ref>{{Cite web |date=2009-09-19 |title=INLD joins NDA |url=https://www.bjp.org/photo-gallery/haryana-janhit-congress-and-indian-national-lok-dal-joined-bjp-september-19-2009 |access-date=2024-08-28 |website=Hindustan Times |language=en |archive-date=28 August 2024|archive-url=https://web.archive.org/web/20240828000000/https://www.bjp.org/photo-gallery/haryana-janhit-congress-and-indian-national-lok-dal-joined-bjp-september-19-2009 |url-status=live }}</ref> but later withdrawed it.
+
+=== 2011 ===
+* [[Kuldeep Bishnoi]] led [[Haryana Janhit Congress (BL)]] Joined NDA.
+* [[Ramdas Athawale]] led [[Republican Party of India (A)]] Joined NDA.
+* [[Ajit Singh (politician, born 1939)|Ajit Singh]] led [[Rashtriya Lok Dal]] withdrawn from the NDA.
+
+=== 2012 ===
+;Presidential election
+{{Main|2012 Indian presidential election}}
+
+* NDA nominated [[P. A. Sangma]] as its presidential candidate who lost against UPA's [[Pranab Mukherjee]].
+;Vice-Presidential election
+{{Main|2012 Indian vice presidential election}}
+
+* [[Jaswant Singh]] was named as the candidate for the post of [[Vice-President of India|Vice-President]] against UPA's [[Mohammad Hamid Ansari|Hamid Ansari]]. Ansari won his second term in office.<ref>{{Cite news |date=16 July 2012 |title=NDA names Jaswant Singh as its vice-presidential candidate |url=http://timesofindia.indiatimes.com/india/NDA-names-Jaswant-Singh-as-its-vice-presidential-candidate/articleshow/14988576.cms |url-status=live |access-date=16 July 2012 |archive-url=https://web.archive.org/web/20120716143956/http://timesofindia.indiatimes.com/india/NDA-names-Jaswant-Singh-as-its-vice-presidential-candidate/articleshow/14988576.cms |archive-date=16 July 2012}}</ref>
+
+=== 2013 ===
+* On 16 June 2013, [[Nitish Kumar]] led [[Janata Dal (United)|Janta Dal United]] has withdrawn from NDA.
+* On 13 September 2013, [[Narendra Modi]] declared as PM candidate for [[2014 Indian general election|2014 Elections]].
+
+=== 2014 ===
+* On 1 January 2014, [[Marumalarchi Dravida Munnetra Kazhhagam]] leader Vaiko has announced that MDMK formally joined back to NDA.
+* The two small parties viz [[Kongunadu Munnetra Kazhagam]] and [[Indhiya Jananayaga Katchi]] have also joined NDA.
+* The BJP would like two more southern parties such as [[Desiya Murpokku Dravida Kazhagam]], [[Pattali Makkal Katchi]] to also join the alliance.<ref>{{Cite web |date=1 January 2014 |title=Can Modi's magic help win BJP allies? Three southern parties to decide soon |url=http://www.hindustantimes.com/india-news/allaboutnarendramodi/can-modi-help-win-bjp-new-allies-3-southern-parties-to-decide-soon/article1-1168371.aspx |url-status=dead |archive-url=https://web.archive.org/web/20140105012348/http://www.hindustantimes.com/india-news/allaboutnarendramodi/can-modi-help-win-bjp-new-allies-3-southern-parties-to-decide-soon/article1-1168371.aspx |archive-date=5 January 2014 |access-date=13 April 2014 |website=Hindustan Times}}</ref>
+* In [[Maharashtra]], two regional political outfits, [[Swabhimani Paksha]] and [[Rashtriya Samaj Paksha]], joined NDA in January.<ref>{{Cite web |date=7 January 2014 |title=Setback to AAP plans as Swabhimani Shetkari Sanghatana joins Sena-BJP led combine |url=http://articles.economictimes.indiatimes.com/2014-01-07/news/45955465_1_aam-aadmi-party-aap-plans-opposition-alliance |url-status=dead |archive-url=https://archive.today/20140114184127/http://articles.economictimes.indiatimes.com/2014-01-07/news/45955465_1_aam-aadmi-party-aap-plans-opposition-alliance |archive-date=14 January 2014 |access-date=13 April 2014 |website=The Economic Times}}</ref>
+* The coalition of five parties is termed as '''{{transliteration|mr|ISO|Mahāyuti}}''' ({{Langx|mr|महायुति|lit=Grand Alliance}}). So in Maharashtra now NDA alliance consist of 5 Parties viz BJP, [[Shiv Sena (1966–2022)|Shiv Sena]], [[Republican Party of India (Athvale)|Republican Party of India]], [[Swabhimani Paksha]] and [[Rashtriya Samaj Paksha]].<ref>{{Cite web |date=8 January 2014 |title=SSS joins NDA, threat to NCP |url=http://archive.indianexpress.com/news/sss-joins-nda-threat-to-ncp/1216628/ |url-status=live |archive-url=https://web.archive.org/web/20140304174011/http://archive.indianexpress.com/news/sss-joins-nda-threat-to-ncp/1216628/ |archive-date=4 March 2014 |access-date=13 April 2014 |website=The Indian Express}}</ref>
+* On 23 February 2014, [[Rashtriya Lok Samta Party|Rashtriya Lok Samata Party]] led by [[Upendra Kushwaha]] joined NDA and will be contesting at 3 Lok Sabha seats in Bihar.<ref>{{Cite web |date=23 February 2014 |title=LS polls: BJP joins hands with Upendra Kushwaha's Rashtriya Lok Samata Party – IBNLive |url=http://ibnlive.in.com/news/ls-polls-bjp-joins-hands-with-upendra-kushwahas-rashtriya-lok-samata-party/453844-81.html |url-status=dead |archive-url=https://web.archive.org/web/20140302214056/http://ibnlive.in.com/news/ls-polls-bjp-joins-hands-with-upendra-kushwahas-rashtriya-lok-samata-party/453844-81.html |archive-date=2 March 2014 |access-date=13 April 2014 |publisher=Ibnlive.in.com}}</ref>
+* On 27 February 2014 [[Lok Janshakti Party]] led by [[Ram Vilas Paswan]] re-joined NDA. It would contest 7 Lok Sabha seats in [[Bihar]] during [[2014 Indian general election|2014 elections]].<ref>{{Cite news |title=LJP rejoins NDA, would contest 7 seats in Bihar in 2014 Elections |publisher=news.biharprabha.com |agency=Indo-Asian News Service |url=http://news.biharprabha.com/2014/02/ljp-rejoins-nda-would-contest-7-seats-in-bihar-in-2014-elections/ |url-status=live |access-date=28 February 2014 |archive-url=https://web.archive.org/web/20140305102429/http://news.biharprabha.com/2014/02/ljp-rejoins-nda-would-contest-7-seats-in-bihar-in-2014-elections/ |archive-date=5 March 2014}}</ref>
+* [[Desiya Murpokku Dravida Kazhagam|DMDK]] will be fighting Lok Sabha Election through an alliance with BJP led NDA.<ref>{{Cite web |last=Panwar |first=Preeti |date=26 February 2014 |title=Confirmed: DMDK-BJP form alliance in Tamil Nadu for LS polls |url=https://www.oneindia.com/india/confirmed-dmdk-bjp-form-alliance-in-tamil-nadu-for-lok-sabha-polls-1402705.html |url-status=live |archive-url=https://web.archive.org/web/20140304213742/http://news.oneindia.in/india/confirmed-dmdk-bjp-form-alliance-in-tamil-nadu-for-lok-sabha-polls-1402705.html |archive-date=4 March 2014 |access-date=13 April 2014 |publisher=Oneindia}}</ref>
+* [[Pattali Makkal Katchi]] led Social Democratic Alliance are the other allies of NDA in [[Tamil Nadu]].
+* [[Maharashtra Navnirman Sena]] : Its President, [[Raj Thackeray]] announced external support to NDA on 9 March 2014 which is marked as Party's formation day, supporting Narendra Modi as Prime Ministerial Candidate.
+* [[Indian National Lok Dal]] : Its Gen. Sec., Sh. [[Ajay Singh Chautala]] announced external support to NDA, supporting Sh. Narendra Modi as Prime Ministerial Candidate.
+* [[Lok Satta Party]] : President Shri J P Narayan announced external support to NDA, supporting Sh. Narendra Modi as Prime Ministerial Candidate
+* [[All India NR Congress]] (AINRC) formally joined NDA on 13 March 2014 and will be contesting in [[Puducherry (Lok Sabha constituency)|Puducherry]].<ref name="Dutta">{{Cite web |last=Dutta |first=Debjani |date=13 March 2014 |title=Rangasamy in NDA, Names Ex-Speaker as LS Candidate |url=http://www.newindianexpress.com/states/tamil_nadu/Rangasamy-in-NDA-Names-Ex-Speaker-as-LS-Candidate/2014/03/13/article2106172.ece |url-status=dead |archive-url=https://web.archive.org/web/20140407133632/http://www.newindianexpress.com/states/tamil_nadu/Rangasamy-in-NDA-Names-Ex-Speaker-as-LS-Candidate/2014/03/13/article2106172.ece |archive-date=7 April 2014 |access-date=13 April 2014 |website=The New Indian Express}}</ref>
+* On 6 April 2014, [[Telugu Desam Party]] rejoined the NDA after breaking the alliance in 2004 following the general election defeat.<ref>{{Cite web |date=6 April 2014 |title=TDP back to NDA |url=http://indianexpress.com/article/india/politics/tdp-back-in-nda-ties-up-with-bjp-for-ls-andhra-pradesh-state-polls/ |url-status=live |archive-url=https://web.archive.org/web/20140515005342/http://indianexpress.com/article/india/politics/tdp-back-in-nda-ties-up-with-bjp-for-ls-andhra-pradesh-state-polls/ |archive-date=15 May 2014 |access-date=14 May 2014 |website=The New Indian Express}}</ref>
+* [[Shiv Sena (1966–2022)|Shiv Sena]] Though Shiv Sena has quit Mahayuti in Maharashtra, before [[2014 Maharashtra Legislative Assembly election|Maharashtra Legislative Assembly Elections 2014]], but has decided to remain with NDA at the centre.<ref>{{Cite web |title=Shiv Sena to stay in NDA: Shiv Sena |url=http://thecitynews.in/shiv-sena-stay-nda-shiv-sena/ |url-status=live |archive-url=https://web.archive.org/web/20141002021642/http://thecitynews.in/shiv-sena-stay-nda-shiv-sena/ |archive-date=2 October 2014 |access-date=2 October 2014 |website=THE CITY NEWS}}</ref>
+* [[All Jharkhand Students Union]] clinched an alliance with BJP for [[2014 Jharkhand Legislative Assembly election|Jharkhand Assembly elections]] under which its junior partner will contest eight of the 81 seats in the state.<ref>{{Cite web |title=BJP clinches deal with AJSU in Jharkhand |url=http://www.newsx.com/national/nation/item/28282-bjp-clinches-deal-with-ajsu-in-jharkhand/ |url-status=dead |archive-url=https://web.archive.org/web/20141104202917/http://www.newsx.com/national/nation/item/28282-bjp-clinches-deal-with-ajsu-in-jharkhand/ |archive-date=4 November 2014}}</ref>
+
+=== 2015 ===
+* [[Bharatiya Janata Party]] on 27 February 2015 clinched an alliance with [[Jammu and Kashmir Peoples Democratic Party|People's Democratic Party]] for [[Government of Jammu and Kashmir|Government]] Formation in [[Jammu and Kashmir (state)|Jammu and Kashmir]] under which its [[List of Chief Ministers of Jammu and Kashmir|CM]] will be from PDP.<ref>{{Cite web |date=27 February 2015 |title=JK govt formation: PM Modi to attend swearing in of PDP-BJP govt led by Mufti Sayeed |url=http://indianexpress.com/article/india/india-others/mufti-to-head-25-member-cabinet-pm-to-attend-his-swearing-in-on-sunday/ |url-status=live |archive-url=https://web.archive.org/web/20151002024138/http://indianexpress.com/article/india/india-others/mufti-to-head-25-member-cabinet-pm-to-attend-his-swearing-in-on-sunday/ |archive-date=2 October 2015 |access-date=28 February 2015 |website=The Indian Express}}</ref>
+* In the month of November, BJP alliance lost the legislative assembly election in [[2015 Bihar Legislative Assembly election|Bihar]] to the [[Mahagathbandhan (Bihar)|Mahagathbandhan]] comprising [[Janata Dal (United)|JD(U)]], [[Rashtriya Janata Dal|RJD]] and the [[Indian National Congress|INC]].
+
+=== 2016 ===
+* In January 2016, [[Bharatiya Janata Party]] clinched an alliance with [[Bodoland People's Front]] in [[Assam]].<ref>{{Cite news |date=17 January 2016 |title=BJP forms alliance with Bodoland Peoples' Front for Assam elections |work=The Times of India |url=http://timesofindia.indiatimes.com/city/guwahati/BJP-forms-alliance-with-Bodoland-Peoples-Front-for-Assam-elections/articleshow/50617318.cms |url-status=live |access-date=29 January 2016 |archive-url=https://web.archive.org/web/20160118093936/http://timesofindia.indiatimes.com/city/guwahati/BJP-forms-alliance-with-Bodoland-Peoples-Front-for-Assam-elections/articleshow/50617318.cms |archive-date=18 January 2016}}</ref>
+* In March 2016, after a meeting with [[Asom Gana Parishad|AGP]] President [[Atul Bora]] and former Chief Minister [[Prafulla Kumar Mahanta]], BJP formed an alliance with [[Asom Gana Parishad]] for upcoming [[2016 Assam Legislative Assembly election|Assam legislative assembly election 2016]].<ref>{{Cite web |last1=Alok Pandey |last2=Ketki Angre |last3=Sandeep Phukan |date=4 March 2016 |title=BJP Teams Up With Asom Gana Parishad For Assam Polls |url=http://www.ndtv.com/india-news/bjp-teams-up-with-asom-gana-parishad-for-assam-polls-1283713 |url-status=live |archive-url=https://web.archive.org/web/20160304103544/http://www.ndtv.com/india-news/bjp-teams-up-with-asom-gana-parishad-for-assam-polls-1283713 |archive-date=4 March 2016 |access-date=5 March 2016 |website=NDTV.com}}</ref>
+* BJP also aligned with Rabha and Tiwa Tribe outfit Rabha Jatiya Aikya Manch and Tiwa Jatiya Aikya Manch.
+* In March 2016, BJP forged an alliance with Kerala-based [[Ezhava]] outfit [[Bharath Dharma Jana Sena]] Party for [[2016 Kerala Legislative Assembly election|Kerala Elections 2016]].<ref>{{Cite news |author=Radhakrishnan Kuttoor |date=10 August 2015 |title=Kerala BJP to ride the Dharma Jana Sena |work=The Hindu |url=https://www.thehindu.com/news/national/kerala/kerala-bjp-to-ride-the-dharma-jana-sena/article7521983.ece |access-date=5 March 2016 |archive-date=23 September 2023 |url-access=limited |archive-url=https://web.archive.org/web/20230923191924/https://www.thehindu.com/news/national/kerala/kerala-bjp-to-ride-the-dharma-jana-sena/article7521983.ece |url-status=live }}</ref>
+* Following BJP's victory in the Assam Legislative Assembly Elections 2016, the party formed an alliance of like-minded non-Congress parties in the Northeast, called the [[North-East Democratic Alliance]], consisting of 11 regional parties of Northeast India.
+* [[Himanta Biswa Sarma]], BJP leader from Assam has been appointed Convener of the regional alliance.
+* On 21 December 2016, Khandu was suspended from the party by the party president and [[Takam Pario]] was named as the next likely [[Chief Minister of Arunachal Pradesh]] replacing Khandu after [[People's Party of Arunachal]] suspended Khandu along with 6 other MLAs.<ref>{{Cite news |date=30 December 2016 |title=After Pema Khandu's suspension, Takam Pario to be new Chief Minister of Arunachal Pradesh, PPA Chairman says |work=[[The Times of India]] |url=http://timesofindia.indiatimes.com/india/takam-pario-to-be-new-chief-minister-of-arunachal-pradesh-ppa-chairman-says/articleshow/56250761.cms |url-status=live |access-date=11 January 2017 |archive-url=https://web.archive.org/web/20170101192857/http://timesofindia.indiatimes.com/india/takam-pario-to-be-new-chief-minister-of-arunachal-pradesh-ppa-chairman-says/articleshow/56250761.cms |archive-date=1 January 2017}}</ref><ref>{{Cite web |date=30 December 2016 |title=Takam Pario likely to be Arunachal CM in 2017 after PPA suspendsKhandu |url=http://www.firstpost.com/politics/takam-pario-likely-to-be-arunachal-cm-in-2017-after-ppa-suspends-pema-khandu-6-mlas-3180414.html |url-status=live |archive-url=https://web.archive.org/web/20170101134317/http://www.firstpost.com/politics/takam-pario-likely-to-be-arunachal-cm-in-2017-after-ppa-suspends-pema-khandu-6-mlas-3180414.html |archive-date=1 January 2017 |access-date=11 January 2017}}</ref><ref>{{Cite web |date=30 December 2016 |title=Takam Pario, the richest Arunachal MLA, may replace Pema Khandu as CM |work=Hindustan Times |url=http://www.hindustantimes.com/india-news/takam-pario-the-richest-mla-may-replace-pema-khandu-as-arunachal-pradesh-cm/story-vqnTyUSc01QcqOExcc9ueM.html |url-status=live |archive-url=https://web.archive.org/web/20170101205536/http://www.hindustantimes.com/india-news/takam-pario-the-richest-mla-may-replace-pema-khandu-as-arunachal-pradesh-cm/story-vqnTyUSc01QcqOExcc9ueM.html |archive-date=1 January 2017 |access-date=11 January 2017}}</ref>
+* In December 2016, Khandu proved majority on the floor of the [[Arunachal Pradesh Legislative Assembly|legislative assembly]] with 33 of the People's Party of Arunachal's 43 legislators joining the Bharatiya Janata Party as the BJP increased its strength to 45 and had the support of two independents. He became second Chief Minister of Arunachal Pradesh of Bharatiya Janata Party in [[Arunachal Pradesh]] after the 44 days lead [[Gegong Apang]] government in 2003.<ref>{{Cite web |date=January 2017 |title=Khandu wins musical chairs game for BJP |url=http://indianexpress.com/article/india/in-arunachal-cm-pema-khandu-wins-musical-chairs-game-for-bjp-4453844/ |url-status=live |archive-url=https://web.archive.org/web/20170103170948/http://indianexpress.com/article/india/in-arunachal-cm-pema-khandu-wins-musical-chairs-game-for-bjp-4453844/ |archive-date=3 January 2017 |access-date=11 January 2017}}</ref><ref>{{Cite web |date=3 January 2017 |title=Shifting to BJP, Pema Khandu drops 3 ministers, 2 advisors, 5 parliamentary secretaries |url=http://indianexpress.com/article/india/arunachal-shifting-to-bjp-pema-khandu-drops-3-ministers-2-advisors-5-parliamentary-secretaries-4455888/ |url-status=live |archive-url=https://web.archive.org/web/20170104193803/http://indianexpress.com/article/india/arunachal-shifting-to-bjp-pema-khandu-drops-3-ministers-2-advisors-5-parliamentary-secretaries-4455888/ |archive-date=4 January 2017 |access-date=11 January 2017}}</ref>
+
+=== 2017 ===
+* In January 2017, Bharatiya Janata Party's alliance partner [[Maharashtrawadi Gomantak]] Party in [[Goa]] and Shiv Sena in [[Maharashtra]] came together to contest [[2017 Goa Legislative Assembly election|Goa Legislative Assembly election in 2017]] against the BJP with another Sangh Pariwar group called [[Goa Suraksha Manch]].<ref>{{Cite news |title=MGP-Sena-GSM form grand alliance to contest Goa polls |work=The Economic Times |url=http://economictimes.indiatimes.com/news/politics-and-nation/mgp-sena-gsm-form-grand-alliance-to-contest-goa-polls/articleshow/56438533.cms |url-status=live |access-date=11 January 2017 |archive-url=https://web.archive.org/web/20170113001221/http://economictimes.indiatimes.com/news/politics-and-nation/mgp-sena-gsm-form-grand-alliance-to-contest-goa-polls/articleshow/56438533.cms |archive-date=13 January 2017}}</ref>
+* The results of the [[2017 Goa Legislative Assembly election|2017 Goa Assembly election]] gave rise to a hung assembly since no political party could achieve a complete majority of 21 in the 40 member [[Goa Legislative Assembly]].
+* The [[Indian National Congress]] emerged the largest party with 17 seats but ultimately, the Bharatiya Janata Party which emerged victorious in 13 constituencies formed the government with the support of the [[Goa Forward Party]], Maharashtrawadi Gomantak Party and independents.<ref>{{Cite web |date=13 March 2017 |title=Goa Election 2017: Manohar Parrikar resigns as defence minister, to be sworn-in as CM at 5&nbsp;pm Tuesday |url=http://www.firstpost.com/politics/goa-election-2017-governor-appoints-manohar-parrikar-cm-after-bjp-cobbles-up-coalition-of-smaller-parties-independents-defence-minister-modi-cabinet-reshuffle-3331716.html |url-status=live |archive-url=https://web.archive.org/web/20170608052313/http://www.firstpost.com/politics/goa-election-2017-governor-appoints-manohar-parrikar-cm-after-bjp-cobbles-up-coalition-of-smaller-parties-independents-defence-minister-modi-cabinet-reshuffle-3331716.html |archive-date=8 June 2017 |access-date=28 June 2017}}</ref>
+* The Goa Forward Party expressed its support to the Bharatiya Janata Party on the condition that the then [[Minister of Defence (India)|Union Defence Minister of India]] [[Manohar Parrikar]] would return to Goa as the [[Chief Minister of Goa]].<ref>{{Cite web |title=Defence Minister Manohar Parrikar Likely To Return To Goa As Chief Minister |url=http://www.huffingtonpost.in/2017/03/12/defence-minister-manohar-parrikar-likely-to-return-to-goa-as-chi/ |url-status=live |archive-url=https://web.archive.org/web/20170517094847/http://www.huffingtonpost.in/2017/03/12/defence-minister-manohar-parrikar-likely-to-return-to-goa-as-chi/ |archive-date=17 May 2017 |access-date=28 June 2017}}</ref>
+* On 15 March 2017, [[N. Biren Singh]] was sworn as the Chief Minister by having coalition with NPP, NPF, [[Lok Janshakti Party|LJP]] and others, the first time that BJP formed a government in [[Manipur]], though the [[Indian National Congress|INC]] emerged as the single largest party.
+* On 27 July 2017, [[Janata Dal (United)]] rejoined NDA and formed a coalition government with Bharatiya Janata Party (BJP) in Bihar with Nitish Kumar as the Chief Minister and Sushil Kumar Modi as the Deputy Chief Minister, and with that BJP completed its domination in [[Hindi belt]].<ref name="bjpindia18">{{Cite web |title=With Bihar in their pocket, Narendra Modi and Amit Shah have conquered the Hindi heartland |date=27 July 2017 |url=https://scroll.in/article/845203/with-bihar-in-their-pocket-narendra-modi-and-amit-shah-have-conquered-the-hindi-heartland |url-status=live |archive-url=https://web.archive.org/web/20170728065121/https://scroll.in/article/845203/with-bihar-in-their-pocket-narendra-modi-and-amit-shah-have-conquered-the-hindi-heartland |archive-date=28 July 2017 |access-date=27 July 2017}}</ref>
+
+=== 2018 ===
+* On 9 March 2018, [[Biplab Kumar Deb]] was sworn as the Chief Minister having a pre-poll alliance with [[Indigenous People's Front of Tripura|IPFT]], the first time that BJP formed a government in Tripura.
+* On 16 March 2018, Telugu Desam Party withdrew from the NDA citing the BJP's failure to fulfill the promises made in the [[Andhra Pradesh Reorganisation Act, 2014|State Reorganisation Act]] and to grant [[Andhra Pradesh special status protests|special status to Andhra Pradesh]].<ref>{{Cite web |author1=Yunus Y. Lasania |author2=Gyan Varma |date=2018-03-16 |title=TDP walks the talk, formally exits NDA |url=https://www.livemint.com/Politics/CBs1a1kfJmwMItE8OMz14K/TDP-quits-NDA-to-move-noconfidence-motion-against-Modi-gov.html |access-date=2023-03-12 |website=mint |language=en |archive-date=23 September 2023 |archive-url=https://web.archive.org/web/20230923191923/https://www.livemint.com/Politics/CBs1a1kfJmwMItE8OMz14K/TDP-quits-NDA-to-move-noconfidence-motion-against-Modi-gov.html |url-status=live }}</ref><ref>{{Cite news |last1=Mathew |first1=Liz |last2=Janyala |first2=Sreenivas |date=17 March 2018 |title=TDP leaves NDA amid dissent within, Chandrababu Naidu says PM has no time for allies |agency=Indian Express |url=https://indianexpress.com/article/india/tdp-walks-out-of-nda-chandrababu-naidu-says-pm-modi-has-no-time-for-allies-seeking-rights-5100459/ |url-status=live |access-date=16 December 2018 |archive-url=https://web.archive.org/web/20181216120615/https://indianexpress.com/article/india/tdp-walks-out-of-nda-chandrababu-naidu-says-pm-modi-has-no-time-for-allies-seeking-rights-5100459/ |archive-date=16 December 2018}}</ref><ref>{{Cite web |title=5 Reasons Why Chandrababu Naidu Exited NDA Government |url=https://www.ndtv.com/andhra-pradesh-news/5-reasons-why-chandrababu-naidu-pulled-out-of-nda-government-1824561 |access-date=2023-03-12 |website=NDTV.com |archive-date=23 September 2023 |archive-url=https://web.archive.org/web/20230923192425/https://www.ndtv.com/andhra-pradesh-news/5-reasons-why-chandrababu-naidu-pulled-out-of-nda-government-1824561 |url-status=live }}</ref>
+* [[Rashtriya Lok Samata Party]] (RLSP) withdrew from the NDA on 10 December 2018, citing a lack of progress on development in Bihar.<ref>{{Cite news |date=10 December 2018 |title=Upendra Kushwaha leaves NDA, resigns as minister |agency=Asian News International |url=https://www.aninews.in/news/upendra-kushwaha-leaves-nda-resigns-as-minister201812101521200001/ |url-status=live |access-date=16 December 2018 |archive-url=https://web.archive.org/web/20181216120640/https://www.aninews.in/news/upendra-kushwaha-leaves-nda-resigns-as-minister201812101521200001/ |archive-date=16 December 2018}}</ref>
+* In [[2018 elections in India|December 2018's state elections]], the NDA lost elections in [[2018 Madhya Pradesh Legislative Assembly election|Madhya Pradesh]], [[2018 Rajasthan Legislative Assembly election|Rajasthan]], and [[2018 Chhattisgarh Legislative Assembly election|Chhattisgarh]] to the INC. In Chhattisgarh, BJP was defeated by the INC with 3/4th majority. It was also defeated by the [[Telangana Rashtra Samiti|TRS]] in [[2018 Telangana Legislative Assembly election|Telangana]] and BJP managed to win only 1 seat out of the 119 constituencies in [[Telangana Legislative Assembly|Telangana]]
+
+=== 2019 ===
+* On 7 January 2019, the [[Asom Gana Parishad|AGP]] withdrew from the NDA and also from the [[Government of Assam|Assam Government]] on the issue of citizenship amendment bill.
+* On 21 January 2019, the [[Gorkha Janmukti Morcha|GJM]] withdrew from the NDA and extended the support to [[Mamata Banerjee]] .
+* On 19 February 2019, [[AIADMK]] and [[Pattali Makkal Katchi|PMK]] rejoined NDA and BJP announced that "They will contest 5 Lok sabha seats in Tamil Nadu".
+* On 19 February 2019, [[Pattali Makkal Katchi]] rejoined NDA
+* BJP announced that "They will contest 5 Lok sabha seats in Tamil Nadu".
+* On 10 March 2019, [[DMDK]] rejoined NDA.
+* On 8 March 2019 in [[Sikkim]], BJP joined hands with opposition party [[Sikkim Krantikari Morcha|SKM]]
+* On 12 March 2019 in [[Assam]], BJP joined hands with old ally AGP<ref>{{Cite news |date=13 March 2019 |title=What is behind BJP's new alliance-hunting spree &#124; India News – Times of India |work=[[The Times of India]] |url=https://timesofindia.indiatimes.com/india/what-is-behind-bjps-new-alliance-hunting-spree/articleshow/68397923.cms |url-status=live |access-date=13 March 2019 |archive-url=https://web.archive.org/web/20190402051505/https://timesofindia.indiatimes.com/india/what-is-behind-bjps-new-alliance-hunting-spree/articleshow/68397923.cms |archive-date=2 April 2019}}</ref>
+* On 12 March 2019 in [[Maharashtra]], [[Rayat Kranti Sanghatana]] is a part of NDA<ref>{{Cite web |title=Sadabhau Khot demands one seat from BJP to contest against Raju Shetti |work=Pune Mirror |url=https://punemirror.indiatimes.com/news/india/sadabhau-khot-demands-one-seat-from-bjp-to-contest-against-raju-shetti/articleshow/68381548.cms |url-status=live |archive-url=https://web.archive.org/web/20190411164602/https://punemirror.indiatimes.com/news/india/sadabhau-khot-demands-one-seat-from-bjp-to-contest-against-raju-shetti/articleshow/68381548.cms |archive-date=11 April 2019 |access-date=11 April 2019}}</ref>
+* On 25 March 2019 in [[Tamil Nadu]], [[Puthiya Needhi Katchi]] is a part of Alliance<ref>{{Cite web |date=25 March 2019 |title=Full list of candidates of AIADMK-BJP alliance from Tamil Nadu for LS polls |url=https://www.thenewsminute.com/article/full-list-candidates-aiadmk-bjp-alliance-tamil-nadu-ls-polls-98943 |url-status=live |archive-url=https://web.archive.org/web/20190401070043/https://www.thenewsminute.com/article/full-list-candidates-aiadmk-bjp-alliance-tamil-nadu-ls-polls-98943 |archive-date=1 April 2019 |access-date=19 April 2019}}</ref>
+* On 4 April 2019 in [[Rajasthan]], BJP joined hands with the [[Rashtriya Loktantrik Party|RLP]]<ref>{{Cite web |date=5 April 2019 |title=RLP joins NDA in R'sthan |work=Tribuneindia News Service |url=https://www.tribuneindia.com/news/archive/nation/rlp-joins-nda-in-r-sthan-753514/ |url-status=live |archive-url=https://web.archive.org/web/20190406051646/https://www.tribuneindia.com/news/nation/rlp-joins-nda-in-r-sthan/753514.html |archive-date=6 April 2019 |access-date=6 April 2019 |last1=Service |first1=Tribune News }}</ref>
+* On 5 April 2019 in [[Uttar Pradesh]], [[Nishad Party]] joined hands with NDA<ref>{{Cite web |title=Lok Sabha polls 2019: Boost to BJP as Nishad Party joins NDA |date=5 April 2019 |url=https://www.indiatoday.in/mail-today/story/lok-sabha-polls-2019-boost-to-bjp-as-nishad-party-joins-nda-1494553-2019-04-05 |url-status=live |archive-url=https://web.archive.org/web/20190408162752/https://www.indiatoday.in/mail-today/story/lok-sabha-polls-2019-boost-to-bjp-as-nishad-party-joins-nda-1494553-2019-04-05 |archive-date=8 April 2019 |access-date=5 April 2019}}</ref>
+* On 23 May 2019 NDA won the [[2019 Indian General election]] with record breaking 352 seats with its allys
+* In May 2019, NDA lost state elections of Andhra Pradesh & Odisha
+* In May 2019, NDA won the state elections of Arunachal Pradesh & Sikkim.
+* On 25 October 2019 in [[Haryana]], JJP joined hands with NDA to forming a stable government at Haryana with BJP<ref>{{Cite news |date=25 October 2019 |title=JJP joins hands with BJP to form government in Haryana, to have deputy CM |work=Business Standard India |url=https://www.business-standard.com/article/news-ani/jjp-joins-hands-with-bjp-to-form-government-in-haryana-to-have-deputy-cm-119102501403_1.html |url-status=live |access-date=29 October 2019 |archive-url=https://web.archive.org/web/20191029150305/https://www.business-standard.com/article/news-ani/jjp-joins-hands-with-bjp-to-form-government-in-haryana-to-have-deputy-cm-119102501403_1.html |archive-date=29 October 2019}}</ref>
+* On 11 November 2019 in [[Maharashtra]], Shiv Sena exited from the NDA, as BJP was not willing to agree for Sharing CM Post with Shiv Sena to form government in Maharashtra.<ref>{{Cite news |date=12 November 2019 |title=BJP loses its oldest ally Shiv Sena |work=The Economic Times |url=https://economictimes.indiatimes.com/news/elections/lok-sabha/maharashtra/bjp-loses-its-oldest-ally-shiv-sena/articleshow/72010644.cms |access-date=13 November 2019 |archive-date=23 September 2023 |archive-url=https://web.archive.org/web/20230923192425/https://economictimes.indiatimes.com/news/elections/lok-sabha/maharashtra/bjp-loses-its-oldest-ally-shiv-sena/articleshow/72010644.cms |url-status=live }}</ref>
+* In November 2019, NDA won the state election of Haryana
+* In November 2019, NDA lost the state election of Maharashtra
+* On 15 November 2019 in [[Jharkhand]], BJP, AJSU sever ties in Jharkhand days before Assembly elections 2019.<ref>{{Cite news |last=Mohan |first=Archis |date=15 November 2019 |title=BJP, AJSU sever ties in Jharkhand days before Assembly elections |work=Business Standard India |url=https://www.business-standard.com/article/politics/bjp-ajsu-sever-ties-in-jharkhand-days-before-assembly-elections-119111500051_1.html |url-status=live |access-date=17 November 2019 |archive-url=https://web.archive.org/web/20191117104910/https://www.business-standard.com/article/politics/bjp-ajsu-sever-ties-in-jharkhand-days-before-assembly-elections-119111500051_1.html |archive-date=17 November 2019}}</ref>
+* On 23 November 2019 in Maharashtra, [[Nationalist Congress Party|NCP (Ajit Pawar Faction)]] joined NDA, [[Ajit Pawar]] took oath as Maharashtra's Deputy Chief Minister.
+* On 26 November 2019 in Maharashtra, Ajit Pawar resigns as Maharashtra's Deputy Chief Minister. With immediate effect Devendra Fadnvis also resigns from the post of CM of Maharashtra. His term becomes the shortest term as Maharashtra's Chief Minister.
+* In December 2019, NDA lost the state election of [[2019 Jharkhand Legislative Assembly election|Jharkhand]].
+
+=== 2020 ===
+* On 16 January 2020 [[Jana Sena]] of [[Pawan Kalyan]] announced that tying up with [[Bharatiya Janata Party]] in [[Andhra Pradesh]], this decision came after Chief minister [[Y. S. Jagan Mohan Reddy]]'s intention to decentralise the capital, instead of developing [[Amaravati]].<ref>{{Cite web |date=16 January 2020 |title=Pawan Kalyan's Jana Sena ties up with BJP in Andhra Pradesh |url=https://www.indiatvnews.com/politics/national-pawan-kalyan-jana-sena-party-jsp-bjp-tie-up-andhra-pradesh-580176 |access-date=11 May 2020 |website=indiatvnews |archive-date=23 September 2023 |archive-url=https://web.archive.org/web/20230923192428/https://www.indiatvnews.com/politics/national-pawan-kalyan-jana-sena-party-jsp-bjp-tie-up-andhra-pradesh-580176 |url-status=live }}</ref><ref>{{Cite web |date=17 January 2020 |title=Pawan Kayan-led Jana Sena and BJP announce alliance in Andhra |url=https://www.livemint.com/politics/news/pawan-kayan-led-jana-sena-and-bjp-announce-alliance-in-andhra-11579261002222.html |access-date=11 May 2020 |website=livemint |archive-date=23 September 2023 |archive-url=https://web.archive.org/web/20230923192428/https://www.livemint.com/politics/news/pawan-kayan-led-jana-sena-and-bjp-announce-alliance-in-andhra-11579261002222.html |url-status=live }}</ref><ref>{{Cite web |date=16 January 2020 |title=Jana Sena, BJP tie up in Andhra, vow to emerge as alternative to YSRCP, TDP |url=https://www.hindustantimes.com/india-news/jana-sena-bjp-tie-up-in-andhra-vow-to-emerge-as-alternative-to-ysrc-tdp/story-7VVQh3xY3GjlptnOmMScmJ.html |access-date=11 May 2020 |website=hindustantimes |archive-date=23 September 2023 |archive-url=https://web.archive.org/web/20230923192503/https://www.hindustantimes.com/india-news/jana-sena-bjp-tie-up-in-andhra-vow-to-emerge-as-alternative-to-ysrc-tdp/story-7VVQh3xY3GjlptnOmMScmJ.html |url-status=live }}</ref>
+* [[Jharkhand Vikas Morcha (Prajatantrik)]] led by [[Babulal Marandi]] merged with the [[Bharatiya Janata Party]] on 17 February 2020, at Jagannathpur Maidan, [[Ranchi]] in presence of Union Home Minister [[Amit Shah]], BJP president [[Jagat Prakash Nadda]] and former Chief Ministers of Jharkhand [[Arjun Munda]] and [[Raghubar Das]].<ref>{{Cite web |title=Merger of Jharkhand Vikas Morcha (Prajatantrik), a recognized State Party in the State of Jharkhand with the Bharatiya Janata Party |url=https://old.eci.gov.in/files/file/11945-merger-of-jharkhand-vikas-morcha-prajatantrik-a-recognized-state-party-in-the-state-of-jharkhand-with-the-bharatiya-janata-party/ |access-date=11 May 2020 |publisher=Election Commission of India |archive-date=19 May 2021 |archive-url=https://web.archive.org/web/20210519031841/https://eci.gov.in/files/file/11945-merger-of-jharkhand-vikas-morcha-prajatantrik-a-recognized-state-party-in-the-state-of-jharkhand-with-the-bharatiya-janata-party/ |url-status=live }}</ref><ref>{{Cite web |title=Jharkhand Vikas Morcha Prajatantrik To Merge With BJP On February 17: Babulal Marandi |url=https://www.ndtv.com/india-news/jharkhand-vikas-morcha-prajatantrik-to-merge-with-bjp-on-february-17-babulal-marandi-2178497 |access-date=11 May 2020 |website=ndtv |archive-date=23 September 2023 |archive-url=https://web.archive.org/web/20230923192430/https://www.ndtv.com/india-news/jharkhand-vikas-morcha-prajatantrik-to-merge-with-bjp-on-february-17-babulal-marandi-2178497 |url-status=live }}</ref><ref>{{Cite news |date=11 February 2020 |title=Babulal Marandi announces merger of JVM(P) and BJP on Feb. 17 |work=The Hindu |url=https://www.thehindu.com/news/national/other-states/babulal-marandi-announces-merger-of-jvmp-and-bjp-with-immediate-effect/article30792674.ece |access-date=11 May 2020 |archive-date=23 September 2023 |url-access=limited |archive-url=https://web.archive.org/web/20230923193936/https://www.thehindu.com/news/national/other-states/babulal-marandi-announces-merger-of-jvmp-and-bjp-with-immediate-effect/article30792674.ece |url-status=live }}</ref><sup>[''[[Wikipedia:Citing sources#Bundling citations|excessive citations]]'']</sup> Earlier, Marandi expelled MLAs [[Pradeep Yadav (Indian politician)|Pradeep Yadav]] and [[Bandhu Tirkey]] from the party for "anti-party activities".<ref>{{Cite web |title=Jharkhand Vikas Morcha pleases BJP, keeps out rebel MLAs from panel |url=https://www.newindianexpress.com/thesundaystandard/2020/jan/19/jharkhand-vikas-morcha-pleases-bjp-keeps-out-rebel-mlas-from-panel-2091343.html |access-date=11 May 2020 |website=newindianexpress |date=19 January 2020 |archive-date=23 September 2023 |archive-url=https://web.archive.org/web/20230923193936/https://www.newindianexpress.com/thesundaystandard/2020/jan/19/jharkhand-vikas-morcha-pleases-bjp-keeps-out-rebel-mlas-from-panel-2091343.html |url-status=live }}</ref> Both of them later joined [[Indian National Congress]] in its [[Delhi]] headquarters.<ref>{{Cite web |title=As Babulal Marandi goes back to BJP, his JVM-P MLAs join Congress |url=https://www.timesnownews.com/india/article/as-babulal-marandi-goes-back-to-bjp-his-jvm-p-mlas-join-congress/554654 |access-date=11 May 2020 |website=www.timesnownews.com |date=17 February 2020 |publisher=Election Commission of India |archive-date=23 September 2023 |archive-url=https://web.archive.org/web/20230923193936/https://www.timesnownews.com/india/article/as-babulal-marandi-goes-back-to-bjp-his-jvm-p-mlas-join-congress/554654 |url-status=live }}</ref>
+* In February 2020, NDA lost the state election of [[Delhi Legislative Assembly|Delhi]]
+* In August 2020, [[Hindustani Awam Morcha]] re-joined NDA & granted 7 seats to contest in [[2020 Bihar Legislative Assembly election]].
+* [[Shiromani Akali Dal]] announced leaving NDA in September 2020.
+* In October 2020, the [[Vikassheel Insaan Party]] which had left the [[Mahagathbandhan (Bihar)]] joined the National Democratic Alliance and was granted 11 seats to contest.
+* In October 2020, the [[All Jharkhand Students Union]] re-joined NDA.
+* In October 2020, [[Gorkha Janmukti Morcha]] broke the alliance ahead of [[2021 West Bengal Legislative Assembly election]] and allied with [[All India Trinamool Congress]].<ref>{{Cite news |title=Gorkha Janmukti Morcha quits NDA |language=en-IN |work=The Print |url=https://www.thehindubusinessline.com/news/gorkha-janmukti-morcha-quits-nda/article32910118.ece |access-date=15 March 2021 |archive-date=23 September 2023 |archive-url=https://web.archive.org/web/20230923194511/https://www.thehindubusinessline.com/news/gorkha-janmukti-morcha-quits-nda/article32910118.ece |url-status=live }}</ref>
+* In October 2020, [[Kerala Congress (Thomas)]] broke the alliance ahead of [[2021 Kerala Legislative Assembly election]] and allied with [[United Democratic Front (Kerala)|United Democratic Front]].<ref>{{Cite news |title=Jolt to NDA as P C Thomas' Kerala Congress to quit alliance, likely to join UDF |language=en-IN |work=The Print |url=https://www.newindianexpress.com/states/kerala/2020/oct/24/jolt-to-nda-as-p-c-thomas-kerala-congress-to-quit-alliance-likely-to-join-udf-2214596.html |access-date=15 March 2021 |archive-date=1 November 2020 |archive-url=https://web.archive.org/web/20201101124258/https://www.newindianexpress.com/states/kerala/2020/oct/24/jolt-to-nda-as-p-c-thomas-kerala-congress-to-quit-alliance-likely-to-join-udf-2214596.html |url-status=live }}</ref>
+* In November 2020, BJP had the alliance with [[Bodoland People's Front]] ahead of [[2020 Bodoland Territorial Council election]].<ref>{{Cite news |title=Bodoland People's Front severs ties with BJP |language=en-IN |work=The Print |url=https://theprint.in/politics/bodoland-peoples-front-severs-ties-with-bjp-allies-with-congress-for-assam-elections/613100/ |access-date=15 March 2021 |archive-date=23 September 2023 |archive-url=https://web.archive.org/web/20230923194447/https://theprint.in/politics/bodoland-peoples-front-severs-ties-with-bjp-allies-with-congress-for-assam-elections/613100/ |url-status=live }}</ref><sup>[''[[Wikipedia:Verifiability|irrelevant citation]]'']</sup>
+* In November 2020, NDA won the state election of [[2020 Bihar Legislative Assembly election|Bihar]].
+* In December 2020, [[United People's Party Liberal]] and Gana Suraksha Party joined the NDA and [[North-East Democratic Alliance|NEDA]] as alliance to Executive Committee in [[Bodoland Territorial Council]].<ref>{{Cite news |title=Assam Guv accepts claim of UPPL-BJP-GSP for BTC executive |language=en-IN |work=The Outlook India |url=https://www.outlookindia.com/newsscroll/assam-guv-accepts-claim-of-upplbjpgsp-for-btc-executive/1992593 |access-date=15 March 2021 |archive-date=2 June 2021 |archive-url=https://web.archive.org/web/20210602212756/https://www.outlookindia.com/newsscroll/assam-guv-accepts-claim-of-upplbjpgsp-for-btc-executive/1992593 |url-status=dead }}</ref><ref>{{Cite news |title=After Fractured Poll Results, BJP To Back Hardliner In Assam's Bodoland |language=en-IN |work=The Outlook India |url=https://www.ndtv.com/india-news/amid-fractured-results-bjp-makes-major-gains-in-assams-bodoland-polls-2337927 |access-date=15 March 2021 |archive-date=23 September 2023 |archive-url=https://web.archive.org/web/20230923194444/https://www.ndtv.com/india-news/amid-fractured-results-bjp-makes-major-gains-in-assams-bodoland-polls-2337927 |url-status=live }}</ref>
+* In December 2020, [[Rashtriya Loktantrik Party]] broken the alliance on the issue of 3 agriculture reforms laws.<ref>{{Cite news |title="Won't Stand With Anyone Against Farmers": Rajasthan Ally Ditches BJP |language=en-IN |work=The Print |url=https://www.ndtv.com/india-news/bjp-ally-rashtriya-loktantrik-party-quits-nda-in-protest-over-farm-laws-2343966 |access-date=15 March 2021 |archive-date=23 September 2023 |archive-url=https://web.archive.org/web/20230923194455/https://www.ndtv.com/india-news/bjp-ally-rashtriya-loktantrik-party-quits-nda-in-protest-over-farm-laws-2343966 |url-status=live }}</ref>
+
+=== 2021 ===
+* In March 2021, [[Kerala Congress (Thomas)]] Has Withdrawn alliance ahead of [[2021 Kerala Legislative Assembly election]] And Joined [[United Democratic Front (Kerala)|United Democratic Front]].<ref>{{Cite news |title=Had never left the NDA, clarifies PC Thomas |language=en-IN |work=The Print |url=https://www.onmanorama.com/kerala/top-news/2021/03/06/had-never-left-nda-clarifies-pc-thomas.html |access-date=15 March 2021 |archive-date=23 September 2023 |archive-url=https://web.archive.org/web/20230923194950/https://www.onmanorama.com/news/kerala/2021/03/06/had-never-left-nda-clarifies-pc-thomas.html |url-status=live }}</ref>
+* In March 2021, [[Desiya Murpokku Dravida Kazhagam]] broken the alliance for not issuing demanded number of constituency in the 2021 Tamil Nadu Legislative Assembly election.<ref>{{Cite news |title=Vijayakanth's DMDK Quits Alliance With AIADMK As Seat Sharing Talks Fail |language=en-IN |work=The Print |url=https://www.news18.com/news/politics/vijayakanth-dmdk-quits-alliance-aiadmk-seat-sharing-3514679.html |access-date=15 March 2021 |archive-date=23 September 2023 |archive-url=https://web.archive.org/web/20230923194955/https://www.news18.com/news/politics/vijayakanth-dmdk-quits-alliance-aiadmk-seat-sharing-3514679.html |url-status=live }}</ref>
+* In April 2021, [[Goa Forward Party]] withdrew from the NDA for a variety of reasons, ranging from environmental issues to BJP apathy towards unemployment.<ref name="auto">{{Cite web |last=Vaktania |first=Saurabh |title=Goa Forward Party withdraws from BJP-led National Democratic Alliance |url=https://www.indiatoday.in/top-stories/story/goa-forward-party-withdraws-from-bjp-led-national-democratic-alliance-1790640-2021-04-14 |access-date=15 April 2021 |website=India Today |date=14 April 2021 |archive-date=23 September 2023 |archive-url=https://web.archive.org/web/20230923194959/https://www.indiatoday.in/top-stories/story/goa-forward-party-withdraws-from-bjp-led-national-democratic-alliance-1790640-2021-04-13 |url-status=live }}</ref>
+* In May 2021, NDA lost state elections of [[2021 Tamil Nadu Legislative Assembly election|Tamil Nadu]], [[2021 Kerala Legislative Assembly election|Kerala]], [[2021 West Bengal Legislative Assembly election|West Bengal]]
+* In May 2021, NDA won state elections of [[2021 Assam Legislative Assembly election|Assam]] & [[2021 Puducherry Legislative Assembly election|Puducherry]].
+* In May 2021, [[Sukhdev Singh Dhindsa]] led [[Shiromani Akali Dal (Sanyukt)]] joined NDA.
+* In December 2021, [[Amarinder Singh|Captain Amrinder Singh]] led [[Punjab Lok Congress]] joined NDA.
+
+=== 2022 ===
+* In January 2022, [[Simarjit Singh Bains]] led [[Lok Insaaf Party]] joined NDA.
+* In January 2022, [[Simarjit Singh Bains]] led [[Lok Insaaf Party]] broken the alliance for not issuing demanded number of constituency in the 2022 Punjab Legislative Assembly election.
+* [[Bodoland People's Front]] rejoined NDA.
+* NDA won the state elections of [[2022 Uttar Pradesh Legislative Assembly election|Uttar Pradesh]], [[2022 Goa Legislative Assembly election|Goa]], [[2022 Uttarakhand Legislative Assembly election|Uttarakhand]] & [[2022 Manipur Legislative Assembly election|Manipur]].
+* NDA lost the state elections of [[2022 Punjab Legislative Assembly election|Punjab]].
+* In June 2022 [[Shiv Sena (1966–2022)|Shivsena]] leader [[Eknath Shinde]] along with [[2022 Maharashtra political crisis|rebel MLAs joined NDA]] and formed a government on 30 June 2022 with [[Eknath Shinde|Shinde]] as [[Chief minister of Maharashtra|Chief Minister of Maharashtra]]  and [[Bharatiya Janata Party|BJP]] leader [[Devendra Fadnavis]] as [[List of deputy chief ministers of Maharashtra|Deputy Chief Minister of Maharashtra]] .
+* After Goa Assembly elections 2022 [[Maharashtrawadi Gomantak Party]] extended support to NDA.
+* On 9 August 2022, [[Nitish Kumar]] led [[Janata Dal (United)]] has withdrawn from NDA.<ref name="quit-nda-2022">{{Cite news |date=2022-08-09 |title=Nitish Kumar rejoins Grand Alliance in Bihar after quitting NDA for the second time |work=Scroll.in |url=https://scroll.in/latest/1030117/nitish-kumar-rejoins-grand-alliance-in-bihar-after-quitting-nda-for-the-second-time |access-date=2022-08-20 |archive-date=20 August 2022 |archive-url=https://web.archive.org/web/20220820130149/https://scroll.in/latest/1030117/nitish-kumar-rejoins-grand-alliance-in-bihar-after-quitting-nda-for-the-second-time |url-status=live }}</ref>
+* On 19 September, [[Amarinder Singh|Capt. Amrinder Singh]] led [[Punjab Lok Congress]] merged with BJP<ref>{{Cite web |author=Sanjeev Verma |date=Sep 16, 2022 |title=Former Punjab CM Captain Amarinder Singh to merge his PLC with BJP on September 19 |url=https://timesofindia.indiatimes.com/city/chandigarh/former-punjab-cm-captain-amarinder-singh-to-merge-his-plc-with-bjp-on-september-19/articleshow/94244844.cms |access-date=2022-10-25 |website=The Times of India |language=en |archive-date=23 September 2023 |archive-url=https://web.archive.org/web/20230923195117/https://timesofindia.indiatimes.com/city/chandigarh/former-punjab-cm-captain-amarinder-singh-to-merge-his-plc-with-bjp-on-september-19/articleshow/94244844.cms |url-status=live }}</ref>
+* NDA won state elections of [[2022 Gujarat Legislative Assembly election|Gujarat]].
+* NDA lost the state elections of [[2022 Himachal Pradesh Legislative Assembly election|Himachal Pradesh]].
+
+=== 2023 ===
+* In February, BJP broke alliance with [[National People's Party (India)|National People's Party]] to contest all seats in [[2023 Meghalaya Legislative Assembly election]]<ref>{{Cite web|url=https://www.ndtv.com/india-news/meghalaya-polls-bjp-broke-alliance-in-meghalaya-to-contest-all-seats-amit-shah-3789158|title=BJP Broke Alliance In Meghalaya To Contest All Seats: Amit Shah|website=NDTV.com|access-date=17 February 2023|archive-date=23 September 2023|archive-url=https://web.archive.org/web/20230923195009/https://www.ndtv.com/india-news/meghalaya-polls-bjp-broke-alliance-in-meghalaya-to-contest-all-seats-amit-shah-3789158|url-status=live}}</ref>
+* NDA won state elections in [[2023 Tripura Legislative Assembly election|Tripura]], [[2023 Meghalaya Legislative Assembly election|Meghalaya]] and [[2023 Nagaland Legislative Assembly election|Nagaland]].
+* NDA lost state election in [[2023 Karnataka Legislative Assembly election|Karnataka]].
+* In June 2023 [[Hindustani Awam Morcha]] Joined NDA
+* In July 2023 MLAs from [[Nationalist Congress Party|NCP]] led by [[Ajit Pawar]] joined NDA and [[Ajit Pawar]] took oath as the [[List of deputy chief ministers of Maharashtra|Deputy Chief Minister of Maharashtra]] 
+* In July 2023 [[Suheldev Bharatiya Samaj Party]] Joined NDA
+* In September 2023, [[Janata Dal (Secular)]] joined NDA<ref>{{Cite web |date=22 September 2023 |title=In boost to BJP, JD(S) joins NDA ahead of 2024 Lok Sabha polls |url=https://www.newindianexpress.com/nation/2023/sep/22/in-boost-to-bjp-jds-joins-nda-ahead-of-2024-lok-sabha-polls-2617321.html |access-date=23 September 2023 |archive-date=23 September 2023 |archive-url=https://web.archive.org/web/20230923195524/https://www.newindianexpress.com/nation/2023/sep/22/in-boost-to-bjp-jds-joins-nda-ahead-of-2024-lok-sabha-polls-2617321.html |url-status=live }}</ref>
+* On 25 September 2023, [[All India Anna Dravida Munnetra Kazhagam|AIADMK]] left the NDA alliance.<ref>{{Cite web |title=AIADMK severs ties with BJP-led NDA alliance, to lead separate front for 2024 Lok Sabha polls |url=https://www.telegraphindia.com/india/aiadmk-severs-ties-with-bjp-led-national-democratic-alliance-to-lead-separate-front-for-2024-lok-sabha-polls/cid/1968896 |access-date=2023-09-25 |website=www.telegraphindia.com |language=en |archive-date=25 September 2023 |archive-url=https://web.archive.org/web/20230925174804/https://www.telegraphindia.com/india/aiadmk-severs-ties-with-bjp-led-national-democratic-alliance-to-lead-separate-front-for-2024-lok-sabha-polls/cid/1968896 |url-status=live }}</ref><ref>{{Cite web |title=AIADMK severs ties with BJP-led NDA; to form front to fight 2024 LS polls |url=https://www.deccanherald.com/india/aiadmk-severs-ties-with-bjp-led-nda-to-form-front-to-fight-2024-ls-polls-2700089 |access-date=2023-09-25 |website=Deccan Herald |language=en}}</ref><ref>{{Cite web |date=2023-09-25 |title=AIADMK snaps ties with BJP-led NDA alliance ahead of 2024 Lok Sabha polls |url=https://indianexpress.com/article/india/aiadmk-snaps-ties-with-bjp-led-nda-alliance-ahead-of-2024-lok-sabha-polls-8955585/ |access-date=2023-09-25 |website=The Indian Express |language=en |archive-date=25 September 2023 |archive-url=https://web.archive.org/web/20230925123233/https://indianexpress.com/article/india/aiadmk-snaps-ties-with-bjp-led-nda-alliance-ahead-of-2024-lok-sabha-polls-8955585/ |url-status=live }}</ref>
+* In December 2023, NDA made a record breaking victory in the decisive states of [[2023 Chhattisgarh Legislative Assembly election|Chhattisgarh]], [[2023 Madhya Pradesh Legislative Assembly election|Madhya Pradesh]] and [[2023 Rajasthan Legislative Assembly election|Rajasthan]], routing the incumbent Congress. The NDA lost in Telangana.
+
+=== 2024 ===
+
+* On 28 January 2024, [[Nitish Kumar]] led [[Janata Dal (United)]] rejoined NDA by quitting [[Mahagathbandhan (Bihar)|Mahagathbandhan]] and [[Indian National Developmental Inclusive Alliance|I.N.D.I.A.]] Alliance. It formed a coalition government with Bharatiya Janata Party (BJP) in Bihar with Nitish Kumar as the Chief Minister and two [[List of deputy chief ministers of Bihar|Deputy Chief Ministers]] from BJP.<ref>{{Cite web|title=Bihar Government political crisis: Nitish Kumar takes oath as Bihar Chief Minister|date=28 January 2024|url=https://www.thehindu.com/news/national/other-states/bihar-nitish-kumar-nda-jdu-politics-live-updates-january-28-2024/article67785477.ece|website=The Hindu|access-date=28 January 2024|archive-date=28 January 2024|url-access=limited|archive-url=https://web.archive.org/web/20240128043638/https://www.thehindu.com/news/national/other-states/bihar-nitish-kumar-nda-jdu-politics-live-updates-january-28-2024/article67785477.ece|url-status=live}}</ref>
+* On 8 February 2024, [[Nationalist Congress Party]] officially enters the alliance after [[Election Commission of India]] recognitions it to be the legitimate party over the [[Sharad Pawar]] led faction.<ref>{{Cite web |date=2024-02-07 |title=NCP's Ajit Pawar faction distributes sweets in Pune after ECI recognition, Sharad Pawar loyalists attack BJP over split |url=https://indianexpress.com/article/cities/pune/ncp-ajit-pawar-eci-recognition-sharad-pawar-loyalists-attack-bjp-9149059/ |access-date=2024-02-10 |website=The Indian Express |language=en |archive-date=8 February 2024 |archive-url=https://web.archive.org/web/20240208132704/https://indianexpress.com/article/cities/pune/ncp-ajit-pawar-eci-recognition-sharad-pawar-loyalists-attack-bjp-9149059/ |url-status=live }}</ref>
+* On 9 February 2024, [[Rashtriya Lok Dal]] led by [[Jayant Singh]] entered the alliance after securing deal of two Lok Sabha seats in [[Uttar Pradesh]] with BJP.<ref>{{Cite web |title='Nothing left to deny': Jayant Chaudhary on BJP tie-up after Bharat Ratna move |url=https://www.indiatoday.in/india/story/rlds-jayant-chaudhary-seals-deal-with-bjp-gets-2-lok-sabha-seats-in-up-one-rajya-sabha-seat-2499610-2024-02-09 |access-date=2024-02-10 |website=India Today |date=9 February 2024 |language=en |archive-date=10 February 2024 |archive-url=https://web.archive.org/web/20240210060542/https://www.indiatoday.in/india/story/rlds-jayant-chaudhary-seals-deal-with-bjp-gets-2-lok-sabha-seats-in-up-one-rajya-sabha-seat-2499610-2024-02-09 |url-status=live }}</ref>
+* On 7 March 2024, [[Tipra Motha Party]] joined NDA and two ministers sworn in Tripura Government.<ref>{{Cite web|url=https://www.deccanherald.com/india/tripura/tipra-motha-to-join-bjp-led-govt-in-tripura-days-after-signing-tripartite-pact-2924662|title=Tipra Motha to join BJP-led govt in Tripura days after signing tripartite pact|website=Deccan Herald}}</ref>
+* On 9 March 2024, TDP rejoined the NDA,<ref>{{Cite news |date=2024-03-09 |title=BJP, TDP, Jana Sena have come to understanding for alliance in upcoming polls: Naidu |url=https://economictimes.indiatimes.com/news/elections/lok-sabha/india/bjp-tdp-jana-sena-have-come-to-understanding-for-alliance-in-upcoming-polls-naidu/articleshow/108351750.cms?from=mdr |access-date=2024-12-01 |work=The Economic Times |issn=0013-0389}}</ref> forming a three-party coalition colloquially referred to in Telugu as '''[[Kutami|{{transliteration|te|ISO|Kūṭami}}]]''' ({{Langx|te|కూటమి|lit=Alliance}})<ref>{{Cite news |title=కూటమి పొత్తుతో.. అభివృద్ధికి కృషి |publisher=ABN Andhrajyothy|url=https://www.andhrajyothy.com/2024/andhra-pradesh/west-godavari/tdp-programme-1234811.html|language=Telugu|access-date=30 November 2024|date=3 April 2021}}</ref> comprising the BJP, [[Janasena Party]] and [[Telugu Desam Party]]. As part of the arrangement, the TDP and Janasena contested 17 and 2 seats, respectively in the general elections, and 144 and 21 seats, respectively in the Andhra Pradesh state legislative assembly elections.<ref>{{Cite news|url=https://economictimes.indiatimes.com/news/elections/lok-sabha/india/bjp-tdp-jana-sena-have-come-to-understanding-for-alliance-in-upcoming-polls-naidu/articleshow/108351750.cms|title=BJP, TDP, Jana Sena have come to understanding for alliance in upcoming polls|website=Economic Times|date=9 March 2024|access-date=10 March 2024|archive-date=10 March 2024|archive-url=https://web.archive.org/web/20240310040233/https://economictimes.indiatimes.com/news/elections/lok-sabha/india/bjp-tdp-jana-sena-have-come-to-understanding-for-alliance-in-upcoming-polls-naidu/articleshow/108351750.cms|url-status=live}}</ref>
+* On 4 June, NDA made a record breaking victory in the [[2024 Indian general election]] as the alliance recorded its third consecutive victory. NDA also made a record breaking victory in the decisive states of [[2024 Andhra Pradesh Legislative Assembly election|Andhra Pradesh]], [[2024 Arunachal Pradesh Legislative Assembly election|Arunachal Pradesh]], [[2024 Sikkim Legislative Assembly election|Sikkim]] and [[2024 Odisha Legislative Assembly election|Odisha]], where it defeated the incumbent BJD government, which was in power for the last 24 years.
+* In October 2024, NDA made a record breaking victory in the decisive state of [[2024 Haryana Legislative Assembly election|Haryana]], routing the Congress. The NDA lost in Jammu and Kashmir, though it managed to increase its seats and garner the most votes. It did particularly well in Jammu region.
+* In  November 2024, NDA made a record breaking landslide victory in the decisive state of [[2024 Maharashtra Legislative Assembly election|Maharashtra]], routing the Congress led alliance. The NDA lost in Jharkhand.
+
+=== 2025 ===
+
+* In February 2025, BJP wins election of [[NCT Delhi]] assembly and comes to power after 27 years.
+* On 11 April 2025, [[All India Anna Dravida Munnetra Kazhagam|AIADMK]] General Secretary [[Edappadi K. Palaniswami]] and  [[Bharatiya Janata Party|BJP]] leader and Home Minister [[Amit Shah]] announced their alliance for [[2026 Tamil Nadu Legislative Assembly election|2026 Tamil Nadu Assembly election]] on a Joint Press Conference at Chennai; thus AIADMK rejoining NDA.<ref name="BJP, AIADMK reunite forming alliance for 2026 Tamil Nadu Assembly election">{{cite news |last1= |first1= |title=BJP, AIADMK reunite forming alliance for 2026 Tamil Nadu Assembly election |url=https://www.thehindu.com/news/national/tamil-nadu/bjp-and-aiadmk-reunite-and-announce-alliance-for-2026-tamil-nadu-assembly-election/article69439389.ece |access-date=11 April 2025 |work=The Hindu |date=11 April 2025 |archive-url=https://web.archive.org/web/20250411125344/https://www.thehindu.com/news/national/tamil-nadu/bjp-and-aiadmk-reunite-and-announce-alliance-for-2026-tamil-nadu-assembly-election/article69439389.ece |archive-date=11 April 2025 |language=en-IN}}</ref><ref>{{Cite web|url=https://www.indiatvnews.com/tamil-nadu/chennai-bjp-announces-alliance-with-aiadmk-in-tamil-nadu-ahead-of-2026-elections-eps-to-be-cm-candidate-2025-04-11-985064|title=BJP announces alliance with AIADMK in Tamil Nadu ahead of 2026 elections, EPS to be CM candidate|date=11 April 2025|website=India TV News}}</ref>
+* In  November 2025, NDA made a record breaking landslide victory in the decisive state of [[2025 Bihar Legislative Assembly election|Bihar]], routing the RJD led alliance. The BJP, for the first time won the most seats in Bihar.
+
+=== 2026 ===
+
+* In May 2026, BJP makes a landslide victory in [[West Bengal]], winning more than two-thirds of the assembly and forming government in the state for the first time. NDA also retains [[Assam]] and [[Puducherry (union territory)|Puducherry]] by a decisive mandate. NDA records its best performance in [[Kerala]]. NDA loses in [[Tamil Nadu]].
+* On 10 June 2026, [[Narendra Modi]] became the longest - serving elected PM of India surpassing the 62-year old unbroken record made by [[Jawaharlal Nehru]].
+* After the results of the [[2026 elections in India]], 20 MPs of the [[Trinamool Congress]] merged into the [[Nationalist Citizens Party of India]] and pledged their support to the NDA. Similarly, 6 MPs from [[Shiv Sena (UBT)]] migrated to the [[Shiv Sena]]. These mergers boosted the NDA Lok Sabha tally to 318, a substantial increase that marked the first political storm since the [[2024 Indian general election]].
+*[[Shiromani Akali Dal]] returned to the NDA after six-years.<ref>{{cite web|url=https://www.thehindu.com/news/national/punjab-elections-bharatiya-janata-party-shiromani-akali-dal-bjp-sad-alliance-seat-sharing-november-24-2026/article71737438.ece|title=After six years apart, BJP and Akali Dal announce alliance for Punjab Assembly election|work=The Hindu|date=24 November 2026|url-access=limited|access-date=25 November 2026}}</ref>
+
+== Notes ==
+{{Notelist}}
+
+== See also ==
+* [[North-East Democratic Alliance]]
+* [[United Progressive Alliance]], now defunct
+* [[Indian National Developmental Inclusive Alliance]]
+
+== Notes ==
+{{notelist}}
+
+== References ==
+{{Duplicated citations|reason=DuplicateReferences script detected:
+* https://www.bjp.org/historyoftheparty (refs: 18, 23)
+|date=December 2026}}
+
+{{Reflist}}
+
+== External links ==
+* {{Britannica|861166 |title=National Democratic Alliance (NDA) }}
+
+{{Indian political parties}}
+{{National Democratic Alliance |state=collapsed}}
+
+[[Category:National Democratic Alliance| ]]
+[[Category:1998 establishments in India]]
+[[Category:Political parties established in 1998]]

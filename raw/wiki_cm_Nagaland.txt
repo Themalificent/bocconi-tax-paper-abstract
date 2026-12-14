@@ -1,0 +1,460 @@
+{{Short description|Head of executive in Nagaland, India}}
+{{Use Indian English|date=May 2014}}
+{{Use dmy dates|date=February 2021}}
+{{Infobox political post
+| minister = 
+| insignia_caption = [[Emblem of Nagaland]]
+| insignia = Seal of Nagaland.svg
+| insignia_size = 100px
+| flag= Flag of India.svg
+| flag_size = 100px
+| flag_caption = [[Flag of India]]
+| image = File:NeiphiuRio.jpg
+| image_size = 170
+| incumbent = [[Neiphiu Rio]]
+| incumbent_since = 8 March 2018
+| appointer = [[Governor of Nagaland]]
+| inaugural = [[P. Shilu Ao]]
+| post = Chief Minister
+| body = Nagaland
+| style = [[The Honourable]] {{small|(formal)}}<br />[[Mister|Mr. Chief Minister]] {{small|(informal)}}
+| status = [[Head of Government]]
+| abbreviation = CM
+| member_of = [[Nagaland Legislative Assembly]]& Nagaland Council of Ministers
+| reports_to = [[Governor of Nagaland]]
+| term_length = At the confidence of the assembly
+| term_length_qualified = Chief minister's term is for five years and is subject to no [[term limit]]s.<ref name="term1">[[Durga Das Basu]]. ''Introduction to the Constitution of India''. 1960. 20th Edition, 2011 Reprint. pp. 241, 245. LexisNexis Butterworths Wadhwa Nagpur. {{ISBN|978-81-8038-559-9}}. Note: although the text talks about Indian state governments in general, it applies for the specific case of Nagaland as well.</ref>
+| website = {{URL|https://chiefminister.nagaland.gov.in/}}
+| deputy = [[List of deputy chief ministers of Nagaland|Deputy Chief Minister of Nagaland]]
+| formation = {{Start date and age|1963|12|01|df=y|p=y|br=y}}
+| salary = ₹110,000 (US$1,100) (
+}}
+The '''Chief Minister of Nagaland''' is the [[head of government|chief executive]] of the [[India]]n state of [[Nagaland]]. As per the [[Constitution of India]], the [[Governors of states of India|governor]] is a state's ''[[de jure]]'' head, but ''[[de facto]]'' executive authority rests with the [[Chief Minister (India)|chief minister]]. Following elections to the [[Nagaland Legislative Assembly]], the [[Governor of Nagaland|state's governor]] usually invites the party (or coalition) with a majority of seats to form the [[Government of Nagaland|government]]. The governor appoints the chief minister, whose [[Cabinet (government)|council of ministers]] are [[Cabinet collective responsibility|collectively responsible]] to the assembly. Given that he has the confidence of the assembly, the chief minister's term is for five years and is subject to no [[term limit]]s.<ref name="term1">[[Durga Das Basu]]. ''Introduction to the Constitution of India''. 1960. 20th Edition, 2011 Reprint. pp. 241, 245. LexisNexis Butterworths Wadhwa Nagpur. {{ISBN|978-81-8038-559-9}}. Note: although the text talks about Indian state governments in general, it applies for the specific case of Nagaland as well.</ref>
+
+Since 1963, eleven people belonging to seven parties have served as chief minister of Nagaland. The first three belonged to the [[Nagaland Nationalist Organisation]], including the inaugural officeholder [[P. Shilu Ao]]. The [[List of current Indian chief ministers|current incumbent]] is [[Neiphiu Rio]] of the [[Naga People's Front]], in office since 8 March 2018.
+
+== Oath as the state chief minister ==
+The chief minister serves five years in the office. The following is the oath of the chief minister of state:
+{{Blockquote|text= I, <Name of Chief Minister>, do swear in the name of God/solemnly affirm that I will bear true faith and allegiance to the Constitution of India as by law established, that I will uphold the sovereignty and integrity of India, that I will faithfully and conscientiously discharge my duties as a Minister for the State of () and that I will do right to all manner of people in accordance with the Constitution and the law without fear or favour, affection or ill-will.|sign=|source=}}Oath of Secrecy
+"I, [Name], do swear in the name of God / solemnly affirm that I will not directly or indirectly communicate or reveal to any person or persons any matter which shall be brought under my consideration or shall become known to me as a Minister for the State of [Name of State] except as may be required for the due discharge of my duties as such Minister."
+
+== Chief Ministers of Nagaland (1963-present)==
+*{{note label|†|†|†}} Died in office
+* {{note label|§|§|§}} Returned to office after a previous non-consecutive term
+{| class="wikitable sortable" style="text-align:center; border:1px #aaf solid;"
+! rowspan="2"| #
+! rowspan="2" class="unsortable"| Portrait
+! rowspan="2" style="width:15em" | Chief Minister<br>{{small|(born{{spaced ndash}}died)<br/>Constituency)}}
+! rowspan="2"| Election<br/>{{small|(Assembly)}}
+! colspan="3"| Tenure in office
+! rowspan="2" colspan="2"| Party
+! rowspan="2"| Ministry
+|- 
+! style="width:7em"| From
+! style="width:7em"| To
+! style="width:5em"| Time in office
+|-
+! rowspan="2"| 1
+| rowspan="2"| [[File:Blank.svg|70px]]
+| rowspan="2"| '''[[P. Shilu Ao]]'''<br/>{{small|(1916{{ndash}}1988)<br/>MLA for [[Impur Assembly constituency|Impur]]}}
+| {{ndash}}
+| rowspan="2"| {{small|1 December}}<br/>1963
+| rowspan="2"| {{small|14 August}}<br/>1966
+| rowspan="2"| '''{{ayd|1 Dec 1963|14 Aug 1966}}'''
+| rowspan="4" bgcolor="{{party color|Nagaland Nationalist Organisation}}"|
+| rowspan="4" style="width:8em"| [[Nagaland Nationalist Organisation]]
+| Shilu I
+|-
+| rowspan="2"| [[1964 Nagaland Legislative Assembly election|1964]]<br/>{{small|(1st)}}
+| Shilu II
+|-
+! 2
+| [[File:Blank.svg|70px]]
+| '''[[T. N. Angami]]'''<br/>{{small|(1913{{ndash}}1986)<br/>MLA for [[Western Angami Assembly constituency|Western Angami]]}}
+| {{small|14 August}}<br/>1966
+| {{small|22 February}}<br/>1969
+| '''{{ayd|14 Aug 1966|22 Feb 1969}}'''
+| Nakhro
+|-
+! 3
+| [[File:Hokishe Sema portrait.jpg|70px]]
+| '''[[Hokishe Sema]]'''<br/>{{small|(1921{{ndash}}2007)<br/>MLA for [[Akuluto Assembly constituency|Akuluto]]}}
+| [[1969 Nagaland Legislative Assembly election|1969]]<br/>{{small|(2nd)}}
+| {{small|22 February}}<br/>1969
+| {{small|26 February}}<br/>1974
+| '''{{ayd|22 Feb 1969|26 Feb 1974}}'''
+| Sema I
+|-
+! 4
+| [[File:Vizol Angami.jpg|70px]]
+| '''[[Vizol Angami]]'''<br/>{{small|(1914{{ndash}}2008)<br/>MLA for [[Southern Angami II Assembly constituency|Southern Angami II]]}}
+| rowspan="2"| [[1974 Nagaland Legislative Assembly election|1974]]<br/>{{small|(3rd)}}
+| {{small|26 February}}<br/>1974
+| {{small|10 March}}<br/>1975
+| '''{{ayd|26 Feb 1974|10 Mar 1975}}'''
+| bgcolor="{{party color|United Democratic Front (Nagaland)}}"|
+| United Democratic Front
+| Angami I
+|-
+! 5
+| [[File:Blank.svg|70px]]
+| '''[[John Bosco Jasokie]]'''<br/>{{small|(1927{{ndash}}2005)<br/>MLA for [[Kohima Town Assembly constituency|Kohima Town]]}}
+| {{small|10 March}}<br/>1975
+| {{small|20 March}}<br/>1975
+| '''{{ayd|10 Mar 1975|20 Mar 1975}}'''
+| bgcolor="{{party color|Naga National Democratic Party}}"|
+| [[Naga National Democratic Party]]
+| Jasokie I
+|-
+| colspan="10"| '''Position vacant''' (20 March 1975{{snd}}25 November 1977)<br/>''[[President's rule]] was imposed during this period''{{efn|When [[President's rule]] is in force in a state, its council of ministers stands dissolved. The office of chief minister thus lies vacant. At times, the legislative assembly also stands dissolved.<ref>Amberish K. Diwanji. "[http://www.rediff.co.in/news/2005/mar/15spec1.htm A dummy's guide to President's rule]". Rediff.com. 15 March 2005. Retrieved on 3 March 2013.</ref>|name=PR}}
+|-
+! (4)
+| [[File:Vizol Angami.jpg|70px]]
+| '''[[Vizol Angami]]'''<br/>{{small|(1914{{ndash}}2008)<br/>MLA for [[Southern Angami II Assembly constituency|Southern Angami II]]}}
+| rowspan="3"| [[1977 Nagaland Legislative Assembly election|1977]]<br/>{{small|(4th)}}
+| {{small|25 November}}<br/>1977{{ref label|§|§|§}}
+| {{small|18 April}}<br/>1980
+| '''{{ayd|25 Nov 1977|18 Apr 1980}}'''
+| bgcolor="{{party color|United Democratic Front (Nagaland)}}"|
+| United Democratic Front
+| Angami II
+|-
+! 6
+| [[File:Governor S. C. Jamir with CM Naveen Patnaik and President Kovind (cropped).jpg|70px]]
+| '''[[S. C. Jamir]]'''<br/>{{small|(born 1931)<br/>MLA for [[Aonglenden Assembly constituency|Aonglenden]]}}
+| {{small|18 April}}<br/>1980
+| {{small|5 June}}<br/>1980
+| '''{{ayd|18 Apr 1980|5 Jun 1980}}'''
+| style="background-color:green" |
+| United Democratic Front-Progressive
+| Jamir I
+|-
+! (5)
+| [[File:Blank.svg|70px]]
+| '''[[John Bosco Jasokie]]'''<br/>{{small|(1927{{ndash}}2005)<br/>MLA for [[Kohima Town Assembly constituency|Kohima Town]]}}
+| {{small|5 June}}<br/>1980{{ref label|§|§|§}}
+| {{small|18 November}}<br/>1982
+| '''{{ayd|5 Jun 1980|18 Nov 1982}}'''
+| bgcolor="{{party color|Naga National Democratic Party}}"|
+| [[Naga National Democratic Party]]
+| Jasokie II
+|-
+! (6)
+| [[File:Governor S. C. Jamir with CM Naveen Patnaik and President Kovind (cropped).jpg|70px]]
+| '''[[S. C. Jamir]]'''<br/>{{small|(born 1931)<br/>MLA for [[Aonglenden Assembly constituency|Aonglenden]]}}
+| rowspan="2"| [[1982 Nagaland Legislative Assembly election|1982]]<br/>{{small|(5th)}}
+| {{small|18 November}}<br/>1982{{ref label|§|§|§}}
+| {{small|28 October}}<br/>1986
+| '''{{ayd|18 Nov 1982|28 Oct 1986}}'''
+| style="background-color:green" |
+| United Democratic Front-Progressive
+| Jamir II
+|-
+! rowspan="2"| (3)
+| rowspan="2"| [[File:Hokishe Sema portrait.jpg|70px]]
+| rowspan="2"| '''[[Hokishe Sema]]'''<br/>{{small|(1921{{ndash}}2007)<br/>MLA for [[Dimapur I Assembly constituency|Dimapur I]]}}
+| rowspan="2"| {{small|28 October}}<br/>1986{{ref label|§|§|§}}
+| rowspan="2"| {{small|7 August}}<br/>1988
+| rowspan="2"| '''{{ayd|28 Oct 1986|7 Aug 1988}}'''
+| rowspan="2" bgcolor="{{party color|Indian National Congress}}"|
+| rowspan="2"| [[Indian National Congress]]
+| Sema II
+|-
+| [[1987 Nagaland Legislative Assembly election|1987]]<br/>{{small|(6th)}}
+| Sema III
+|-
+| colspan="10"| '''Position vacant''' (7 August 1988{{snd}}25 January 1989)<br/>''[[President's rule]] was imposed during this period''{{efn|name=PR}}
+|-
+! (6)
+| [[File:Governor S. C. Jamir with CM Naveen Patnaik and President Kovind (cropped).jpg|70px]]
+| '''[[S. C. Jamir]]'''<br/>{{small|(born 1931)<br/>MLA for [[Mokokchung Town Assembly constituency|Mokokchung Town]]}}
+| rowspan="3"| [[1989 Nagaland Legislative Assembly election|1989]]<br/>{{small|(7th)}}
+| {{small|25 January}}<br/>1989{{ref label|§|§|§}}
+| {{small|10 May}}<br/>1990
+| '''{{ayd|25 Jan 1989|10 May 1990}}'''
+| rowspan="2" bgcolor="{{party color|Indian National Congress}}"|
+| rowspan="2"| [[Indian National Congress]]
+| Jamir III
+|-
+! 7
+| [[File:Blank.svg|70px]]
+| '''[[K. L. Chishi]]'''<br/>{{small|(born 1944)<br/>MLA for [[Atoizü Assembly constituency|Atoizü]]}}
+| {{small|16 May}}<br/>1990
+| {{small|19 June}}<br/>1990
+| '''{{ayd|16 May 1990|19 Jun 1990}}'''
+| Chishi
+|-
+! 8
+| [[File:Blank.svg|70px]]
+| '''[[Vamüzo Phesao]]'''<br/>{{small|(1938{{ndash}}2000)<br/>MLA for [[Chozuba Assembly constituency|Chozuba]]}}
+| {{small|19 June}}<br/>1990
+| {{small|2 April}}<br/>1992
+| '''{{ayd|19 Jun 1990|2 Apr 1992}}'''
+| bgcolor="{{party color|Nagaland People's Council}}"|
+| [[Nagaland People's Council]]
+| Phesao
+|-
+| colspan="10"| '''Position vacant''' (2 April 1992{{snd}}22 February 1993)<br/>''[[President's rule]] was imposed during this period''{{efn|name=PR}}
+|-
+! rowspan="2"| (6)
+| rowspan="2"| [[File:Governor S. C. Jamir with CM Naveen Patnaik and President Kovind (cropped).jpg|70px]]
+| rowspan="2"| '''[[S. C. Jamir]]'''<br/>{{small|(born 1931)<br/>MLA for [[Aonglenden Assembly constituency|Aonglenden]]}}
+| [[1993 Nagaland Legislative Assembly election|1993]]<br/>{{small|(8th)}}
+| rowspan="2"| {{small|22 February}}<br/>1993{{ref label|§|§|§}}
+| rowspan="2"| {{small|6 March}}<br/>2003
+| rowspan="2"| '''{{ayd|22 Feb 1993|6 Mar 2003}}'''
+| rowspan="2" bgcolor="{{party color|Indian National Congress}}"|
+| rowspan="2"| [[Indian National Congress]]
+| Jamir IV
+|-
+| [[1998 Nagaland Legislative Assembly election|1998]]<br/>{{small|(9th)}}
+| Jamir V
+|-
+! 7
+| [[File:NeiphiuRio.jpg|70px]]
+| '''[[Neiphiu Rio]]'''<br/>{{small|(born 1950)<br/>MLA for [[Northern Angami II Assembly constituency|Northern Angami II]]}}
+| [[2003 Nagaland Legislative Assembly election|2003]]<br/>{{small|(10th)}}
+| {{small|6 March}}<br/>2003
+| {{small|3 January}}<br/>2008
+| '''{{ayd|6 Mar 2003|3 Jan 2008}}'''
+| bgcolor="{{party color|Naga People's Front}}"|
+| [[Naga People's Front]]
+| Rio I
+|-
+| colspan="10"| '''Position vacant''' (3 January{{snd}}12 March 2008)<br/>''[[President's rule]] was imposed during this period''{{efn|name=PR}}
+|-
+! rowspan="2"| (7)
+| rowspan="2"| [[File:NeiphiuRio.jpg|70px]]
+| rowspan="2"| '''[[Neiphiu Rio]]'''<br/>{{small|(born 1950)<br/>MLA for [[Northern Angami II Assembly constituency|Northern Angami II]]}}
+| [[2008 Nagaland Legislative Assembly election|2008]]<br/>{{small|(11th)}}
+| rowspan="2"| {{small|12 March}}<br/>2008{{ref label|§|§|§}}
+| rowspan="2"| {{small|24 May}}<br/>2014
+| rowspan="2"| '''{{ayd|12 Mar 2008|24 May 2014}}'''
+| rowspan="5" bgcolor="{{party color|Naga People's Front}}"|
+| rowspan="5"| [[Naga People's Front]]
+| Rio II
+|-
+| rowspan="4"| [[2013 Nagaland Legislative Assembly election|2013]]<br/>{{small|(12th)}}
+| Rio III
+|-
+! 8
+| [[File:T. R. Zeliang (cropped).jpg|70px]]
+| '''[[T. R. Zeliang]]'''<br/>{{small|(born 1952)<br/>MLA for [[Peren Assembly constituency|Peren]]}}
+| {{small|24 May}}<br/>2014
+| {{small|22 February}}<br/>2017
+| '''{{ayd|24 May 2014|22 Feb 2017}}'''
+| Zeliang I
+|-
+! 9
+| [[File:Dr Shurhozelie Liezietsu in 2012.jpeg|70px]]
+| '''[[Shürhozelie Liezietsu]]'''<br/>{{small|(born 1936)<br/>MLA for [[Northern Angami I Assembly constituency|Northern Angami I]]}}
+| {{small|22 February}}<br/>2017
+| {{small|19 July}}<br/>2017
+| '''{{ayd|22 Feb 2017|19 Jul 2017}}'''
+| [[Liezietsu ministry|Liezietsu]]
+|-
+! (8)
+| [[File:T. R. Zeliang (cropped).jpg|70px]]
+| '''[[T. R. Zeliang]]'''<br/>{{small|(born 1952)<br/>MLA for [[Peren Assembly constituency|Peren]]}}
+| {{small|19 July}}<br/>2017{{ref label|§|§|§}}
+| {{small|8 March}}<br/>2018
+| '''{{ayd|19 Jul 2017|8 Mar 2018}}'''
+| [[Second Zeliang ministry|Zeliang II]]
+|-
+! rowspan="3"| (7)
+| rowspan="3"| [[File:NeiphiuRio.jpg|70px]]
+| rowspan="3"| '''[[Neiphiu Rio]]'''<br/>{{small|(born 1950)<br/>MLA for [[Northern Angami II Assembly constituency|Northern Angami II]]}}
+| [[2018 Nagaland Legislative Assembly election|2018]]<br/>{{small|([[13th Nagaland Assembly|13th]])}}
+| rowspan="3"| {{small|8 March}}<br/>2018{{ref label|§|§|§}}
+| rowspan="3"| Incumbent
+| rowspan="3"| '''{{ayd|8 Mar 2018}}'''
+| rowspan="2" bgcolor="{{party color|Nationalist Democratic Progressive Party}}"|
+| rowspan="2"| [[Nationalist Democratic Progressive Party]]
+|[[Fourth Rio ministry|Rio IV]]
+|-
+| rowspan="2"|[[2023 Nagaland Legislative Assembly election|2023]]<br/>{{small|([[14th Nagaland Assembly|14th]])}}
+| rowspan="2"|[[Fifth Rio ministry|Rio V]]
+|-
+| bgcolor="{{party color|Naga People's Front}}"|
+| [[Naga People's Front]]
+|}
+
+==Statistics==
+===List by chief minister===
+{| class="wikitable sortable" style="line-height:1.4em; text-align:center"
+! data-sort-type=number rowspan = "2" |#
+! rowspan="2" style="width:16em" |Chief Minister
+! rowspan="2" colspan=2 style="width:8em" |Party
+! colspan="2" |Term of office
+|-
+! Longest continuous term
+! Total duration of chief ministership
+|-
+! data-sort-value="1" | 1
+| '''[[Neiphiu Rio]]'''
+| {{Party name with color|Naga People's Front}}/[[Nationalist Democratic Progressive Party|NDPP]]
+| '''{{ayd|8 March 2018}}'''
+| '''{{ayd|25 February 2007}}'''
+|-
+! data-sort-value="2" | 2
+| [[S. C. Jamir]]
+| {{Party name with color|Indian National Congress}}/{{abbr|UDF-P|United Democratic Front-Progressive}}
+| 10 years, 12 days
+| 15 years, 144 days
+|-
+! data-sort-value="3" | 3
+| [[Hokishe Sema]]
+| {{Party name with color|Nagaland Nationalist Organisation}}/[[Indian National Congress|INC]]
+| 5 years, 4 days
+| 6 years, 287 days
+|-
+! data-sort-value="4" | 4
+| [[Vizol Angami]]
+| {{Party name with color|United Democratic Front (Nagaland)|shortname=UDF-N}}
+| 2 years, 145 days
+| 3 years, 157 days
+|-
+! data-sort-value="5" | 5
+| [[T. R. Zeliang]]
+| {{Party name with color|Naga People's Front}}
+| 2 years, 274 days
+| 3 years, 141 days
+|-
+! data-sort-value="6" | 6
+| [[P. Shilu Ao]]
+| {{Party name with color|Nagaland Nationalist Organisation}}
+| 2 years, 256 days
+| 2 years, 256 days
+|-
+! data-sort-value="7" | 7
+| [[T. N. Angami]]
+| {{Party name with color|Nagaland Nationalist Organisation}}
+| 2 years, 192 days
+| 2 years, 192 days
+|-
+! data-sort-value="8" | 8
+| [[John Bosco Jasokie]]
+| {{Party name with color|Naga National Democratic Party}}
+| 2 years, 166 days
+| 2 years, 176 days
+|-
+! data-sort-value="9" | 9
+| [[Vamüzo Phesao]]
+| {{Party name with color|Nagaland People's Council}}
+| 1 year, 287 days
+| 1 year, 287 days
+|-
+! data-sort-value="10" | 10
+| [[Shürhozelie Liezietsu]]
+| {{Party name with color|Naga People's Front}}
+| 147 days
+| 147 days
+|-
+! data-sort-value="11" | 11
+| [[K. L. Chishi]]
+| {{Party name with color|Indian National Congress}}
+| 34 days
+| 34 days
+|-
+|}
+
+==Timeline==
+{{#tag:timeline
+|ImageSize = width:1000 height:auto barincrement:20
+PlotArea  = top:10 bottom:50 right:300 left:15
+AlignBars = late
+
+Colors    =
+
+  id:inc    value:rgb(0,0.748,1) legend: INC
+  id:npc    value:rgb(1,0.752,0.796) legend: NPC
+  id:npf    value:rgb(0.5,0,0.5) legend: NPF
+  id:udfp   value:rgb(0,0.5,0) legend: UDF-P
+  id:ssp    value:rgb(0.398,0.199,0) legend: SSP
+  id:nno    value:rgb(0.996,0.984,0.02) legend: NNO
+  id:udf    value:rgb(0.5,0,0) legend: UDF
+  id:nndp   value:rgb(0,0,0.5) legend: NNDP
+  id:ndpp   value:rgb(0.929,0.384,0.33) legend: NDPP
+  id:gray1  value:gray(0.8)
+  id:gray2  value:gray(0.9)
+
+Define $today = {{#time:d/m/Y}}
+
+DateFormat = dd/mm/yyyy
+Period     = from:01/01/1963 till:$today
+TimeAxis   = orientation:horizontal
+ScaleMinor = gridcolor:gray2 unit:year increment:1 start:1963
+ScaleMajor = gridcolor:gray1 unit:year increment:5 start:1963
+
+Legend     = columns:4 left:150 top:24 columnwidth:150
+
+TextData =
+  pos:(20,27) textcolor:black fontsize:M
+  text: Political Party
+
+BarData =
+  bar:Ao
+  bar:Nakhro
+  bar:Sema
+  bar:Koso
+  bar:Jasokie
+  bar:Jamir
+  bar:Chishi
+  bar:Phesao
+  bar:Rio
+  bar:Zeliang
+  bar:Liezietsu
+
+PlotData =
+  width:5 align:Left fontsize:S shift:(5,-4) anchor:till
+
+  bar:Ao
+ from: 01/12/1963 till: 14/08/1966 color:nno text:"[[P. Shilu Ao]]" fontsize:10
+  bar:Nakhro
+ from: 14/08/1966 till: 22/02/1969 color:nno text:"[[Thepfülo-u Nakhro]]" fontsize:10
+  bar:Sema
+ from: 22/02/1969 till: 26/02/1974 color:nno
+ from: 29/10/1986 till: 07/08/1988 color:inc text:"[[Hokishe Sema]]" fontsize:10
+  bar:Koso
+ from: 26/02/1974 till: 10/03/1975 color:udf
+ from: 25/11/1977 till: 18/04/1980 color:udf text:"[[Vizol Koso]]" fontsize:10
+  bar:Jasokie
+ from: 10/03/1975 till: 20/03/1975 color:ndpp
+ from: 05/06/1980 till: 18/11/1982 color:ndpp text:"[[John Bosco Jasokie]]" fontsize:10
+  bar:Jamir
+ from: 18/04/1980 till: 05/06/1980 color:udfp
+ from: 18/11/1982 till: 28/10/1986 color:udfp
+ from: 25/01/1989 till: 10/05/1990 color:inc
+ from: 22/02/1993 till: 06/03/2003 color:inc text:"[[S. C. Jamir]]" fontsize:10
+  bar:Chishi
+ from: 16/05/1990 till: 19/06/1990 color:inc text:"[[K. L. Chishi]]" fontsize:10
+  bar: Phesao
+ from: 19/06/1990 till: 02/04/1992 color:npc text:"[[Vamüzo Phesao]]" fontsize:10
+  bar:Zeliang
+ from: 24/05/2014 till: 22/02/2017 color:npf
+ from: 19/07/2017 till: 08/03/2018 color:npf text:"[[T. R. Zeliang]]" fontsize:10
+  bar:Liezietsu
+ from: 22/02/2017 till: 19/07/2017 color:npf text:"[[Shürhozelie Liezietsu]]" fontsize:10
+  bar: Rio
+ from: 06/03/2003 till: 03/01/2008 color:npf
+ from: 12/03/2008 till: 24/05/2014 color:npf
+ from: 08/03/2018 till: $today color:ndpp text:"[[Neiphiu Rio]]" fontsize:10
+}}
+
+==Notes==
+;Footnotes
+{{notelist}}
+
+;References
+{{reflist}}
+
+==External links==
+* [http://www.worldstatesmen.org/India_states.html States of India since 1947]
+
+{{Chief_Ministers_of_Indian_States}}
+{{Nagaland}}
+{{Chief Ministers of Nagaland}}
+
+[[Category:Lists of chief ministers of Indian states|Nagaland]]
+[[Category:Chief ministers of Nagaland| ]]
+[[Category:Nagaland-related lists|Chief Ministers]]

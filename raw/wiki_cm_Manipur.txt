@@ -1,0 +1,529 @@
+{{Short description|Leader of the executive branch of Government of Manipur}}
+{{Use Indian English|date=October 2026}}
+{{Use dmy dates|date=October 2026}}
+{{Infobox political post
+| image = YumnamKhemchandSingh (cropped).webp
+| incumbent = [[Yumnam Khemchand Singh]]
+| incumbent_since = 4 February 2026
+| appointer = [[Governor of Manipur]]
+| appointer_qualified = by [[Political convention|convention]] based on appointees ability to command [[confidence]] in the Legislative Assembly
+| inaugural = [[Mairembam Koireng Singh]]
+| post = Chief Minister
+| department = {{ubl|[[Chief Minister (India)|Chief Minister's Office]]|[[Government of Manipur]]}}
+| body = Manipur
+| seat = [[Imphal]]
+| insignia = Emblem of Manipur.svg
+| insignia_size = 125px
+| insignia_caption = [[Emblem of Manipur]]
+| flag = Flag of India.svg
+| flag_size = 100px
+| flag_border = yes
+| flag_caption = [[Flag of India]]
+| style = [[The Honourable]] {{small|(formal)}}<br />[[Mister|Mr. Chief Minister]] {{small|(informal)}}
+| status = [[Head of government]]
+| type = Leader of the Executive
+| abbreviation = CMoManipur
+| member_of = *[[Manipur Legislative Assembly|Legislative Assembly]]
+*[[Y. Khemchand Singh ministry|State Cabinet]]
+| reports_to = [[Governor of Manipur]] <br/> [[Manipur Legislative Assembly]]
+| term_length = At the confidence of the assembly
+| nominator = MLAs of the majority party or alliance
+| term_length_qualified = Chief minister's term is for five years and is subject to no [[term limit]]s.
+| deputy = [[List of deputy chief ministers of Manipur|Deputy chief minister of Manipur]]
+| formation = {{Start date and age|1963|07|01|df=y|p=y|br=y}}
+| salary = ₹120,000 (US$1,300) (
+| website = https://ditmanipur.gov.in/manipur-cm-dashboard/
+}}
+
+The '''Chief Minister of Manipur''' is the [[head of government|chief executive]] of the [[India]]n state of [[Manipur]]. As per the [[Constitution of India]], the [[Governors of states of India|governor]] is a state's ''[[de jure]]'' head, but ''[[de facto]]'' executive authority rests with the [[Chief Minister (India)|chief minister]]. Following elections to the [[Manipur Legislative Assembly]], the [[Governor of Manipur|state's governor]] usually invites the party (or coalition) with a majority of seats to form the [[Government of Manipur|government]]. The governor appoints the chief minister, whose [[Cabinet (government)|council of ministers]] is [[Cabinet collective responsibility|collectively responsible]] to the assembly. If they have the confidence of the assembly, the chief minister's term is for five years and is subject to no [[term limit]]s.<ref name="term1">{{cite book|author=Durga Das Basu|author-link=Durga Das Basu|title=Introduction to the Constitution of India|year=1960|edition=20|pages=241–245|publisher=[[LexisNexis|LexisNexis Butterworths Wadhwa]]|isbn=978-81-8038-559-9|quote=Although the text talks about Indian state governments in general, it applies for the specific case of Karnataka as well.}}</ref> Usually, the chief minister also serves as leader of the house in the legislative assembly.<ref>{{cite web|url=https://apuat21.cgg.gov.in/web/legislative-assembly/leader-of-the-house|title=Leader of the House|work=[[Andhra Pradesh Legislative Assembly]]|access-date=1 June 2025}}</ref>
+
+Since 1963, fourteen people have served as the chief minister of Manipur. Five of these belonged to the [[Indian National Congress]], including the inaugural officeholder [[Mairembam Koireng Singh]]. [[Okram Ibobi Singh]] was the longest holder of the post and held the office for 15 years and 11 days. [[Yumnam Khemchand Singh]] of the [[Bharatiya Janata Party]] is the current incumbent, having taken charge on 4 February 2026.
+
+== Chief Ministers of Manipur (1963-present) ==
+* {{note label|†|†|†}} Died in office
+* {{note label|§|§|§}} Returned to office after a previous non-consecutive term
+
+{| class="wikitable" style="text-align:center"
+! rowspan="2"| #
+! rowspan="2" colspan="2"| Portrait
+! rowspan="2" style="width:18em" |Chief Minister<br>{{small|(Birth-Death)<br>Constituency}}
+! rowspan="2"| Election
+! colspan="3" |Term of office
+! rowspan="2" style="width:8em" |Political party
+! rowspan="2" style="width:7em" | Ministry
+|-
+! style="width:9em"| From
+! style="width:9em"| To
+! style="width:6em"| Period
+|-
+! colspan="10" style="background:#d8ecff;" | '''Union territory of Manipur (1956–1972)'''{{efn|After India’s independence, Manipur briefly had an elected government and a constitution in 1948. In 1949, the Maharaja of Manipur signed the Merger Agreement with India, and Manipur became part of the Indian Union on 15 October 1949. Initially, it was administered as a Part C State and later became a Union Territory in 1956.}}
+|-
+! 1
+| bgcolor="{{party color|Indian National Congress}}"|
+| [[File:Blank.svg|70px]]
+| '''[[Mairembam Koireng Singh]]'''<br/>{{small|(1915{{ndash}}1994)<br/>MLA for [[Thanga Assembly constituency|Thanga]]}}
+| {{ndash}}<br/>{{small|(Interim)}}
+| 1 July 1963
+| 11 January 1967
+| {{ayd|1 Jul 1963|11 Jan 1967}}
+| [[Indian National Congress]]
+| Mairembam I
+|-
+| colspan="10"| '''Position vacant''' (12 January{{snd}}19 March 1967)<br/>''[[President's rule]] was imposed during this period''{{efn|name=PR|[[President's rule]] may be imposed when the "government in a state is not able to function as per the Constitution", which often happens because no party or coalition has a majority in the assembly. When President's rule is in force in a state, its council of ministers stands dissolved. The office of chief minister thus lies vacant, and the administration is taken over by the governor, who functions on behalf of the central government. At times, the legislative assembly also stands dissolved.<ref>Amberish K. Diwanji. "[http://www.rediff.co.in/news/2005/mar/15spec1.htm A dummy's guide to President's rule]". Rediff.com. 15 March 2005.</ref>}}
+|-
+! (1)
+| bgcolor="{{party color|Indian National Congress}}"|
+| [[File:Blank.svg|70px]]
+| '''[[Mairembam Koireng Singh]]'''<br/>{{small|(1915{{ndash}}1994)<br/>MLA for [[Thanga Assembly constituency|Thanga]]}}
+| rowspan="2"| [[1967 Manipur Legislative Assembly election|1967]]<br/>{{small|(1st)}}
+| 20 March 1967{{ref label|§|§|§}}
+| 4 October 1967
+| {{ayd|20 Mar 1967|4 Oct 1967}}
+| [[Indian National Congress]]
+| Mairembam II
+|-
+! 2
+| bgcolor="yellow"|
+| [[File:Blank.svg|70px]]
+| '''[[Longjam Thambou Singh]]'''<br/>{{small|MLA for [[Keishamthong Assembly constituency|Keishamthong]]}}
+| 4 October 1967
+| 24 October 1967
+| {{ayd|4 Oct 1967|24 Oct 1967}}
+| Manipur United Front
+| Longjam
+|-
+| colspan="10"| '''Position vacant''' (25 October 1967{{snd}}18 February 1968)<br/>''[[President's rule]] was imposed during this period''{{efn|name=PR}}
+|-
+! (1)
+| bgcolor="{{party color|Indian National Congress}}"|
+| [[File:Blank.svg|70px]]
+| '''[[Mairembam Koireng Singh]]'''<br/>{{small|(1915{{ndash}}1994)<br/>MLA for [[Thanga Assembly constituency|Thanga]]}}
+| [[1967 Manipur Legislative Assembly election|1967]]<br/>{{small|(1st)}}
+| 19 February 1968{{ref label|§|§|§}}
+| 16 October 1969
+| {{ayd|19 Feb 1968|16 Oct 1969}}
+| [[Indian National Congress]]
+| Mairembam III
+|-
+| colspan="10"| '''Position vacant''' (17 October 1969{{snd}}20 January 1972)<br/>''[[President's rule]] was imposed during this period''{{efn|name=PR}}
+|-
+! colspan="10" style="background:#d8ecff;" | '''State of Manipur (1972–present)'''{{efn|Due to growing political demands for greater autonomy and full democratic representation, the Government of India passed the [[North-Eastern Areas (Reorganisation) Act, 1971]], which granted Manipur full statehood on 21 January 1972. On the same day, Meghalaya and Tripura also became states of India.}}
+|-
+| colspan="10"| '''Position vacant''' (21 January{{ndash}}22 March 1972){{efn|Continued since 17 October 1969.}}<br/>''[[President's rule]] was imposed during this period''{{efn|name=PR}}
+|-
+! 1
+| bgcolor="{{party color|Manipur People's Party}}"|
+| [[File:Blank.svg|70px]]
+| '''[[Mohammed Alimuddin]]'''<br/>{{small|(1920{{ndash}}1983)<br/>MLA for [[Lilong Assembly constituency|Lilong]]}}
+| [[1972 Manipur Legislative Assembly election|1972]]<br/>{{small|(2nd)}}
+| 23 March 1972
+| 27 March 1973
+| {{ayd|23 Mar 1972|27 Mar 1973}}
+| [[Manipur People's Party]]
+| Alimuddin I
+|-
+| colspan="10"| '''Position vacant''' (28 March 1973{{ndash}}3 March 1974)<br/>''[[President's rule]] was imposed during this period''{{efn|name=PR}}
+|-
+! 2
+| bgcolor="{{party color|Manipur People's Party}}"|
+| [[File:Blank.svg|70px]]
+| '''[[Mohammed Alimuddin]]'''<br/>{{small|(1920{{ndash}}1983)<br/>MLA for [[Lilong Assembly constituency|Lilong]]}}
+| rowspan="3"| [[1974 Manipur Legislative Assembly election|1974]]<br/>{{small|(3rd)}}
+| 4 March 1974{{ref label|§|§|§}}
+| 9 July 1974
+| {{ayd|4 Mar 1974|9 Jul 1974}}
+| [[Manipur People's Party]]
+| Alimuddin II
+|-
+! 3
+| bgcolor="{{party color|Manipur Hills Union}}"|
+| [[File:Blank.svg|70px]]
+| '''[[Yangmaso Shaiza]]'''<br/>{{small|(1930{{ndash}}1984)<br/>MLA for [[Ukhrul Assembly constituency|Ukhrul]]}}
+| 9 July 1974
+| 5 December 1974
+| {{ayd|9 Jul 1974|5 Dec 1974}}
+| Manipur Hills Union
+| Shaiza I
+|-
+! 4
+| bgcolor="{{party color|Indian National Congress}}"|
+| [[File:Rajkumar Dorendra Singh.jpg|70px]]
+| '''[[Rajkumar Dorendra Singh]]'''<br/>{{small|(1934{{ndash}}2018)<br/>MLA for [[Yaiskul Assembly constituency|Yaiskul]]}}
+| 5 December 1974
+| 15 May 1977
+| {{ayd|5 Dec 1974|15 May 1977}}
+| [[Indian National Congress]]
+| Dorendra I
+|-
+| colspan="10"| '''Position vacant''' (16 May{{ndash}}28 June 1977)<br/>''[[President's rule]] was imposed during this period''{{efn|name=PR}}
+|-
+! 5
+| bgcolor="{{party color|Janata Party}}"|
+| [[File:Blank.svg|70px]]
+| '''[[Yangmaso Shaiza]]'''<br/>{{small|(1930{{ndash}}1984)<br/>MLA for [[Ukhrul Assembly constituency|Ukhrul]]}}
+| {{ndash}}<br/>{{small|(3rd)}}
+| 29 June 1977{{ref label|§|§|§}}
+| 13 November 1979
+| {{ayd|29 Jun 1977|13 Nov 1979}}
+| [[Janata Party]]
+| Shaiza II
+|-
+| colspan="10"| '''Position vacant''' (14 November 1979{{ndash}}13 January 1980)<br/>''[[President's rule]] was imposed during this period''{{efn|name=PR}}
+|-
+! 6
+| bgcolor="{{party color|Indian National Congress}}"|
+| [[File:Rajkumar Dorendra Singh.jpg|70px]]
+| '''[[Rajkumar Dorendra Singh]]'''<br/>{{small|(1934{{ndash}}2018)<br/>MLA for [[Yaiskul Assembly constituency|Yaiskul]]}}
+| rowspan="2"| [[1980 Manipur Legislative Assembly election|1980]]<br/>{{small|(4th)}}
+| 14 January 1980{{ref label|§|§|§}}
+| 26 November 1980
+| {{ayd|14 Jan 1980|26 Nov 1980}}
+| rowspan="2"| [[Indian National Congress]]
+| Dorendra II
+|-
+! 7
+| bgcolor="{{party color|Indian National Congress}}"|
+| 
+| '''[[Rishang Keishing]]'''<br/>{{small|(1920{{ndash}}2017)<br/>MLA for [[Phungyar Assembly constituency|Phungyar]]}}
+| 27 November 1980
+| 27 February 1981
+| {{ayd|27 Nov 1980|27 Feb 1981}}
+| Keishing I
+|-
+| colspan="10"| '''Position vacant''' (28 February{{ndash}}28 June 1981)<br/>''[[President's rule]] was imposed during this period''{{efn|name=PR}}
+|-
+! rowspan="2"| 8
+| rowspan="2" bgcolor="{{party color|Indian National Congress}}"|
+| rowspan="2"| 
+| rowspan="2"| '''[[Rishang Keishing]]'''<br/>{{small|(1920{{ndash}}2017)<br/>MLA for [[Phungyar Assembly constituency|Phungyar]]}}
+| {{ndash}}<br/>{{small|(4th)}}
+| rowspan="2"| 19 June 1981{{ref label|§|§|§}}
+| rowspan="2"| 3 March 1988
+| rowspan="2"| {{ayd|19 Jun 1981|3 Mar 1988}}
+| rowspan="3"| [[Indian National Congress]]
+| Keishing II
+|-
+| rowspan="2"| [[1984 Manipur Legislative Assembly election|1984]]<br/>{{small|(5th)}}
+| Keishing III
+|-
+! 9
+| bgcolor="{{party color|Indian National Congress}}"|
+| [[File:Rajkumar Jaichandra Singh.jpg|70px]]
+| '''[[Rajkumar Jaichandra Singh]]'''<br/>{{small|(born 1942)}}
+| 4 March 1988
+| 22 February 1990
+| {{ayd|4 Mar 1988|22 Feb 1990}}
+| Jaichandra
+|-
+! 10
+| bgcolor="{{party color|Manipur People's Party}}"|
+| [[File:Blank.svg|70px]]
+| '''[[Rajkumar Ranbir Singh]]'''<br/>{{small|(1930{{ndash}}2006)<br/>MLA for [[Keishamthong Assembly constituency|Keishamthong]]}}
+| [[1990 Manipur Legislative Assembly election|1990]]<br/>{{small|(6th)}}
+| 23 February 1990
+| 6 January 1992
+| {{ayd|23 Feb 1990|6 Jan 1992}}
+| [[Manipur People's Party]]
+| Ranbir
+|-
+| colspan="10"| '''Position vacant''' (7 January{{ndash}}7 April 1992)<br/>''[[President's rule]] was imposed during this period''{{efn|name=PR}}
+|-
+! 11
+| bgcolor="{{party color|Indian National Congress}}"|
+| [[File:Rajkumar Dorendra Singh.jpg|70px]]
+| '''[[Rajkumar Dorendra Singh]]'''<br/>{{small|(1934{{ndash}}2018)<br/>MLA for [[Yaiskul Assembly constituency|Yaiskul]]}}
+| {{ndash}}<br/>{{small|(6th)}}
+| 8 April 1992{{ref label|§|§|§}}
+| 31 December 1993
+| {{ayd|8 Apr 1992|31 Dec 1993}}
+| [[Indian National Congress]]
+| Dorendra III
+|-
+| colspan="10"| '''Position vacant''' (31 December 1993{{ndash}}13 December 1994)<br/>''[[President's rule]] was imposed during this period''{{efn|name=PR}}
+|-
+! rowspan="2"| 12
+| rowspan="2" bgcolor="{{party color|Indian National Congress}}"|
+| rowspan="2"| 
+| rowspan="2"| '''[[Rishang Keishing]]'''<br/>{{small|(1920{{ndash}}2017)<br/>MLA for [[Phungyar Assembly constituency|Phungyar]]}}
+| {{ndash}}<br/>{{small|(6th)}}
+| rowspan="2"| 14 December 1994{{ref label|§|§|§}}
+| rowspan="2"| 15 December 1997
+| rowspan="2"| {{ayd|14 Dec 1994|15 Dec 1997}}
+| rowspan="3"| [[Indian National Congress]]
+| Keishing IV
+|-
+| rowspan="2"| [[1995 Manipur Legislative Assembly election|1995]]<br/>{{small|(7th)}}
+| Keishing V
+|-
+! rowspan="2"| 13
+| bgcolor="{{party color|Indian National Congress}}"|
+| rowspan="2"| [[File:Wahengbam Nipamacha Singh.jpg|70px]]
+| rowspan="2"| '''[[Wahengbam Nipamacha Singh]]'''<br/>{{small|(1930{{ndash}}2012)<br/>MLA for [[Wangoi Assembly constituency|Wangoi]]}}
+| rowspan="2"| 16 December 1997
+| rowspan="2"| 14 February 2001
+| rowspan="2"| {{ayd|16 Dec 1997|14 Feb 2001}}
+| Wahengbam I
+|-
+| bgcolor="{{party color|Manipur State Congress Party}}"|
+| rowspan="2"| [[2000 Manipur Legislative Assembly election|2000]]<br/>{{small|(8th)}}
+| [[Manipur State Congress Party]]
+| Wahengbam II
+|-
+! 14
+| bgcolor="{{party color|Samata Party}}"|
+| [[File:Blank.svg|70px]]
+| '''[[Radhabinod Koijam]]'''<br/>{{small|(born 1948)<br/>MLA for [[Thangmeiband Assembly constituency|Thangmeiband]]}}
+| 15 February 2001
+| 1 June 2001
+| {{ayd|15 Feb 2001|1 Jun 2001}}
+| [[Samata Party]]
+| Koijam
+|-
+| colspan="10"| '''Position vacant''' (2 June 2001{{ndash}}6 March 2002)<br/>''[[President's rule]] was imposed during this period''{{efn|name=PR}}
+|-
+! rowspan="3"| 15
+| rowspan="3" bgcolor="{{party color|Indian National Congress}}"|
+| rowspan="3"| [[File:Okram Ibobi Singh (cropped).jpg|70px]]
+| rowspan="3"| '''[[Okram Ibobi Singh]]'''<br/>{{small|(born 1948)<br/>MLA for [[Khangabok Assembly constituency|Khangabok]], until 2007<br/>MLA for [[Thoubal Assembly constituency|Thoubal]], from 2007}}
+| [[2002 Manipur Legislative Assembly election|2002]]<br/>{{small|(8th)}}
+| rowspan="3"| 7 March 2002
+| rowspan="3"| 14 March 2017
+| rowspan="3"| {{ayd|7 Mar 2002|14 Mar 2017}}
+| rowspan="3"| [[Indian National Congress]]
+| Okram I
+|-
+| [[2007 Manipur Legislative Assembly election|2007]]<br/>{{small|(9th)}}
+| Okram II
+|-
+| [[2012 Manipur Legislative Assembly election|2012]]<br/>{{small|([[10th Manipur Assembly|10th]])}}
+| [[Third Ibobi Singh ministry|Okram III]]
+|-
+! rowspan="2"| 16
+| rowspan="2" bgcolor="{{party color|Bharatiya Janata Party}}"|
+| rowspan="2"| [[File:N. Biren Singh.jpg|70px]]
+| rowspan="2"| '''[[N. Biren Singh|Nongthombam Biren Singh]]'''<br/>{{small|(born 1961)<br/>MLA for [[Heingang Assembly constituency|Heingang]]}}
+| [[2017 Manipur Legislative Assembly election|2017]]<br/>{{small|([[11th Manipur Assembly|11th]])}}
+| rowspan="2"| 15 March 2017
+| rowspan="2"| 13 February 2025
+| rowspan="2"| {{ayd|15 Mar 2017|13 Feb 2025}}
+| rowspan="2"| [[Bharatiya Janata Party]]
+| [[First N. Biren Singh ministry|Nongthombam I]]
+|-
+| [[2022 Manipur Legislative Assembly election|2022]]<br/>{{small|([[12th Manipur Assembly|12th]])}}
+| [[Second N. Biren Singh ministry|Nongthombam II]]
+|-
+| colspan="10"| '''Position vacant''' (13 February 2025{{ndash}} 4 February 2026)<br/>''[[President's rule]] was imposed during this period''{{efn|name=PR}}
+|-
+! 17
+| bgcolor="{{party color|Bharatiya Janata Party}}"|
+| [[File:YumnamKhemchandSingh (cropped).webp|81x81px]]
+| '''[[Yumnam Khemchand Singh]]'''<br/>{{small|(born 1963)<br/>MLA for [[Singjamei Assembly constituency|Singjamei]]}}
+| [[2022 Manipur Legislative Assembly election|2022]]<br/>{{small|([[12th Manipur Assembly|12th]])}}
+| 4 February 2026<ref>{{cite news|url=https://www.news18.com/politics/yumnam-khemchand-singh-takes-oath-as-manipur-chief-minister-as-presidents-rule-ends-9879543.html|title=Yumnam Khemchand Singh Takes Oath As Manipur Chief Minister After President's Rule Ends|work=[[News18]]|date=4 February 2026|access-date=4 February 2026}}</ref>
+| ''Incumbent''
+| {{ayd|4 February 2026}}
+| [[Bharatiya Janata Party]]
+| [[Yumnam Khemchand Singh ministry|Yumnam]]
+|}
+
+==Statistics==
+{| class="wikitable sortable" style="line-height:1.4em; text-align:center"
+! data-sort-type=number rowspan = "2" |#
+! rowspan="2" style="width:16em" |Chief Minister
+! rowspan="2" colspan=2 style="width:8em" |Party
+! colspan="2" |Term of office
+|-
+! Longest continuous term
+! Total duration of chief ministership
+|-
+! data-sort-value="1" | 1
+| [[Okram Ibobi Singh]]
+| {{Party name with color|Indian National Congress}}
+| 15 years, 11 days	
+| 15 years, 11 days	
+|-
+! data-sort-value="2" | 2
+| [[Rishang Keishing]]
+| {{Party name with color|Indian National Congress}}
+| 6 years, 258 days
+| 9 years, 351 days
+|-
+! data-sort-value="3" | 3
+| [[N. Biren Singh]]
+| {{Party name with color|Bharatiya Janata Party}}
+| {{ayd|2017|3|15|2025|2|13}}
+| {{ayd|2017|3|15|2025|2|13}}
+|-
+! data-sort-value="4" | 4
+| [[Mairembam Koireng Singh]]
+| {{Party name with color|Indian National Congress}}
+| 3 years, 194 days
+| 5 years, 266 days
+|-
+! data-sort-value="5" | 5
+| [[Rajkumar Dorendra Singh]]
+| {{Party name with color|Indian National Congress}}
+| 2 years, 160 days
+| 4 years, 114 days
+|-
+! data-sort-value="6" | 6
+| [[Wahengbam Nipamacha Singh]]
+| {{Party name with color|Manipur State Congress Party}}
+| 3 years, 60 days
+| 3 years, 60 days
+|-
+! data-sort-value="7" | 7
+| [[Yangmaso Shaiza]]
+| {{Party name with color|Manipur Hills Union|shortname=MHU}}/[[Janata Party|JP]]
+| 2 year, 137 days	
+| 2 year, 285 days	
+|-
+! data-sort-value="8" | 8
+| [[Rajkumar Jaichandra Singh]]
+| {{Party name with color|Indian National Congress}}
+| 1 year, 355 days	
+| 1 year, 355 days	
+|-
+! data-sort-value="9" | 9
+| [[Rajkumar Ranbir Singh]]
+| {{Party name with color|Manipur Peoples Party}}
+| 1 year, 317 days	
+| 1 year, 317 days	
+|-
+! data-sort-value="10" | 10
+| [[Mohammed Alimuddin]]
+| {{Party name with color|Manipur Peoples Party}}
+| 1 year, 4 days	
+| 1 year, 131 days	
+|-
+! data-sort-value="11" | 11
+| Maharajkumar Priyobarta Singh
+| {{Party name with color|N/A}}
+| 1 year, 0 days	
+| 1 year, 0 days	
+|-
+! data-sort-value="13" | 12
+| '''[[Yumnam Khemchand Singh]]'''
+| {{Party name with color|Bharatiya Janata Party}}
+| '''{{ayd|2026|2|4}}'''
+| '''{{ayd|2026|2|4}}'''	
+|-
+! data-sort-value="12" | 13
+| [[Radhabinod Koijam]]
+| {{Party name with color|Samata Party|shortname=SAP}}
+| 106 days	
+| 106 days	
+|-
+! data-sort-value="14" | 14
+| [[Longjam Thambou Singh]]
+| {{Party name with color|Manipur United Front|shortname=MUF}}
+| 11 days	
+| 11 days		
+|}
+
+==Timeline==
+{{#tag:timeline
+|ImageSize = width:1000 height:auto barincrement:15
+PlotArea  = top:10 bottom:50 right:200 left:20
+AlignBars = late
+
+Colors    =
+
+  id:inc    value:rgb(0,0.748,1) legend: INC
+  id:muf    value:rgb(1,1,0) legend: MUF
+  id:mpp    value:rgb(0.6,0.8,0.6) legend: MPP
+  id:mhu    value:rgb(0.251,0,0.502) legend: MHU
+  id:jan    value:rgb(0.121,0.457,0.996) legend: JP
+  id:msc    value:rgb(0.5,0,0) legend: MSCP
+  id:sam    value:rgb(0.988,0.678,0.012) legend: SP
+  id:bjp    value:rgb(1,0.6,0.2) legend: BJP
+  id:gray1  value:gray(0.8)
+  id:gray2  value:gray(0.9)
+
+Define $today = {{#time:d/m/Y}}
+
+DateFormat = dd/mm/yyyy
+Period     = from:01/01/1963 till:$today
+TimeAxis   = orientation:horizontal
+ScaleMinor = gridcolor:gray2 unit:year increment:1 start:1963
+ScaleMajor = gridcolor:gray1 unit:year increment:5 start:1963
+
+Legend     = columns:4 left:150 top:24 columnwidth:150
+
+TextData =
+  pos:(20,27) textcolor:black fontsize:M
+  text: Political Party
+
+BarData =
+  bar:MKSingh
+  bar:LTSingh
+  bar:Alimuddin
+  bar:Shaiza
+  bar:RDSingh
+  bar:Keishing
+  bar:RJSingh
+  bar:RRSingh
+  bar:WNSingh
+  bar:Koijam
+  bar:OISingh
+  bar:NBSingh
+  bar:YKSingh
+
+PlotData =
+  width:5 align:left fontsize:S shift:(5,-4) anchor:till
+
+  bar:MKSingh
+ from: 01/07/1963 till: 11/01/1967 color:inc
+ from: 20/03/1967 till: 04/10/1967 color:inc
+ from: 19/02/1968 till: 16/10/1969 color:inc text:"[[Mairembam Koireng Singh]]" fontsize:10
+  bar:LTSingh
+ from: 13/10/1967 till: 24/10/1967 color:muf text:"[[Longjam Thambou Singh]]" fontsize:10
+  bar:Alimuddin
+ from: 23/03/1972 till: 27/03/1973 color:mpp
+ from: 04/03/1974 till: 09/07/1974 color:mpp text:"[[Mohammed Alimuddin]]" fontsize:10
+  bar:Shaiza
+ from: 10/07/1974 till: 05/12/1974 color:mhu
+ from: 29/06/1977 till: 13/11/1979 color:jan text:"[[Yangmaso Shaiza]]" fontsize:10
+  bar:RDSingh
+ from: 06/12/1974 till: 15/05/1977 color:inc
+ from: 14/01/1980 till: 26/11/1980 color:inc
+ from: 08/04/1992 till: 10/04/1993 color:inc text:"[[Rajkumar Dorendra Singh]]" fontsize:10
+  bar:Keishing
+ from: 27/11/1980 till: 27/02/1981 color:inc
+ from: 19/06/1981 till: 03/03/1988 color:inc
+ from: 14/12/1994 till: 15/12/1997 color:inc text:"[[Rishang Keishing]]" fontsize:10
+  bar:RJSingh
+ from: 04/03/1988 till: 22/02/1990 color:inc text:"[[Rajkumar Jaichandra Singh]]" fontsize:10
+  bar:RRSingh
+ from: 23/02/1990 till: 06/01/1992 color:mpp text:"[[Rajkumar Ranbir Singh]]" fontsize:10
+  bar:WNSingh
+ from: 16/12/1997 till: 14/02/2001 color:msc text:"[[Wahengbam Nipamacha Singh]]" fontsize:10
+  bar:Koijam
+ from: 15/02/2001 till: 01/06/2001 color:sam text:"[[Radhabinod Koijam]]" fontsize:10
+  bar:OISingh
+ from: 07/03/2002 till: 14/03/2017 color:inc text:"[[Okram Ibobi Singh]]" fontsize:10
+  bar:NBSingh
+ from: 15/03/2017 till: 13/02/2025 color:bjp text:"[[N. Biren Singh]]" fontsize:10
+  bar:YKSingh
+ from: 04/02/2026 till: $today color:bjp text:"[[Yumnam Khemchand Singh]]" fontsize:10
+}}
+
+==Notes==
+;Footnotes
+{{notelist}}
+
+;References
+{{reflist}}
+
+== Oath as the state  chief minister ==
+The chief minister serves five years in the office. The following is the oath of the  chief minister of state:
+{{Blockquote|text= I, <Name of  Chief Minister>, do swear in the name of God/solemnly affirm that I will bear true faith and allegiance to the Constitution of India as by law established, that I will uphold the sovereignty and integrity of India, that I will faithfully and conscientiously discharge my duties as a Minister for the State of () and that I will do right to all manner of people in accordance with the Constitution and the law without fear or favour, affection or ill-will.|sign=|source=}}Oath of Secrecy
+"I, [Name], do swear in the name of God / solemnly affirm that I will not directly or indirectly communicate or reveal to any person or persons any matter which shall be brought under my consideration or shall become known to me as a Minister for the State of [Name of State] except as may be required for the due discharge of my duties as such Minister.
+
+==External links==
+
+{{Chief_Ministers_of_Indian_States}}
+
+[[Category:Lists of chief ministers of Indian states|Manipur]]
+[[Category:Chief ministers of Manipur| ]]
+[[Category:Manipur-related lists|Chief Ministers]]

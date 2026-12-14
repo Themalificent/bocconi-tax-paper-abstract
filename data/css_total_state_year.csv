@@ -1,0 +1,141 @@
+state,year,css_released_cr
+Andhra Pradesh,2020-21,12982.79
+Andhra Pradesh,2021-22,10624.13
+Andhra Pradesh,2022-23,16776.19
+Andhra Pradesh,2023-24,14669.69
+Andhra Pradesh,2024-25,11263.95
+Arunachal Pradesh,2020-21,3177.9
+Arunachal Pradesh,2021-22,4878.69
+Arunachal Pradesh,2022-23,4353.27
+Arunachal Pradesh,2023-24,4467.09
+Arunachal Pradesh,2024-25,3589.46
+Assam,2020-21,15370.5
+Assam,2021-22,23147.27
+Assam,2022-23,24803.89
+Assam,2023-24,23072.35
+Assam,2024-25,20360.24
+Bihar,2020-21,22346.15
+Bihar,2021-22,21893.52
+Bihar,2022-23,25174.75
+Bihar,2023-24,22991.59
+Bihar,2024-25,27123.16
+Chhattisgarh,2020-21,10691.27
+Chhattisgarh,2021-22,9335.47
+Chhattisgarh,2022-23,13530.07
+Chhattisgarh,2023-24,13525.26
+Chhattisgarh,2024-25,15021.81
+Goa,2020-21,186.56
+Goa,2021-22,173.43
+Goa,2022-23,341.2
+Goa,2023-24,381.99
+Goa,2024-25,331.82
+Gujarat,2020-21,9430.04
+Gujarat,2021-22,12701.03
+Gujarat,2022-23,14472.82
+Gujarat,2023-24,14063.07
+Gujarat,2024-25,10478.1
+Haryana,2020-21,3878.82
+Haryana,2021-22,4014.29
+Haryana,2022-23,4405.83
+Haryana,2023-24,4023.88
+Haryana,2024-25,3495.14
+Himachal Pradesh,2020-21,4390.69
+Himachal Pradesh,2021-22,6902.81
+Himachal Pradesh,2022-23,5861.33
+Himachal Pradesh,2023-24,5047.68
+Himachal Pradesh,2024-25,5750.31
+Jharkhand,2020-21,9361.34
+Jharkhand,2021-22,9626.25
+Jharkhand,2022-23,11172.22
+Jharkhand,2023-24,11755.0
+Jharkhand,2024-25,9703.34
+Karnataka,2020-21,13577.16
+Karnataka,2021-22,18297.56
+Karnataka,2022-23,19191.78
+Karnataka,2023-24,19421.43
+Karnataka,2024-25,14807.36
+Kerala,2020-21,8641.49
+Kerala,2021-22,8299.85
+Kerala,2022-23,10249.13
+Kerala,2023-24,8061.49
+Kerala,2024-25,7794.77
+Madhya Pradesh,2020-21,25984.34
+Madhya Pradesh,2021-22,30383.61
+Madhya Pradesh,2022-23,30145.75
+Madhya Pradesh,2023-24,26250.28
+Madhya Pradesh,2024-25,27316.84
+Maharashtra,2020-21,47606.49
+Maharashtra,2021-22,16785.18
+Maharashtra,2022-23,24443.0
+Maharashtra,2023-24,30293.96
+Maharashtra,2024-25,27968.44
+Manipur,2020-21,3772.63
+Manipur,2021-22,3537.43
+Manipur,2022-23,3634.16
+Manipur,2023-24,1898.82
+Manipur,2024-25,2844.01
+Meghalaya,2020-21,3264.12
+Meghalaya,2021-22,4423.31
+Meghalaya,2022-23,4467.45
+Meghalaya,2023-24,6207.04
+Meghalaya,2024-25,3549.1
+Mizoram,2020-21,1853.71
+Mizoram,2021-22,1872.91
+Mizoram,2022-23,2470.16
+Mizoram,2023-24,2538.77
+Mizoram,2024-25,1756.2
+Nagaland,2020-21,2266.71
+Nagaland,2021-22,2403.95
+Nagaland,2022-23,2880.78
+Nagaland,2023-24,3466.93
+Nagaland,2024-25,2069.18
+Odisha,2020-21,17276.87
+Odisha,2021-22,17940.66
+Odisha,2022-23,17287.9
+Odisha,2023-24,21804.57
+Odisha,2024-25,14497.91
+Punjab,2020-21,3953.65
+Punjab,2021-22,4963.2
+Punjab,2022-23,5023.71
+Punjab,2023-24,4349.73
+Punjab,2024-25,5541.53
+Rajasthan,2020-21,20972.79
+Rajasthan,2021-22,25423.81
+Rajasthan,2022-23,26912.36
+Rajasthan,2023-24,21732.16
+Rajasthan,2024-25,23069.67
+Sikkim,2020-21,998.98
+Sikkim,2021-22,1095.25
+Sikkim,2022-23,1318.13
+Sikkim,2023-24,1445.03
+Sikkim,2024-25,1081.36
+Tamil Nadu,2020-21,19838.22
+Tamil Nadu,2021-22,24397.21
+Tamil Nadu,2022-23,24164.13
+Tamil Nadu,2023-24,28018.59
+Tamil Nadu,2024-25,17674.73
+Telangana,2020-21,14540.6
+Telangana,2021-22,12753.72
+Telangana,2022-23,13093.87
+Telangana,2023-24,13890.81
+Telangana,2024-25,14928.02
+Tripura,2020-21,3181.37
+Tripura,2021-22,4709.48
+Tripura,2022-23,4705.62
+Tripura,2023-24,5347.58
+Tripura,2024-25,3643.09
+Uttar Pradesh,2020-21,40756.45
+Uttar Pradesh,2021-22,44286.02
+Uttar Pradesh,2022-23,51422.67
+Uttar Pradesh,2023-24,63923.25
+Uttar Pradesh,2024-25,45506.11
+Uttarakhand,2020-21,5943.46
+Uttarakhand,2021-22,5734.52
+Uttarakhand,2022-23,6819.49
+Uttarakhand,2023-24,7082.93
+Uttarakhand,2024-25,5465.52
+West Bengal,2020-21,27406.79
+West Bengal,2021-22,18545.33
+West Bengal,2022-23,13137.87
+West Bengal,2023-24,11386.61
+West Bengal,2024-25,9081.21

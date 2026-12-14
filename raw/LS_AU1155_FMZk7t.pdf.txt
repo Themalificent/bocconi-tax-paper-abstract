@@ -1,0 +1,573 @@
+                                       GOVERNMENT OF INDIA
+
+                                      MINISTRY OF EDUCATION
+
+                DEPARTMENT OF SCHOOL EDUCATION AND LITERACY
+
+                                               LOK SABHA
+
+                                 UNSTARRED QUESTION NO. 1155
+
+                                      ANSWERED ON 27/07/2026
+
+                Central Assistance under Samagra Shiksha Scheme
+
+1155. Dr. Kadiyam Kavya:
+
+     Shri Appalanaidu Kalisetti:
+
+Will the Minister of EDUCATION be pleased to state:
+
+(a) the details of digital learning initiatives supported under Samagra Shiksha and other Centrally
+
+Sponsored Schemes to strengthen technology-enabled teaching and learning in Government
+
+schools during the last five years, year-wise, State/UT and district-wise, especially for Andhra
+
+Pradesh;
+
+(b) the details of Central assistance sanctioned/funds allocated released and utilised for digital
+
+learning infrastructure under Samagra Shiksha scheme during the last five years, year-wise,
+
+State/UT and district-wise, especially for Warangal district of Telangana and Andhra Pradesh for
+
+strengthening Government schools;
+
+(c) the measures taken by the Government to promote digital learning platforms in all schools,
+
+during the last five years as on date, State/UT, district and year-wise, especially for Andhra
+
+Pradesh;
+
+(d) the details of works sanctioned, completed and under implementation thereunder, including
+
+construction of classrooms, laboratories, libraries, digital learning infrastructure, drinking water,
+
+sanitation and other school infrastructure, along with the expenditure incurred; and
+
+(e) the number of Government schools and students benefited under the said programme in
+
+Warangal district during the said period?
+
+                                               ANSWER
+
+MINISTER OF STATE IN THE MINISTRY OF EDUCATION
+
+(SHRI JAYANT CHAUDHARY)
+
+(a)  to   (c):  Education   is  part  of  the  Concurrent  List  of  the  Constitution  and  most  of  the
+
+Government schools are under the administration of the State Government and its bodies.
+
+Ministry of Education implements ICT and Digital initiatives such as PM eVidya and DIKSHA
+
+under Samagra Shiksha to enhance digital learning and strengthen technology enabled teaching
+
+in Government schools across the country including the State of Andhra Pradesh and Telangana.
+
+The initiatives aim to enhance the quality of education by integrating technology into teaching
+
+and learning processes. Under the scheme, funds are provided for setting up ICT Labs and
+
+Smart Classrooms according to the requirement of the State submitted in the Annual Work Plan
+
+& Budget (AWP&B). To strengthen technology-enabled teaching and learning in Government
+
+schools, State of Andhra Pradesh has established 9,319 ICT Labs (Annexure 1). State/UT wise
+
+details   of    sanctioned  ICT  Labs     and  Smart  Classrooms     are  annexed  as   Annexure   2   and
+
+Annexure 3 respectively.
+
+          A comprehensive initiative called PM eVidya was initiated as part of Atma Nirbhar
+
+Bharat Abhiyaan on 17th May, 2020, which unifies all efforts related to digital/online/on-air
+education to enable multi-mode access to education across the country. States/UTs collaborate
+
+with NCERT to utilise, monitor and evaluate the effectiveness of these initiatives as per their
+
+requirements. NCERT also provides regular guidance/ feedback to States/UTs on the quality of
+
+these initiatives. The key components of PM eVidya are also aligned towards enhancing digital
+
+literacy and include 200 DTH TV channels and 400 Radio channels to enable all States/UTs to
+
+provide supplementary education in various Indian languages for classes 1-12. Under the PM
+
+eVidya 200 DTH TV Channels initiative, the State of Andhra Pradesh has been allotted five
+
+dedicated channels (AP PM eVidya 48-52). Andhra Pradesh has contributed 636 video content
+
+for educational telecasts.
+
+     Digital Infrastructure for Knowledge Sharing (DIKSHA) is the Nation’s One Nation,
+
+One Digital platform for providing quality e-content for school education in States/UTs along
+
+with QR coded Energised Textbooks (ETBs) for all grades. As a participant in DIKSHA,
+
+States/UTs/ABs have generated and contributed over 3.67 lakh content in mother local/regional
+
+languages enabling multilingualism. Overall, 579.41 crore learning sessions for 2.29 crore users
+
+have been completed on DIKSHA by students, teachers and other stakeholders. The platform
+
+supports both online and offline access, enabling learners to download content and continue
+
+learning without internet connectivity. On DIKSHA, Andhra Pradesh and Telangana has 5.96
+
+lakh and 3.59 lakh registered users. The State of Andhra Pradesh has produced 361 Energised
+
+Textbooks and 25,000+ e-content and made them available on the platform.         The stakeholders
+
+have access to more than 836 Virtual Labs and 100 Virtual skill labs (50 each in Hindi and
+
+English) on DIKSHA that help students with simulation of real-world laboratory environments.
+
+     Ministry of Education launched a large-scale holistic program, NISHTHA (National
+
+Initiative for School Heads' and Teachers' Holistic Advancement), to enhance the professional
+
+competencies of teachers and school leaders in India, to improve the overall quality of school
+
+education. It is implemented across States and Union Territories through face-to-face, online,
+
+and  blended    training  modes   on  the  DIKSHA  platform.  Andhra    Pradesh  has   implemented
+
+NISHTHA Elementary, Secondary, FLN and ECCE in online mode.
+
+     The State/UT wise details of financial approval for digital learning infrastructure (ICT
+
+Labs and Smart Classrooms) under Samagra Shiksha scheme during the last five years, is
+
+annexed as Annexure 4.
+
+(d)  and  (e):  The  details  of  works    sanctioned,  completed  and  there  under,  including
+
+construction of classrooms, laboratories, libraries, digital learning infrastructure, drinking
+
+water, sanitation and other school infrastructure in all States/UTs as well as Warangal district
+
+is annexed as Annexure 5.
+
+                                           *****
+                                                        ANNEXURE 1
+
+ANNEXURE 1 REFERRED TO IN REPLY OF PARTS (A) TO (C) OF LOK SABHA
+
+UNSTARRED QUESTION NO. 1155 RAISED BY DR. KADIYAM KAVYA, AND SHRI
+
+APPALANAIDU KALISETTI HON’BLE MEMBER OF PARLIAMENT ANSWERED
+
+ON     27.07.2026  REGARDING  “CENTRAL     ASSISTANCE   UNDER  SAMAGRA
+
+SHIKSHA SCHEME”.
+
+Number of ICT Labs established in the State of Andhra Pradesh between 2007 to 2026
+
+S. No  District Name                    No of ICT Labs
+
+1      ANAKAPALLI                       5
+
+2      ANANTAPUR                        797
+
+3      ANNAMAYYA                        2
+
+4      ASR                              11
+
+5      BAPATLA                          6
+
+6      CHITTOOR                         902
+
+7      EAST GODAVARI                    1062
+
+8      ELURU                            11
+
+9      GUNTUR                           682
+
+10     KADAPA                           553
+
+11     KAKINADA                         9
+
+12     KONASEEMA                        6
+
+13     KRISHNA                          579
+
+14     KURNOOL                          853
+
+15     MANYAM                           5
+
+16     NANDYAL                          9
+
+17     NELLORE                          578
+
+18     NTR                              15
+
+19     PALNADU                          18
+
+20     PRAKASAM                         649
+
+21     SRI SATYASAI                     11
+
+22     SRIKAKULAM                       636
+
+23     TIRUPATI                         3
+
+24     VISAKHAPATNAM                    752
+
+25     VIZIANAGARAM                     485
+
+26     WEST GODAVARI                    680
+
+       Grand Total                      9,319
+                                                                      ANNEXURE 2
+
+ANNEXURE 2 REFERRED TO IN REPLY OF PARTS (A) TO (C) OF LOK SABHA
+
+UNSTARRED QUESTION NO. 1155 RAISED BY DR. KADIYAM KAVYA, AND SHRI
+
+APPALANAIDU KALISETTI HON’BLE MEMBER OF PARLIAMENT ANSWERED
+
+ON      27.07.2026  REGARDING         “CENTRAL  ASSISTANCE        UNDER        SAMAGRA
+
+SHIKSHA SCHEME”.
+
+State/UT wise Sanctioned ICT Labs for the Financial Year (2021-22 to 2025-26)
+
+State/UT                              2025-26   2024-25  2023-24  2022-23      2021-22
+
+Andaman & Nicobar Islands             16        3        6        8            9
+
+Andhra Pradesh                        69        562      405      710          445
+
+Arunachal Pradesh                     162       92       114      39           29
+
+Assam                                 1414      83       0        645          628
+
+Bihar                                 1459      627      0        0            0
+
+Chandigarh                            16        32       1        0            0
+
+Chhattisgarh                          3188      1436     352      0            0
+
+Dadra & Nagar Haveli and Daman & Diu  10        12       24       25           10
+
+Delhi                                 778       0        0        7            0
+
+Goa                                   0         0        3        0            0
+
+Gujarat                               67        284      479      0            0
+
+Haryana                               1097      72       255      113          0
+
+Himachal Pradesh                      561       3        12       282          218
+
+Jammu & Kashmir                       534       598      172      203          408
+
+Jharkhand                             125       286      1447     504          726
+
+Karnataka                             759       454      0        0            0
+
+Kerala                                79        1        0        0            0
+
+Ladakh                                13        17       46       16           49
+
+Lakshadweep                           0         0        0        0            0
+
+Madhya Pradesh                        3899      889      879      0            0
+
+Maharashtra                           921       331      309      0            0
+
+Manipur                               169       42       52       34           117
+
+Meghalaya                             79        55       29       28           132
+
+Mizoram                               131       311      217      62           63
+
+Nagaland                              51        22       0        0            0
+
+Odisha                                1672      95       0        0            0
+
+Puducherry                            82        0        0        0            10
+
+Punjab                                3158      125      719      559          72
+
+Rajasthan                             2657      998      937      412          525
+
+Sikkim                                0         10       3        0            4
+
+Tamil Nadu                            2166      1078     3536     2211         441
+
+Telangana                             1242      562      640      94           20
+
+Tripura                               341       91       105      294          59
+
+Uttar Pradesh                         9367      2353     3669     289          0
+
+Uttarakhand                           215       28       0        0            0
+
+West Bengal                           0         160      63       0            125
+
+Total                                 36497     11712    14474    6535         4090
+                                                                      ANNEXURE 3
+
+ANNEXURE 3 REFERRED TO IN REPLY OF PARTS (A) TO (C) OF LOK SABHA
+
+UNSTARRED QUESTION NO. 1155 RAISED BY DR. KADIYAM KAVYA, AND SHRI
+
+APPALANAIDU KALISETTI HON’BLE MEMBER OF PARLIAMENT ANSWERED
+
+ON      27.07.2026  REGARDING  “CENTRAL           ASSISTANCE       UNDER     SAMAGRA
+
+SHIKSHA SCHEME”.
+
+State/UT wise Sanctioned Smart Classrooms for the Financial Year (2021-22 to 2025-26)
+
+State/UT                              2025-26     2024-25   2023-24   2022-23   2021-22
+
+Andaman & Nicobar Islands                    49          0         0         0         0
+
+Andhra Pradesh                        1503        659       3147      435              0
+
+Arunachal Pradesh                     102         34          102     107              0
+
+Assam                                 665         897       1701      240              0
+
+Bihar                                 6113        627       1981      126              0
+
+Chandigarh                                     0         1         1      95           0
+
+Chhattisgarh                          332         4582        519            0         2624
+
+Dadra & Nagar Haveli and Daman & Diu           0  37          18          53           0
+
+Delhi                                 4577               0    90          45           78
+
+Goa                                          63          0         0         0         0
+
+Gujarat                                        0  521         447            0         1815
+
+Haryana                                        0  211         424     342              1425
+
+Himachal Pradesh                      596         14               0  616              0
+
+Jammu & Kashmir                       1001        1703        372     834              0
+
+Jharkhand                             1140        337         342     121              0
+
+Karnataka                             2136        95          100     1768             0
+
+Kerala                                242         23          115     257              0
+
+Ladakh                                       33   66          20             8         0
+
+Lakshadweep                                    0         0         0         0         0
+
+Madhya Pradesh                        4042        3716      3457      658              0
+
+Maharashtra                           2463        42          209     2405             0
+
+Manipur                                      21   36          57      140              0
+
+Meghalaya                                      0         3         0      14           8
+
+Mizoram                                        4  11               0      28           0
+
+Nagaland                                       0  63          13          47           515
+
+Odisha                                4121        681              0  2119             384
+
+Puducherry                                     7         0         0      45           0
+
+Punjab                                       53   18          300     664              0
+
+Rajasthan                             3834        430       3420      408              3290
+
+Sikkim                                         0  27               0      32           4
+
+Tamil Nadu                            2683        6284             0         0         0
+
+Telangana                             2036        505         697            0         0
+
+Tripura                               261         47          42      563              0
+
+Uttar Pradesh                         6784        4590      4229      18444            0
+
+Uttarakhand                           307         11          78      195              1529
+
+West Bengal                                  79   502              0         0         0
+
+Total                                 45247       26773     21881     30809     11672
+                                                                       ANNEXURE 4
+
+ANNEXURE 4 REFERRED TO IN REPLY OF PARTS (A) TO (C) OF LOK SABHA
+
+UNSTARRED QUESTION NO. 1155 RAISED BY DR. KADIYAM KAVYA, AND SHRI
+
+APPALANAIDU KALISETTI HON’BLE MEMBER OF PARLIAMENT ANSWERED
+
+ON     27.07.2026  REGARDING          “CENTRAL     ASSISTANCE     UNDER     SAMAGRA
+
+SHIKSHA SCHEME”.
+
+Financial Approval for ICT Labs and Smart Classrooms during the last five Financial
+
+Years (2021-22 to 2025-26)
+
+                                                                        (Rs. in Lakhs)
+
+State/UT                         2025-26  2024-25  2023-24     2022-23   2021-22
+
+Andaman & Nicobar Islands        200.8    7.5      17          51.2      57.2
+
+Andhra Pradesh                   3881.1   4633.4   9744.8      5588      1869
+
+Arunachal Pradesh                831.22   317.67   595.9       378       121.8
+
+Assam                            8978.1   2344.3   4082.4      4704      4019.2
+
+Bihar                            22823.2  3364.3   4754.4      302.4     0
+
+Chandigarh                       102.4    207.2    6.9         134.4     0
+
+Chhattisgarh                     14349.8  17408.9  2125.6      0         6297.6
+
+Dadra    &  Nagar  Haveli   and  64       168.8    109.1       310.4     64
+
+Daman & Diu
+
+Delhi                            7455.6   0        1350        152.8     85.8
+
+Goa                              151.2    0        13.4        0         0
+
+Gujarat                          278.1    2754.8   2646.4      0         4347.4
+
+Haryana                          5299.3   704.4    1815.61     1544      3650.2
+
+Himachal Pradesh                 4290.7   24.3     28.8        3283.2    1395.2
+
+Jammu & Kashmir                  3948.3   5573.9   1330.7      3300.8    1321.9
+
+Jharkhand                        3100.3   2143.3   7623        3516      4646.4
+
+Karnataka                        8958     2291     735         4243.2    0
+
+Kerala                           1057.9   58.5     276         616.8     0
+
+Ladakh                           111.7    190.1    163         112       313.6
+
+Lakshadweep                      0        0        0           0         0
+
+Madhya Pradesh                   26810.8  13073.8  12697.5     1579.2    0
+
+Maharashtra                      10428.5  1603.3   2632.8      5772      0
+
+Manipur                          679      199.4    266.8       553.6     735.9
+
+Meghalaya                        297.4    166.7    102.4       212.8     995.8
+
+Mizoram                          390.6    803.5    566.5       464       203
+
+Nagaland                         127.5    179.8    31.2        112.8     1927.4
+
+Odisha                           18045.8  1489.2   0           5085.6    921.6
+
+Puducherry                       432.4    0        0           108       64
+
+Punjab                           16328.4  766.2    3367.7      5261.2    460.8
+
+Rajasthan                        19028.6  4931.1   12228.8     3616      6168
+
+Sikkim                           0        151.6    7.5         76.8      89.6
+
+Tamil Nadu                       16742.6  21701.1  10114.6     14150.4   2822.4
+
+Telangana                        10898.7  3640.6   3944.2      601.6     128
+Tripura        2448.8   404.7     440.5    3232.8   377.6
+
+Uttar Pradesh  59679.2  20827     24826.4  46115.2  0
+
+Uttarakhand    1754.6   127.2     234      468      6509
+
+West Bengal    189.6    1632.8    755.2    0        800
+
+Total          270164   113890.4  109634   115647   50392.4
+                                                                                       ANNEXURE 5
+
+ANNEXURE 5 REFERRED TO IN REPLY OF PARTS (D) AND (E) OF LOK SABHA
+
+UNSTARRED QUESTION NO. 1155 RAISED BY DR. KADIYAM KAVYA, AND SHRI
+
+APPALANAIDU KALISETTI HON’BLE MEMBER OF PARLIAMENT ANSWERED
+
+ON      27.07.2026      REGARDING             “CENTRAL     ASSISTANCE             UNDER       SAMAGRA
+
+SHIKSHA SCHEME”.
+
+The    details  of  basic  infrastructure  under  Samagra  Shiksha     for  construction  of  classrooms,
+
+laboratories, libraries, digital learning infrastructure, drinking water, sanitation and other school
+
+infrastructure in all States/ UTs approved for the Financial Year (2021-22 to 2025-26) are as
+
+below:
+
+S. No.     Components                             Approved             Completed
+
+        1  Additional Classrooms                         42,319             21,775
+
+        2  Biology Labs                                  11,791                   978
+
+        3  Boys Toilets                                  41,635             27,968
+
+        4  Chemistry Labs                                11,331                   910
+
+        5  CWSN Toilets                                  20,885             14,025
+
+        6  Drinking Water                                15,494             13,878
+
+        7  Girls Toilets                                 42,057             29,679
+
+        8  Library Room                                  2,910              2,004
+
+        9  Physics Lab                                   11,266                   916
+
+     10    Science Lab                                   4,796              3,118
+
+     11    Opening and Upgraded Schools                  1,080                    451
+
+     12    ICT Labs                                      73,308             37,511
+
+     13    Smart Classrooms                          1,36,382               82,856
+
+Warangal: Progress from 2021-22 to 2025-26 (5 years) under Samagra Shiksha
+
+S.No.      Particulars                     Approved              Completed
+
+1          Boys Toilet                     14                    14
+
+2          Girls Toilet                    5                     5
+
+3          CWSN Toilet                     21                    15
+
+4          Boundary Wall                   3                     3
+
+5          Electricity                     2                     2
+
+6          Furniture                       16                    16
+
+7          Major Repair                    33                    33
+
+8          Drinking Water                  4                     4
+
+9          Science Lab                     16                    12
+
+10         Computer#                       187                   187
+
+Source:    PRABANDH                        # as informed by the State
+
+.
+
+                                                  *****
+

@@ -1,0 +1,825 @@
+{{short description|Leader of the executive branch of Government of Karnataka}}
+{{featured list}}
+{{Use Indian English|date=August 2022}}
+{{Use dmy dates|date= August 2022}}
+{{Infobox political post
+| post = Chief Minister
+| body = Karnataka
+| native_name = ''Karnāṭakada Mukhyamantri''
+| insignia = Seal of Karnataka.svg
+| insignia_size = 125px
+| insignia_caption = [[Emblem of Karnataka]]
+| flag = Flag of India.svg
+| flag_caption = [[Flag of India]]
+| flag_size = 100px
+| flag_border = yes
+| image = File:DK Shivakumar speech.jpg
+| image_size = 200px
+| seat = [[Vidhana Soudha|Vidhana Soudha, Bengaluru]]
+| incumbent = [[D. K. Shivakumar]]
+| incumbent_since = 3 June 2026
+| department = {{ubl|[[Chief Minister (India)|Chief Minister's Office]]|[[Government of Karnataka]]}}
+| type = Leader of the Executive
+| status = [[Head of government]]
+| abbreviation = 
+| member_of = {{hlist|[[Karnataka Council of Ministers|State Cabinet]]|[[Karnataka Legislature|State Legislature]]}}
+| reports_to = * [[Governor of Karnataka]]
+* [[Karnataka Legislature]]
+| appointer = [[Governor of Karnataka]]
+| appointer_qualified = by [[Political convention|convention]] based on appointees ability to command [[confidence]] in the [[Karnataka Legislative Assembly]]
+| term_length = At the confidence of the assembly
+| term_length_qualified = Chief minister's term is for 5 years and is subject to no [[term limit]]s.<ref name="term1"/>
+| inaugural = * [[K. Chengalaraya Reddy]] {{small|(as the chief minister of Mysore; before state's reorganization)}}
+* [[S. Nijalingappa]] {{small|(as the chief minister of Mysore; after state's reorganization)}}
+* [[D. Devaraj Urs]] {{small|(as the chief minister of Karnataka)}}
+| formation = {{Start date and age|1956|11|1|df=y|p=y}}
+| residence = [[Anugraha]], [[Bangalore]]
+| website = {{URL|https://cm.karnataka.gov.in/}}
+| style = [[The Honourable]]
+| deputy = [[Deputy Chief Minister of Karnataka]]
+| salary = *{{INRConvert|200000}}/monthly
+*{{INRConvert|2400000}}/annually
+| nominator = MLAs of the majority party of alliance
+| precursor = [[Dewan of Mysore]]
+| acting =
+}}
+The '''Chief Minister of Karnataka''' is the [[head of government]] of the Indian state of [[Karnataka]]. As per the [[Constitution of India]], the [[Governor (India)|governor]] is the state's ''[[de jure]]'' head, while the ''[[de facto]]'' executive authority rests with the [[Chief minister (India)|chief minister]]. Following elections to the [[Karnataka Legislative Assembly]], the [[governor of Karnataka|state's governor]] usually invites the political party (or a coalition of political parties) with a majority of assembly seats to form the government in the state. The governor appoints the chief minister, whose [[Cabinet (government)|council of ministers]] is [[Cabinet collective responsibility|collectively responsible]] to the assembly. Given that he/she has the confidence of the assembly, the chief minister's term is for five years, renewable, and is subject to no [[term limit]]s.<ref name="term1">{{cite book|author=Basu|author-link=Durga Das Basu|title=Introduction to the Constitution of India|year=1960|edition=20|pages=241–245|publisher=[[LexisNexis|LexisNexis Butterworths Wadhwa]]|isbn=978-81-8038-559-9|quote=Although the text talks about Indian state governments in general, it applies for the specific case of Karnataka as well.|first=Durga Das}}</ref> Usually, the chief minister also serves as leader of the house in the legislative assembly.<ref>{{cite web|url=https://apuat21.cgg.gov.in/web/legislative-assembly/leader-of-the-house|title=Leader of the House|work=[[Andhra Pradesh Legislative Assembly]]|access-date=1 June 2025}}</ref>
+
+The office traces its lineage to the [[dewan of Mysore|dewan of Mysuru]], the chief minister of the princely [[Kingdom of Mysore]] under the [[British Raj]]. After Indian independence in 1947, this became the office of prime minister of [[Mysore state|Mysuru State]], which was in turn redesignated chief minister when Mysuru became a constituent state of the newly declared [[Republic Day (India)|Republic of India]] in 1950. The state, expanded along linguistic lines in 1956, was renamed Karnataka in 1973, and the office has been styled Chief Minister of Karnataka ever since. Since 1947, twenty-one people have held the position, an overwhelming majority of them from the [[Indian National Congress]] (INC), which has supplied twelve of the twenty-one officeholders and accounted for the bulk of the office's cumulative tenure. INC's dominance was broken only intermittently: by [[Ramakrishna Hegde]] of the [[Janata Party]] in 1983, the first chief minister unaffiliated with Congress or its breakaway factions; by two terms of [[Janata Dal]]-descended governments in the 1990s and 2000s, including the [[Janata Dal (Secular)]] premierships of [[Deve Gowda]] and [[HD Kumaraswamy]]; and, from 2007 onward, by the [[Bharatiya Janata Party]] (BJP), whose [[B. S. Yediyurappa]] became Karnataka's first BJP chief minister and, across four separate terms, the only person to hold the office that many times.
+
+Tenures have varied widely in length and stability. [[Siddaramaiah]] holds the record for the longest single stint, at eight years and eighteen days across two terms, while [[Veerendra Patil]] had the longest gap between his two periods in office, at over eighteen years. The state has also seen recurring interruptions: six spells of [[President's rule]], most recently from November 2007 to May 2008, during which the office fell vacant and administration passed to the governor. Two father–son pairs have held the post — Deve Gowda and Kumaraswamy of the JD(S), and [[S. R. Bommai]] and his son [[Basavaraj Bommai]] of the BJP — and two former chief ministers went on to higher national office: [[B. D. Jatti]], chief minister from 1958 to 1962, later became India's fifth [[Vice President of India|Vice President]] in 1974,<ref>{{cite web|url=https://vicepresidentofindia.nic.in/former-vice-Presidents|title=Vice Presidents of India|work=Vice President's office|access-date=1 April 2026}}</ref> while Deve Gowda became the eleventh [[Prime Minister of India|Prime Minister]] in 1996.<ref>{{cite web|url=https://archivepmo.nic.in/|title=Prime Ministers of India|work=Prime Minister's office|access-date=1 April 2026}}</ref> [[D. K. Shivakumar]] became the twenty-first and incumbent chief minister on 3 June 2026, succeeding Siddaramaiah.
+
+== Predecessors ==
+===Prime ministers of Mysore State===
+The [[Princely state]] of [[Kingdom of Mysore|Kingdom of Mysuru]], which existed during the [[British Raj]], was organised into [[Mysore state|Mysuru state]] after the [[Independence of India|Indian Independence]] in 1947.<ref>{{cite book|title=Political and administrative integration of princely states By S. N. Sadasivan|url=https://books.google.com/books?id=kWptYbzpXE8C&pg=PA26|isbn=978-8-17099-968-3|last1=Sadasivan|first1=S. N.|year=2005| publisher=Mittal Publications |page=26}}</ref>
+
+{| class="wikitable" style="text-align:center"
+!#
+!Portrait
+! scope="col" |Name
+!Constituency
+! colspan="3" scope="col" |Term<ref name=":03">[http://kla.kar.nic.in/assembly/review/previouscms.htm Chief Ministers of Karnataka since 1947]. [[Karnataka Legislative Assembly]]. [https://web.archive.org/web/20161206052419/http://kla.kar.nic.in/assembly/review/previouscms.htm Archived] on 6 December 2016.</ref>
+{{small|(tenure length)}}
+! scope="col" |[[Karnataka Legislative Assembly|Assembly]]<ref name=":13">[http://kla.kar.nic.in/assembly/review/assemblies.htm Assemblies from 1952]. Karnataka Legislative Assembly. [https://web.archive.org/web/20161206052916/http://kla.kar.nic.in/assembly/review/assemblies.htm Archived] on 6 December 2016.</ref>
+{{small|([[Elections in Karnataka|election]])}}
+! colspan="2" scope="col" |Party{{efn|name=Party|This column only names the chief minister's party. The state government he headed may have been a complex coalition of several parties and independents; these are not listed here.}}
+|-
+!1
+|[[File:K._C._Reddy.jpg|100x100px|alt=Portrait of K. Chengalaraya Reddy]]
+|'''[[K. Chengalaraya Reddy]]'''
+<small>'''(1902 –'''</small> <small>'''1976)'''</small>
+|[[N/A]]
+|25 October 1947
+|26 January 1950
+|{{ayd|25 Oct 1947|26 Jan 1950}}
+|Not established yet
+|[[Indian National Congress]]
+| style="background-color: {{party color|Indian National Congress}}" |
+|}
+
+===Chief ministers of Mysore State===
+Following the adoption of the [[Constitution of India]], the executive of the Mysore State was led by a [[Chief Minister (India)|chief minister]].
+
+{| class="wikitable" style="text-align:center"
+!#
+!Portrait
+! scope="col" |Name
+!Constituency
+! colspan="3" scope="col" |Term<ref name=":03"/>
+{{small|(tenure length)}}
+! scope="col" |[[Karnataka Legislative Assembly|Assembly]]<ref name=":13"/>
+{{small|([[Elections in Karnataka|election]])}}
+! colspan="2" scope="col" |Party{{efn|name=Party}}
+|-
+!1
+|[[File:K._C._Reddy.jpg|100x100px|alt=Portrait of K. Chengalaraya Reddy]]
+|'''[[K. Chengalaraya Reddy]]'''
+<small>'''(1902 –'''</small> <small>'''1976)'''</small>
+|[[N/A]]
+|26 January 1950
+|30 March 1952
+|{{ayd|26 Jan 1950|30 Mar 1952}}
+|Not established yet
+| rowspan="3" |[[Indian National Congress]]
+| rowspan="3" style="background-color: {{party color|Indian National Congress}}" |
+|-
+!2
+|[[File:Kengal_Hanumanthaiah.gif|100x100px|alt=Portrait of Kengal Hanumanthaiah]]
+|'''[[Kengal Hanumanthaiah]]'''
+<small>'''(1908 – 1980)'''</small>
+|[[Ramanagara Assembly constituency|Ramanagara]]
+|30 March 1952
+|19 August 1956
+|{{age in years and days|1952|3|30|1956|8|19}}
+| rowspan="2" |1st<br/><small>([[1952 Mysore Legislative Assembly election|1952 election]])</small>
+|-
+!3
+|
+|'''[[Kadidal Manjappa]]'''
+<small>'''(1908 – 1992)'''</small>
+|[[Tirthahalli Assembly constituency|Tirthahalli]]
+|19 August 1956
+|31 October 1956
+|{{age in years and days|1956|8|19|1956|10|31}}
+|}
+
+=== Chief Minister of Coorg State ===
+{{see|Chief Minister of Coorg State}}
+
+==Chief ministers of Karnataka==
+On 1 November 1956, as per the [[States Reorganisation Act]], which organised states along the linguistic lines, Mysuru State was [[Unification of Karnataka|expanded]] with the inclusion of the [[Kannada]]-speaking districts of [[Bombay State|Bombay]], [[Hyderabad State (1948–1956)|Hyderabad]] and [[Madras State]]s, and the entirety of [[Coorg State|Coorg]].<ref>{{cite book|url=https://books.google.com/books?id=UM3LjKo8Uo8C&pg=PA383|title=Karnataka Government and Politics|first=Harish|last=Ramaswamy|date=1 June 2007|publisher=Concept Publishing Company|isbn=978-8-18069-397-7|page=383}}</ref> On 1 November 1973, Mysuru State was renamed as Karnataka via the Mysuru State (Alteration of Name) Act.<ref name="Rename">{{cite web|author=M. S. Prabhakara|url=https://www.thehindu.com/todays-paper/tp-national/tp-karnataka/New-names-for-old/article14802447.ece|archive-url=https://web.archive.org/web/20161221085508/http://www.thehindu.com/todays-paper/tp-national/tp-karnataka/New-names-for-old/article14802447.ece|url-status=live|archive-date=21 December 2016|title=New names for old|work=[[The Hindu]]|date=24 July 2007|url-access=subscription|access-date=1 June 2009}}</ref>
+
+;Colour key
+{{legend|{{party color|Indian National Congress}}|[[Indian National Congress]] (INC)}}
+{{legend|{{party color|Bharatiya Janata Party}}|[[Bharatiya Janata Party]] (BJP)}}
+{{legend|{{party color|Janata Party}}|[[Janata Party]] (JP)}}
+{{legend|{{party color|Janata Dal}}|[[Janata Dal]] (JD)}}
+{{legend|{{party color|Janata Dal (Secular)}}|[[Janata Dal (Secular)]] (JD(S))}}
+{{legend|{{party color|Indian National Congress (Organization)}}|[[Indian National Congress (Organization)|INC(O)]]}}
+{{legend|{{party color|Indian National Congress (Requisitionists)}}|[[Indian National Congress (Requisitionists)|INC(R)]]}}
+{{legend|{{party color|Indian National Congress (Indira)}}|[[Indian National Congress (Indira)|INC(I)]]}}
+{{legend|#DDDDDD|Office vacant / [[President's rule]]}}
+
+{| class="wikitable" style="text-align:center"
+!#
+!Portrait
+! scope="col" |Name
+![[List of constituencies of the Karnataka Legislative Assembly|Constituency]]
+! colspan="3" scope="col" |Term<ref name=":03"/>
+! scope="col" |[[Karnataka Legislative Assembly|Assembly]]<ref name=":13"/>
+{{small|([[Elections in Karnataka|election]])}}
+! colspan="2" scope="col" |Party{{efn|name=Party}}
+|-
+! colspan="10" style="background:#d8ecff;" |'''Chief Minister of Mysore (1956-1973)'''{{efn|On [[Karnataka Rajyotsava|1 November 1956]], the Indian states were [[States Reorganisation Act|reorganised]] along linguistic lines. The Mysore State was expanded with the addition of the [[Kannada]]-speaking districts of [[Bombay State|Bombay]], [[Hyderabad State (1948–1956)|Hyderabad]], and [[Madras State|Madras]] states, and the entirety of [[Coorg State|Coorg]].<ref name="Rename"/>}}
+|-
+! rowspan="2" |1
+| rowspan="2" |[[File:Siddavanahalli Nijalingappa stamp (cropped).jpg|100x100px|alt=Portrait of S. Nijalingappa]]
+| rowspan="2" |'''[[S. Nijalingappa]]'''
+<small>'''(1902 – 2000)'''</small>
+| rowspan="2" |[[Molakalmuru Assembly constituency|Molakalmuru]]
+| rowspan="2" |31 October 1956
+| rowspan="2" |16 May 1958
+| rowspan="2" |{{Age in years and days|31 October 1956|16 May 1958}}
+| {{small|''...continued''}}
+1st
+
+{{small|([[1952 Mysore Legislative Assembly election|1952]])}}
+| rowspan="6" |[[Indian National Congress]]
+| rowspan="6" style="background-color: {{party color|Indian National Congress}}" |
+|-
+| rowspan="2" |2nd
+{{small|([[1957 Mysore Legislative Assembly election|1957]])}}
+|-
+!2
+|[[File:Basappa Danappa Jatti, 5th Vice President of India.jpg|100x100px|alt=Portrait of B. D. Jatti]]
+|'''[[B. D. Jatti]]'''
+'''<small>(1912 – 2002)</small>'''
+|[[Jamkhandi Assembly constituency|Jamkhandi]]
+|16 May 1958
+|14 March 1962
+|{{Age in years and days|16 May 1958|14 March 1962}}
+|-
+!3
+|
+|'''[[S. R. Kanthi]]'''
+<small>'''(1908'''</small> '''<small>– 1969)</small>'''
+|[[Hungund Assembly constituency|Hungund]]
+|14 March 1962
+|21 June 1962
+|{{Age in years and days|14 March 1962|21 June 1962}}
+| rowspan="2" |3rd<br/>{{small|([[1962 Mysore Legislative Assembly election|1962]])}}
+|-
+! rowspan="2" |(1)
+| rowspan="2" |[[File:Siddavanahalli Nijalingappa stamp (cropped).jpg|100x100px|alt=Portrait of S. Nijalingappa]]
+| rowspan="2" |'''[[S. Nijalingappa]]'''
+<small>'''(1902 –'''</small> <small>'''2000)'''</small>
+|[[Shiggaon Assembly constituency|Shiggaon]]
+| rowspan="2" |21 June 1962
+| rowspan="2" |29 May 1968
+| rowspan="2" |{{Age in years and days|21 June 1962|29 May 1968}}
+|-
+|[[Bagalkot Assembly constituency|Bagalkot]]
+| rowspan="2" |4th<br/>{{small|([[1967 Mysore Legislative Assembly election|1967]])}}
+|-
+!4
+| [[File:Veerendra_Patil_Lok_Sabha_photo.jpg|100x100px|alt=Portrait of Veerendra Patil]]
+|'''[[Veerendra Patil]]'''
+<small>'''(1924 &#x2013;'''</small> <small>'''1997)'''</small>
+|[[Chincholi Assembly constituency|Chincholi]]
+|29 May 1968
+|18 March 1971
+|{{Age in years and days|29 May 1968|18 March 1971}}
+|[[Indian National Congress (Organization)|Indian National Congress (O)]]
+|style="background-color: {{party color|Indian National Congress (Organization)}}" |
+|-
+!{{En dash}}
+|[[File:Emblem of India.svg|120x120px]]
+| scope="row" |''Vacant{{efn|[[President's rule#Karnataka|President's rule]] may be imposed when the "government in a state is not able to function as per the Constitution", which often happens because no party or coalition has a majority in the assembly. When President's_rule#Karnataka|President's rule is in force in a state, its council of ministers stands dissolved. The chief minister's office thus lies vacant, and the administration is taken over by the governor, who functions on behalf of the central government. At times, the legislative assembly also stands dissolved.<ref>Amberish K. Diwanji. "[http://www.rediff.co.in/news/2005/mar/15spec1.htm A dummy's guide to President's_rule#Karnataka|President's rule]". [[Rediff.com]]. 15 March 2005. Retrieved on 3 March 2013.</ref>|name=PR}}''
+''([[President's rule#Karnataka|President's rule]])''
+|''N/A''
+|''18 March 1971''
+|''20 March 1972''
+|''{{Age in years and days|18 March 1971|20 March 1972}}''
+|''Dissolved''
+|''N/A''
+|
+|-
+!5
+| [[File:Devaraj Urs (cropped).JPG|100x100px|alt=Portrait of D. Devaraj Urs]]
+|'''[[D. Devaraj Urs]]{{efn|name=Devaraj|On 1 November 1973, Mysore State was renamed as Karnataka.<ref name="Rename"/> Devaraj Urs, who was the chief minister of Mysore state since 20 March 1972, continued as chief minister of Karnataka post the renaming.}}'''
+<small>'''(1915 – 1982)'''</small>
+|[[Hunasuru Assembly constituency|Hunasuru]]
+|20 March 1972
+|31 October 1973
+|{{age in years and days|1972|3|20|1973|10|31}}
+|5th<br/>{{small|([[1972 Mysore Legislative Assembly election|1972]])}}
+|[[Indian National Congress (Requisitionists)|Indian National Congress (R)]]
+|style="background-color: {{party color|Indian National Congress (Requisitionists)}}" |
+|-
+! colspan="10" style="background:#d8ecff;" |Chief Minister of Karnataka '''(1973-present)'''{{efn|name=Devaraj}}
+|-
+!1
+|[[File:Devaraj Urs (cropped).JPG|100x100px]]
+|'''[[D. Devaraj Urs]]'''
+<small>'''(1915 – 1982)'''</small>
+|Hunasuru
+|1 November 1973
+|31 December 1977
+|{{age in years and days|1973|11|1|1977|12|31}}
+|{{small|''...continued''}}
+5th
+
+{{small|([[1972 Mysore Legislative Assembly election|1972]])}}
+|[[Indian National Congress (Indira)|Indian National Congress (I)]]
+|style="background-color: {{party color|Indian National Congress (Indira)}}" |
+|-
+!{{En dash}}
+|[[File:Emblem of India.svg|120x120px]]
+| scope="row" |''Vacant{{efn|name=PR}}''
+''([[President's rule#Karnataka|President's rule]])''
+|''N/A''
+|''31 December 1977''
+|''28 February 1978''
+|''{{Age in years and days|31 December 1977|28 February 1978}}''
+|''Dissolved''
+|''N/A''
+|
+|-
+!(1)
+|[[File:Devaraj Urs (cropped).JPG|100x100px|alt=Portrait of D. Devaraj Urs]]
+|'''[[D. Devaraj Urs]]'''
+<small>'''(1915 –'''</small> <small>'''1982)'''</small>
+|[[Hunasuru Assembly constituency|Hunasuru]]
+|28 February 1978
+|12 January 1980
+|{{Age in years and days|28 February 1978|12 January 1980}}
+| rowspan="2" |6th<br />{{small|([[1978 Karnataka Legislative Assembly election|1978]])}}
+| rowspan="2" |[[Indian National Congress (Indira)|Indian National Congress (I)]]
+| rowspan="2" style="background-color: {{party color|Indian National Congress}}" |
+|-
+!2
+|
+|'''[[R. Gundu Rao]]'''
+<small>'''(1937 – 1993)'''</small>
+|[[Somwarpet Assembly constituency|Somwarpet]]
+|12 January 1980
+|10 January 1983
+|{{Age in years and days|12 January 1980|10 January 1983}}
+|-
+! rowspan="2" |3
+| rowspan="2" | [[File:Ramakrishna_Hegde_portrait.jpg|100x100px|alt=Portrait of Ramakrishna Hegde]]
+| rowspan="2" |'''[[Ramakrishna Hegde]]'''
+<small>'''(1926 –'''</small> <small>'''2004)'''</small>
+|[[Kanakapura Assembly constituency|Kanakapura]]
+|10 January 1983
+|7 March 1985{{efn|According to ''[[Frontline (magazine)|Frontline]]'', following the poor performance of the [[Janata Party]] in the [[1984 Indian general election]] (it won only four out of the 28 seats), Hegde resigned because his party had lost its popular mandate. He headed a caretaker government till the next elections. In the [[1985 Karnataka Legislative Assembly election|1985 Karnataka assembly election]], the Janata Party came to power with a comfortable majority."<ref name="FL">{{cite magazine|author=Parvathi Menon|url=https://frontline.thehindu.com/other/article30221082.ece|title=A politician with elan: Ramakrishna Hegde, 1926–2004|magazine=[[Frontline (magazine)|Frontline]]|volume=21|issue=3|date=31 January 2004}}</ref>}}
+| rowspan="2" |{{Age in years and days|10 January 1983|13 August 1988}}
+|7th<br />{{small|([[1983 Karnataka Legislative Assembly election|1983]])}}
+| rowspan="3" |[[Janata Party]]
+| rowspan="3" style="background-color: {{party color|Janata Party}}" |
+|-
+|[[Basavanagudi Assembly constituency|Basavanagudi]]
+|8 March 1985
+|13 August 1988{{efn|According to ''[[Frontline (magazine)|Frontline]]'', Hegde resigned in February 1986 when the [[Karnataka High Court]] censured his government for the way it handled [[arrack]] bottling contracts.<ref name="FL"/> He withdrew his resignation after a couple of days, "following pressure from his party legislators".<ref>{{cite web|author=A. Jayaram. |url=https://www.thehindu.com/todays-paper/tp-miscellaneous/tp-others/pillar-of-anti-congress-movement/article27550913.ece|archive-url=https://web.archive.org/web/20210831022708/https://www.thehindu.com/todays-paper/tp-miscellaneous/tp-others/pillar-of-anti-congress-movement/article27550913.ece|url-status=live|archive-date=31 August 2021|title=Pillar of anti-Congress movement|work=[[The Hindu]]|url-access=subscription |date=13 January 2004}}</ref>}}
+| rowspan="2" |8th<br/>{{small|([[1985 Karnataka Legislative Assembly election|1985]])}}
+|-
+!4
+|[[File:Somappa Rayappa Bommai 132.jpg|100x100px|alt=Portrait of S. R. Bommai]]
+|'''[[S. R. Bommai]]'''
+<small>'''(1924 –'''</small> <small>'''2007)'''</small>
+|[[Hubli Rural Assembly constituency|Hubli Rural]]
+|13 August 1988
+|21 April 1989
+|{{Age in years and days|13 August 1988|21 April 1989}}
+|-
+!{{En dash}}
+|[[File:Emblem of India.svg|120x120px]]
+| scope="row" |''Vacant{{efn|name=PR}}''
+''([[President's rule#Karnataka|President's rule]])''
+|''N/A''
+|''21 April 1989''
+|''30 November 1989''
+|''{{Age in years and days|21 April 1989|30 November 1989}}''
+|''Dissolved''
+|''N/A''
+|
+|-
+!5
+| [[File:Veerendra_Patil_Lok_Sabha_photo.jpg|100x100px|alt=Portrait of Veerendra Patil]]
+|'''[[Veerendra Patil]]'''
+<small>'''(1924 &#x2013;'''</small> <small>'''1997)'''</small>
+|[[Chincholi Assembly constituency|Chincholi]]
+|30 November 1989
+|10 October 1990
+|{{Age in years and days|30 November 1989|10 October 1990}}
+| rowspan="4" |9th<br/>{{small|([[1989 Karnataka Legislative Assembly election|1989]])}}
+|[[Indian National Congress (Indira)|Indian National Congress (I)]]
+|style="background-color: {{party color|Indian National Congress (Indira)}}" |
+|-
+!{{En dash}}
+|[[File:Emblem of India.svg|120x120px]]
+| scope="row" |''Vacant{{efn|name=PR}}''
+''([[President's rule#Karnataka|President's rule]])''
+|''N/A''
+|''10 October 1990''
+|''17 October 1990''
+|''{{Age in years and days|10 October 1990|17 October 1990}}''
+|''N/A''
+|
+|-
+!6
+|
+|'''[[Sarekoppa Bangarappa]]'''
+<small>'''(1933&#x20;– 2011)'''</small>
+|[[Soraba Assembly constituency|Soraba]]
+|17 October 1990
+|19 November 1992
+|{{Age in years and days|17 October 1990|19 November 1992}}
+| rowspan="2" |[[Indian National Congress (Indira)|Indian National Congress (I)]]
+| rowspan="2" style="background-color: {{party color|Indian National Congress (Indira)}}" |
+|-
+!7
+|[[File:M. Veerappa Moily addressing a Press Conference on Electoral Reforms (cropped).jpg|100x100px|alt=Portrait of Veerappa Moily]]
+|'''[[Veerappa Moily]]'''
+'''<small>(born 1940)</small>'''
+|[[Karkala Assembly constituency|Karkala]]
+|19 November 1992
+|11 December 1994
+|{{Age in years and days|19 November 1992|11 December 1994}}
+|-
+!8
+|[[File:H. D. Deve Gowda.jpg|100x100px|alt=Portrait of H. D. Deve Gowda]]
+|'''[[H. D. Deve Gowda]]'''
+'''<small>(born 1933)</small>'''
+|[[Ramanagara Assembly constituency|Ramanagara]]
+|11 December 1994
+|31 May 1996
+|{{Age in years and days|11 December 1994|31 May 1996}}
+| rowspan="2" |10th<br/>{{small|([[1994 Karnataka Legislative Assembly election|1994]])}}
+| rowspan="2" |[[Janata Dal]]
+| rowspan="2" style="background-color: {{party color|Janata Dal}}" |
+|-
+!9
+|
+|'''[[J. H. Patel]]'''
+<small>'''(193'''</small><small>'''0&#x20;– 2000)'''</small>
+|[[Channagiri Assembly constituency|Channagiri]]
+|31 May 1996
+|11 October 1999
+|{{Age in years and days|31 May 1996|11 October 1999}}
+|-
+!10
+|[[File:SMKrishna.jpg|100x100px|alt=Portrait of S. M. Krishna]]
+|'''[[S. M. Krishna]]'''
+<small>'''(193'''</small><small>'''2&#x20;– 2024)'''</small>
+|[[Maddur Assembly constituency|Maddur]]
+|11 October 1999
+|28 May 2004
+|{{Age in years and days|11 October 1999|28 May 2004}}
+|11th<br/>{{small|([[1999 Karnataka Legislative Assembly election|1999]])}}
+| rowspan="2" |[[Indian National Congress]]
+| rowspan="2" style="background-color: {{party color|Indian National Congress}}" |
+|-
+!11
+|[[File:The Chief Minister of Karnataka, Shri Dharam Singh meeting with the Deputy Chairman, Planning Commission Dr. Montek Singh Ahluwalia to finalize Annual Plan 2005-06 of the State in Delhi on January 19, 2005 (cropped).jpg|100x100px|alt=Portrait of Dharam Singh]]
+|'''[[Dharam Singh]]'''
+<small>'''(193'''</small><small>'''6&#x20;– 2017)'''</small>
+|[[Jevargi Assembly constituency|Jevargi]]
+|28 May 2004
+|3 February 2006
+|{{Age in years and days|28 May 2004|3 February 2006}}
+| rowspan="4" |12th<br/>{{small|([[2004 Karnataka Legislative Assembly election|2004]])}}
+|-
+!12
+|[[File:HDK Minister of Steel.jpg|alt=Portrait of H. D. Kumaraswamy|91x91px]]
+|'''[[H. D. Kumaraswamy]]'''
+'''<small>(born 1959)</small>'''
+|[[Ramanagara Assembly constituency|Ramanagara]]
+|3 February 2006
+|8 October 2007
+|{{Age in years and days|3 February 2006|8 October 2007}}
+|[[Janata Dal (Secular)]]
+|style="background-color: {{party color|Janata Dal (Secular)}}" |
+|-
+!{{En dash}}
+|[[File:Emblem of India.svg|120x120px]]
+| scope="row" |''Vacant{{efn|name=PR}}''
+''([[President's rule#Karnataka|President's rule]])''
+|''N/A''
+|''8 October 2007''
+|''12 November 2007''
+|''{{Age in years and days|8 October 2007|12 November 2007}}''
+|''N/A''
+|
+|-
+!13
+|[[File:The Chief Minister of Karnataka, Shri B.S. Yediyurappa.jpg|alt=Portrait of B. S. Yediyurappa|103x103px]]
+|'''[[B. S. Yediyurappa]]{{efn|name=MostTerms|Yediyurappa is the only person to have served as chief minister on four separate occasions.}}'''
+'''<small>(born 1943)</small>'''
+|[[Shikaripura Assembly constituency|Shikaripura]]
+|12 November 2007
+|19 November 2007
+|{{Age in years and days|12 November 2007|19 November 2007}}
+|[[Bharatiya Janata Party]]
+|style="background-color: {{party color|Bharatiya Janata Party}}" |
+|-
+!{{En dash}}
+|''[[File:Emblem of India.svg|120x120px]]''
+| scope="row" |''Vacant{{efn|name=PR}}''
+''([[President's rule#Karnataka|President's rule]])''
+|''N/A''
+|''19 November 2007''
+|''29 May 2008''
+|''{{Age in years and days|19 November 2007|30 May 2008}}''
+|''Dissolved''
+|''N/A''
+|
+|-
+!(13)
+|[[File:The Chief Minister of Karnataka, Shri B.S. Yediyurappa.jpg|alt=Portrait of B. S. Yediyurappa|103x103px]]
+|'''[[B. S. Yediyurappa]]'''
+'''<small>(born 1943)</small>'''
+|[[Shikaripura Assembly constituency|Shikaripura]]
+|30 May 2008
+|5 August 2011
+|{{Age in years and days|30 May 2008|5 August 2011}}
+| rowspan="3" |13th<br/>{{small|([[2008 Karnataka Legislative Assembly election|2008]])}}
+| rowspan="3" |[[Bharatiya Janata Party]]
+| rowspan="3" style="background-color: {{party color|Bharatiya Janata Party}}" |
+|-
+!14
+|[[File:Sadananda Gowda.jpg|100x100px|alt=Portrait of Sadananda Gowda]]
+|'''[[Sadananda Gowda]]'''
+'''<small>(born 1953)</small>'''
+|[[Karnataka Legislative Council|MLC]]
+|5 August 2011
+|12 July 2012
+|{{Age in years and days|5 August 2011|12 July 2012}}
+|-
+!15
+|[[File:ThJagadish Shettar delivering the valedictory address, at the Public Information Campaign on Bharat Nirman (cropped).jpg|100x100px|alt=Portrait of Jagadish Shettar]]
+|'''[[Jagadish Shettar]]'''
+'''<small>(born 1955)</small>'''
+|[[Hubli-Dharwad Central Assembly constituency|Hubli-Dharwad Central]]
+|12 July 2012
+|13 May 2013
+|{{Age in years and days|12 July 2012|13 May 2013}}
+|-
+!16
+|[[File:The Chief Minister of Karnataka Siddaramaiah visits PMO.jpg|100x100px|alt=Portrait of Siddaramaiah]]
+|'''[[Siddaramaiah]]{{efn|name=LongestTenure|Siddaramaiah holds the record for the longest combined tenure as chief minister, at eight years and eighteen days across his two terms.}}'''
+'''<small>(born 1947)</small>'''
+|[[Varuna Assembly constituency|Varuna]]
+|13 May 2013
+|17 May 2018
+|{{Age in years and days|13 May 2013|17 May 2018}}
+|[[14th Karnataka Assembly|14th]]<br/>{{small|([[2013 Karnataka Legislative Assembly election|2013]])}}
+| rowspan="1" |[[Indian National Congress]]
+|style="background-color: {{party color|Indian National Congress}}" |
+|-
+!(13)
+|[[File:The Chief Minister of Karnataka, Shri B.S. Yediyurappa.jpg|alt=Portrait of B. S. Yediyurappa|103x103px]]
+|'''[[B. S. Yediyurappa]]'''
+'''<small>(born 1943)</small>'''
+|[[Shikaripura Assembly constituency|Shikaripura]]
+|17 May 2018
+|23 May 2018
+|{{Age in years and days|17 May 2018|23 May 2018}}
+| rowspan="4" |[[15th Karnataka Legislative Assembly|15th]]<br/>{{small|([[2018 Karnataka Legislative Assembly election|2018]])}}
+|[[Bharatiya Janata Party]]
+|style="background-color: {{party color|Bharatiya Janata Party}}" |
+|-
+!(12)
+|[[File:HDK Minister of Steel.jpg|alt=Portrait of H. D. Kumaraswamy|90x90px]]
+|'''[[H. D. Kumaraswamy]]'''
+'''<small>(born 1959)</small>'''
+|[[Channapatna Assembly constituency|Channapatna]]
+|23 May 2018
+|26 July 2019
+|{{Age in years and days|23 May 2018|26 July 2019}}
+|[[Janata Dal (Secular)]]
+|style="background-color: {{party color|Janata Dal (Secular)}}" |
+|-
+!(13)
+|[[File:The Chief Minister of Karnataka, Shri B.S. Yediyurappa.jpg|alt=Portrait of B. S. Yediyurappa|103x103px]]
+|'''[[B. S. Yediyurappa]]'''
+'''<small>(born 1943)</small>'''
+|[[Shikaripura Assembly constituency|Shikaripura]]
+|26 July 2019
+|28 July 2021
+|{{Age in years and days|26 July 2019|28 July 2021}}
+| rowspan="2" |[[Bharatiya Janata Party]]
+| rowspan="2" style="background-color: {{party color|Bharatiya Janata Party}}" |
+|-
+!17
+|[[File:Bommai at the inauguration of Metroline (cropped).jpg|alt=Portrait of Basavaraj Bommai|92x92px]]
+|'''[[Basavaraj Bommai]]'''
+'''<small>(born 1960)</small>'''
+|[[Shiggaon Assembly constituency|Shiggaon]]
+|28 July 2021
+|20 May 2023
+|{{Age in years and days|28 July 2021|20 May 2023}}
+|-
+!(16)
+|[[File:The Chief Minister of Karnataka Siddaramaiah visits PMO.jpg|100x100px|alt=Portrait of Siddaramaiah]]
+|'''[[Siddaramaiah]]'''
+'''<small>(born 1947)</small>'''
+|[[Varuna Assembly constituency|Varuna]]
+|20 May 2023
+|3 June 2026
+|{{Age in years and days|20 May 2023|3 June 2026}}
+| rowspan="2" | [[16th Karnataka Legislative Assembly|16th]]<br/>{{small|([[2023 Karnataka Legislative Assembly election|2023]])}}
+| rowspan="2" | [[Indian National Congress]]
+| rowspan="2" style="background-color: {{party color|Indian National Congress}}" |
+|-
+!18
+|[[File:DK Shivakumar speech.jpg|100x100px|alt=Portrait of D. K. Shivakumar]]
+|'''[[D. K. Shivakumar]]'''
+'''<small>(born 1962)</small>'''
+|[[Kanakapura Assembly constituency|Kanakapura]]
+|3 June 2026
+|''Incumbent''
+|{{Age in years and days|3 June 2026|}}
+|}
+
+==Statistics==
+{{Pie chart
+| 
+| caption = Time held in office by party (as of 12 September 2026) <!-- TODO: recompute these percentages when Shivakumar's term is added to the tally -->
+
+
+| label1 = [[Indian National Congress]]
+| color1 = {{party color|Indian National Congress}} | value1 = 63.96
+
+| label2 = [[Bharatiya Janata Party]]
+| color2 = {{party color|Bharatiya Janata Party}} | value2 = 12.60
+
+| label3 = [[Janata Party]]
+| color3= {{party color|Janata Party}} | value3= 8.99
+
+| label4 = [[Janata Dal]]
+| color4 = {{party color|Janata Dal}} | value4 = 6.92
+
+| label5 = [[Janata Dal (Secular)]]
+| color5 = {{party color|Janata Dal (Secular)}} | value5 = 4.08
+
+| label6 = [[President's Rule]]
+| color6 = Gray | value6 = 3.47
+}}
+
+
+
+{| class="wikitable sortable" style="line-height:1.4em; text-align:center"
+|-
+! data-sort-type=number rowspan = "2" |#
+! rowspan="2" | Name
+! colspan="2" rowspan="2" | Party
+! colspan="2" | Length of term
+|-
+! Longest tenure
+! Total tenure
+|-
+!1
+|[[Siddaramaiah]]
+| style="background-color: {{party color|Indian National Congress}}" |
+| [[Indian National Congress|INC]]
+| 5 years, 4 days
+| 8 years, 18 days
+|-
+!2
+| [[D. Devaraj Urs]]
+| style="background-color: {{party color|Indian National Congress (R)}}" |
+| [[Indian National Congress (R)|INC / INC(R)]]
+| {{Age in years and days|20 March 1972|31 December 1977}}
+| 7 years, 239 days
+|-
+!3
+| [[S. Nijalingappa]]
+| style="background-color: {{party color|Indian National Congress}}" |
+| [[Indian National Congress|INC]]
+| {{Age in years and days|21 June 1962|29 May 1968}}
+| 7 years, 175 days
+|-
+!4
+| [[Ramakrishna Hegde]]
+| style="background-color: {{party color|Janata Party}}" |
+| [[Janata Party|JP]]
+| {{Age in years and days|10 January 1983|13 August 1988}}
+| {{Age in years and days|10 January 1983|13 August 1988}}
+|-
+!5
+| [[B. S. Yediyurappa]]
+| style="background-color: {{party color|Bharatiya Janata Party}}" |
+| [[Bharatiya Janata Party|BJP]]
+| {{Age in years and days|30 May 2008|5 August 2011}}
+| 5 years, 82 days
+|-
+!6
+| [[S. M. Krishna]]
+| style="background-color: {{party color|Indian National Congress}}" |
+| [[Indian National Congress|INC]]
+| {{Age in years and days|11 October 1999|28 May 2004}}
+| {{Age in years and days|11 October 1999|28 May 2004}}
+|-
+!7
+| [[B. D. Jatti]]
+| style="background-color: {{party color|Indian National Congress}}" |
+| [[Indian National Congress|INC]]
+| {{Age in years and days|16 May 1958|14 March 1962}}
+| {{Age in years and days|16 May 1958|14 March 1962}}
+|-
+!8
+| [[Veerendra Patil]]
+| style="background-color: {{party color|Indian National Congress (Organisation)}}" |
+| [[Indian National Congress (Organisation)|INC / INC(O)]]
+| {{Age in years and days|29 May 1968|18 March 1971}}
+| 3 years, 242 days
+|-
+!9
+| [[J. H. Patel]]
+| style="background-color: {{party color|Janata Dal}}" |
+| [[Janata Dal|JD]]
+| {{Age in years and days|31 May 1996|11 October 1999}}
+| {{Age in years and days|31 May 1996|11 October 1999}}
+|-
+!10
+| [[R. Gundu Rao]]
+| style="background-color: {{party color|Indian National Congress}}" |
+| [[Indian National Congress|INC]]
+| {{Age in years and days|12 January 1980|10 January 1983}}
+| {{Age in years and days|12 January 1980|10 January 1983}}
+|-
+!11
+| [[H. D. Kumaraswamy]]
+| style="background-color: {{party color|Janata Dal}}" |
+| [[Janata Dal (Secular)|JD(S)]]
+| {{Age in years and days|3 February 2006|8 October 2007}}
+| 2 years, 311 days
+|-
+!12
+| [[Sarekoppa Bangarappa]]
+| style="background-color: {{party color|Indian National Congress}}" |
+| [[Indian National Congress|INC]]
+| {{Age in years and days|17 October 1990|19 November 1992}}
+| {{Age in years and days|17 October 1990|19 November 1992}}
+|-
+!13
+| [[Veerappa Moily]]
+| style="background-color: {{party color|Indian National Congress}}" |
+| [[Indian National Congress|INC]]
+| {{Age in years and days|19 November 1992|11 December 1994}}
+| {{Age in years and days|19 November 1992|11 December 1994}}
+|-
+!14
+| [[Basavaraj Bommai]]
+| style="background-color: {{party color|Bharatiya Janata Party}}" |
+| [[Bharatiya Janata Party|BJP]]
+| {{Age in years and days|28 July 2021|20 May 2023}}
+| {{Age in years and days|28 July 2021|20 May 2023}}
+|-
+!15
+| [[Dharam Singh]]
+| style="background-color: {{party color|Indian National Congress}}" |
+| [[Indian National Congress|INC]]
+| {{Age in years and days|28 May 2004|3 February 2006}}
+| {{Age in years and days|28 May 2004|3 February 2006}}
+|-
+!16
+| [[H. D. Deve Gowda]]
+| style="background-color: {{party color|Janata Dal}}" |
+| [[Janata Dal|JD]]
+| {{Age in years and days|11 December 1994|31 May 1996}}
+| {{Age in years and days|11 December 1994|31 May 1996}}
+|-
+!17
+| [[Sadananda Gowda]]
+| style="background-color: {{party color|Bharatiya Janata Party}}" |
+| [[Bharatiya Janata Party|BJP]]
+| {{Age in years and days|5 August 2011|12 July 2012}}
+| {{Age in years and days|5 August 2011|12 July 2012}}
+|-
+!18
+| [[Jagadish Shettar]]
+| style="background-color: {{party color|Bharatiya Janata Party}}" |
+| [[Bharatiya Janata Party|BJP]]
+| {{Age in years and days|12 July 2012|13 May 2013}}
+| {{Age in years and days|12 July 2012|13 May 2013}}
+|-
+!19
+| [[S. R. Bommai]]
+| style="background-color: {{party color|Janata Party}}" |
+| [[Janata Party|JP]]
+| {{Age in years and days|13 August 1988|21 April 1989}}
+| {{Age in years and days|13 August 1988|21 April 1989}}
+|-
+! 20
+| '''[[D. K. Shivakumar]]'''*
+| style="background-color: {{party color|Indian National Congress}}" |
+| [[Indian National Congress|'''INC''']]
+| '''{{Age in years and days|3 June 2026}}'''
+| '''{{Age in years and days|3 June 2026}}'''
+|-
+!21
+| [[S. R. Kanthi]]
+| style="background-color: {{party color|Indian National Congress}}" |
+| [[Indian National Congress|INC]]
+| {{Age in years and days|14 March 1962|21 June 1962}}
+| {{Age in years and days|14 March 1962|21 June 1962}}
+|-
+! —
+! [[President's Rule]]
+| style="background-color: {{party color|President's Rule}}" |
+| —
+| 1 year, 1 day
+|2 years, 121 days
+|}
+
+;By political party
+{|class="wikitable sortable" style="text-align:center"
+|+Span by political party (as of 12 September 2026) <!-- TODO: recompute INC total to include Shivakumar's ongoing term -->
+!Political party
+!Number of chief ministers
+!Total years of holding CMO
+|-
+|[[Indian National Congress]] <br> <small>including [[Indian National Congress (I)|INC(I)]] / [[Indian National Congress (Organisation)|INC(O)]] / [[Indian National Congress (R)|INC(R)]]</small>
+|12
+|44 years, 258 days
+|-
+|[[Bharatiya Janata Party]]
+|4
+|8 years, 296 days
+|-
+|[[Janata Party]]
+|2
+|6 years, 103 days
+|-
+|[[Janata Dal]]
+|2
+|4 years, 305 days
+|-
+|[[Janata Dal (Secular)]]
+|1
+|2 years, 311 days
+|-
+|[[President's Rule]]
+|6
+|2 years, 155 days
+|}
+
+== Parties by total duration (in years) of holding Chief Minister's Office ==
+<!-- TODO: figures below predate Shivakumar's 3 June 2026 swearing-in; recompute INC's total before nomination -->
+{{ #invoke:Chart | bar chart
+| float = center
+| width = 800
+| height = 300
+| stack = 1
+| group 1 = 43.92:0:0:0:0
+| group 2 = 0:8.81:0:0:0
+| group 3 = 0:0:4.84:0:0
+| group 4 = 0:0:0:6.36:0
+| group 5 = 0:0:0:0:2.85
+| colors = #00BFFF : #FF9933 : #2E8B57 : #1F75FE : #00008B
+| group names = [[Indian National Congress|INC]] : [[BJP]] : [[Janata Dal|JD]] : [[Janata Party|JP]] : [[Janata Dal (Secular)|JD(S)]]
+| x legends = INC : BJP : JD : JP : JD(S)
+}}
+
+==See also==
+* [[Dewan of Mysore]]
+* [[List of Diwans of Mysore]]
+* [[List of deputy chief ministers of Karnataka]]
+
+==Notes==
+{{notelist}}
+
+==References==
+{{reflist}}
+
+{{commons category|Chief ministers of Karnataka}}
+
+{{Chief Ministers of Karnataka}}
+{{Current Indian chief ministers}}
+
+[[Category:Chief ministers of Karnataka| ]]
+[[Category:Lists of people from Karnataka|Chief Ministers]]
+[[Category:Lists of chief ministers of Indian states|Karnataka]]
+[[Category:Karnataka politics-related lists|Chief ministers]]

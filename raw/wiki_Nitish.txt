@@ -1,0 +1,625 @@
+{{Short description|Indian politician (born 1951)}}
+{{About|the politician|the cricketer|Nitish Kumar (cricketer)}}
+{{Use Indian English|date=August 2026}}
+{{Use dmy dates|date=August 2026}}
+{{Infobox officeholder
+| name               = Nitish Kumar
+| honorific_suffix   = 
+| image              = Nitish Kumar August 2026.jpg
+| caption            = Kumar in 2026
+| nickname           = 
+| birth_date         = {{birth date and age|1951|03|01|df=y}}
+| birth_place        = [[Bakhtiarpur]], [[Bihar]], India
+| education          = [[National Institute of Technology, Patna]] ([[Bachelor of Engineering|B.E]])
+| death_date         = 
+| death_place        = 
+| party              = [[Janata Dal (United)]] <br/> (since 2005)
+| other_party        = [[National Democratic Alliance]] (since 2024; 2017–2022; 1999–2013)<br />[[Indian National Developmental Inclusive Alliance]] (2023–2024)<br />[[United Progressive Alliance]] (2022–2023; 2015–2017)<br />[[Samata Party]] (until 2005)<br /> [[Janata Dal]] (1989–1994)
+| father             = 
+| mother             = 
+| spouse             = {{marriage|Manju Sinha|1973|2007|end=died}}
+| children           = [[Nishant Kumar (politician)|Nishant Kumar]] (son)
+| office             = [[Member of Parliament, Rajya Sabha]]
+| term_start         = 10 April 2026
+| predecessor        = [[Harivansh Narayan Singh]]
+| constituency       = [[List of Rajya Sabha members from Bihar|Bihar]]
+| office1            = Chief Minister of Bihar
+| order1             = 22nd
+| term_start1        = 22 February 2015
+| term_end1          = 15 April 2026
+| governor1          = {{ubl|[[Ram Nath Kovind]]|[[Satya Pal Malik]]|[[Lalji Tandon]]|[[Phagu Chauhan]]|[[Rajendra Arlekar]]|[[Arif Mohammed Khan]]|[[Syed Ata Hasnain]]}}
+| deputy1            = {{ubl|[[Tejashwi Yadav]]|[[Sushil Kumar Modi]]|[[Tarkishore Prasad]]|[[Renu Devi]]|[[Samrat Choudhary]]|[[Vijay Kumar Sinha]]}}
+| predecessor1       = [[Jitan Ram Manjhi]]
+| successor1         = [[Samrat Choudhary]]
+| term_start2        = 24 November 2005
+| term_end2          = 20 May 2014
+| governor2          = {{ubl|[[Buta Singh]]|[[R. S. Gavai]]|[[R. L. Bhatia]]|[[Devanand Konwar]]|[[D. Y. Patil]]}}
+| deputy2            = Sushil Kumar Modi (until 2013)
+| predecessor2       = [[President's rule]]
+| successor2         = Jitan Ram Manjhi
+| term_start3        = 3 March 2000
+| term_end3          = 10 March 2000
+| governor3          = [[V. C. Pande]]
+| predecessor3       = [[Rabri Devi]]
+| successor3         = Rabri Devi
+| office4            = 27th [[Minister of Railways (India)|Union Minister of Railways]]
+| term_start4        = 20 March 2001
+| term_end4          = 21 May 2004
+| president4         = {{ubl|[[K. R. Narayanan]]|[[A. P. J. Abdul Kalam]]}}
+| prime_minister4    = [[Atal Bihari Vajpayee]]
+| predecessor4       = [[Mamata Banerjee]]
+| successor4         = [[Lalu Prasad Yadav]]
+| term_start5        = 19 March 1998
+| term_end5          = 5 August 1999
+| president5         = K. R. Narayanan
+| prime_minister5    = Atal Bihari Vajpayee
+| predecessor5       = [[Ram Vilas Paswan]]
+| successor5         = Mamata Banerjee
+| office6            = 24th [[Ministry of Agriculture (India)|Union Minister of Agriculture]]
+| term_start6        = 27 May 2000
+| term_end6          = 21 July 2001
+| president6         = K. R. Narayanan
+| prime_minister6    = Atal Bihari Vajpayee
+| predecessor6       = [[Sunder Lal Patwa]]
+| successor6         = [[Ajit Singh (politician, born 1939)|Ajit Singh]]
+| term_start7        = 22 November 1999
+| term_end7          = 3 March 2000
+| president7         = K. R. Narayanan
+| prime_minister7    = Atal Bihari Vajpayee
+| predecessor7       = Atal Bihari Vajpayee
+| successor7         = [[Sunder Lal Patwa]]
+| office8            = 11th [[Ministry of Surface Transport (India)|Union Minister of Surface Transport]]
+| term_start8        = 13 October 1999
+| term_end8          = 22 November 1999
+| president8         = K. R. Narayanan
+| prime_minister8    = Atal Bihari Vajpayee
+| predecessor8       = [[M. Thambidurai]]
+| successor8         = [[Jaswant Singh]]
+| term_start9        = 14 April 1998
+| term_end9          = 5 August 1999
+| president9         = K. R. Narayanan
+| prime_minister9    = Atal Bihari Vajpayee
+| predecessor9       = Jaswant Singh
+| successor9         = [[Rajnath Singh]]
+| office10           = 24th [[Minister of Agriculture and Farmers' Welfare|Union Minister of State for Agriculture]]
+| minister10         = [[Devi Lal]]<br />[[V. P. Singh]]
+| term_start10       = 23 April 1990
+| term_end10         = 10 November 1990
+| predecessor10      = [[Janardhana Poojary]]
+| successor10        = [[Upendra Nath Verma]]
+| website            = 
+| signature          = Signature of Nitish Kumar.svg
+| source             = https://cm.bihar.gov.in/users/cmprofile.aspx
+<!-- Using suboffice param for technical reasons; officeX are header fields and putting a collapsible section in there produces a thin extra header stripe and linter errors. -->| suboffice11        = {{Collapsed infobox section begin
+| last               = Yes
+| Parliamentary offices
+| titlestyle         = border:1px dashed lightgrey;}}
+{{Infobox officeholder 
+|embed=yes
+| office6             = [[Member of Legislative Council|Member]] of [[Bihar Legislative Council]]
+| term_start6         = 7 May 2006
+| term_end6           = 30 March 2026
+| constituency6       = ''Elected by the MLAs'' 
+| predecessor6        =
+| successor6          = [[To be determined|TBD]]
+| office7             = [[Member of Parliament, Lok Sabha]]
+| term_start7         = 13 May 2004
+| term_end7           = 25 November 2005
+| constituency7       =  [[Nalanda Lok Sabha constituency|Nalanda, Bihar]]
+| predecessor7        =  [[George Fernandes]]
+| successor7          = [[Ram Swaroop Prasad]]
+| term_start8         = 28 November 1989
+| term_end8           = 21 May 2004
+| constituency8       = [[Barh Lok Sabha constituency|Barh, Bihar]]
+| predecessor8        = [[Prakash Chandra Yadav]]
+| successor8          = [[Vijay Krishna (politician)|Vijay Krishna]]
+| office11             = [[Member of the Legislative Assembly (India)|Member]] of [[Bihar Legislative Assembly]]
+| term_start11         = 1995
+| term_end11           = 1996
+| predecessor11     = [[Braj Nandan Yadav]]
+| successor11        = Arun Kumar Singh
+| constituency11       = [[Harnaut Assembly constituency|Harnaut]]
+| term_start12         = 1985
+| term_end12           = 1990
+| predecessor12      = Arun Kumar Singh
+| successor12         = [[Braj Nandan Yadav]]
+| constituency12       =[[Harnaut Assembly constituency|Harnaut]]
+{{Collapsed infobox section end}}}}
+{{Collapsed infobox section begin
+| last               = Yes
+|  Party political offices
+| titlestyle         = border:1px dashed lightgrey;}}
+{{Infobox officeholder 
+|embed=yes
+| office13            = [[President (corporate title)|National President]] of [[Janata Dal (United)]]
+| term_start13        = 29 December 2023
+| term_end13          = 13 December 2026
+| predecessor13       = [[Lalan Singh]]
+| successor13         = [[Sanjay Kumar Jha]]
+| office14            = 
+| term_start14        = 10 April 2016
+| term_end14          = 27 December 2020
+| predecessor14       = [[Sharad Yadav]]
+| successor14         = [[Ramchandra Prasad Singh|RCP Singh]]{{Collapsed infobox section end}}}}
+}}
+
+'''Nitish Kumar''' (born 1 March 1951) is an Indian politician from [[Bihar]]. He is currently serving as a [[Member of Parliament, Rajya Sabha|Member of Parliament]] in the [[Rajya Sabha]]. The former national president of the Janata Dal (United), he was the longest serving [[Chief Minister of Bihar]], serving briefly in 2000, from 2005 to 2014, and again from 2015 to 2026.<ref>{{Cite news |date=14 April 2026 |title=Samrat Choudhary to be Bihar's next Chief Minister after Nitish Kumar resigns |url=https://economictimes.indiatimes.com/news/politics-and-nation/samrat-choudhary-to-be-bihar-chief-minister-after-nitish-kumar-resigns/articleshow/130257040.cms |access-date=14 April 2026 |work=The Economic Times |issn=0013-0389}}</ref><ref name=":1">{{Cite web|url=https://www.news18.com/photogallery/india/nitish-kumar-is-not-the-longest-serving-cm-heres-top-10-longest-serving-cms-in-india-ws-l-9721057.html|title=Nitish Kumar Is Not The Longest Serving CM: Here’s Top 10 Longest Serving CMs In India|website=News18}}</ref><ref>{{cite news |agency=PTI |url=https://www.firstpost.com/politics/nitish-kumar-sworn-in-as-cm-for-sixth-time-a-look-at-the-life-of-the-chanakya-of-bihar-politics-3861789.html |title=Nitish Kumar sworn-in as CM for sixth time: A look at the life of the 'Chanakya of Bihar politics' |work=Firstpost |date=27 July 2017 |access-date=2 January 2019 |archive-date=16 December 2018 |archive-url=https://web.archive.org/web/20181216003725/https://www.firstpost.com/politics/nitish-kumar-sworn-in-as-cm-for-sixth-time-a-look-at-the-life-of-the-chanakya-of-bihar-politics-3861789.html |url-status=live }}</ref>
+
+Kumar first entered politics as a member of the [[Janata Dal]], becoming an MLA in 1985. A socialist, Kumar founded the [[Samata Party]] in 1994 along with [[George Fernandes]]. In 1996, he was elected to the [[Lok Sabha]], and served as a Union Minister in the government of [[Atal Bihari Vajpayee]], with his party joining the [[National Democratic Alliance]] (NDA). In 2003, his party merged into the Janata Dal (United), and Kumar became its leader. In [[October 2005 Bihar Legislative Assembly election|2005]], the NDA won a majority in the [[Bihar Legislative Assembly]], and Kumar became chief minister heading a coalition with the [[Bharatiya Janata Party]] (BJP).
+
+In the [[2010 Bihar Legislative Assembly election|2010 state election]], the governing coalition won re-election in a [[landslide victory|landslide]]. In June 2013, Kumar broke with the BJP after [[Narendra Modi]] was named as their candidate for prime minister, and formed the [[Mahagathbandhan (Bihar)|Mahagathbandhan]], a coalition with the [[Rashtriya Janata Dal]] (RJD) and [[Indian National Congress]] (INC) and joined in [[United Progressive Alliance]] (UPA). On 17 May 2014, Kumar resigned as chief minister after the party suffered severe losses in the [[2014 Indian general election|2014 general election]], and was replaced by [[Jitan Ram Manjhi]]. However, he attempted to return as chief minister in February 2015, sparking a [[2015 Bihar political crisis|political crisis]] that eventually saw Manjhi resign and Kumar become chief minister again. Later that year, the Mahagathbandhan won a large majority in the [[2015 Bihar Legislative Assembly election|state election]]. In 2017, Kumar broke with the RJD over corruption allegations and returned to the NDA, leading another coalition with the BJP; at the [[2020 Bihar Legislative Assembly election|2020 state election]] his government was narrowly reelected. In August 2022, Kumar left the NDA, rejoining the Mahagathbandhan; he would also become a founding member of the Indian National Developmental Inclusive Alliance.<ref name="quiting-nda-2022">{{cite news |title=Nitish Kumar rejoins Grand Alliance in Bihar after quitting NDA for the second time |url=https://scroll.in/latest/1030117/nitish-kumar-rejoins-grand-alliance-in-bihar-after-quitting-nda-for-the-second-time |access-date=9 August 2022 |work=Scroll.in |date=9 August 2022 |archive-date=20 August 2022 |archive-url=https://web.archive.org/web/20220820130149/https://scroll.in/latest/1030117/nitish-kumar-rejoins-grand-alliance-in-bihar-after-quitting-nda-for-the-second-time |url-status=live }}</ref><ref>{{Cite web |title=Nitish Kumar hits reset, reunites with RJD; oath today {{!}} Top Points |url=https://www.indiatoday.in/india/story/bihar-political-crisis-nitish-kumar-dumps-bjp-reunited-rjd-tejashwi-yadav-grand-alliance-government-1985934-2022-08-09 |access-date=7 October 2022 |website=India Today |date=9 August 2022 |language=en |archive-date=7 October 2022 |archive-url=https://web.archive.org/web/20221007074621/https://www.indiatoday.in/india/story/bihar-political-crisis-nitish-kumar-dumps-bjp-reunited-rjd-tejashwi-yadav-grand-alliance-government-1985934-2022-08-09 |url-status=live }}</ref> In January 2024, Kumar again left the Mahagathbandhan and rejoined the NDA, with the government winning the [[2025 Bihar Legislative Assembly election|2025 state election]] in a landslide.<ref name="hindustantimes.com">{{cite web | url=https://www.hindustantimes.com/india-news/nitish-kumar-takes-oath-as-cm-for-9th-time-twice-in-two-years-101706441309154.html | title=Nitish Kumar takes oath as Bihar CM for 9th time; Samrat Chaudhury, Vijay Kumar Sinha to be deputy CMS | date=28 January 2024 }}</ref> In March 2026, Kumar announced his pending resignation as chief minister and intention to contest the [[2026 Rajya Sabha elections]], which he won.<ref name="auto">{{cite web | title=Nitish to take oath at Gandhi Maidan on Thursday, Arif Mohammad eighth Governor to swear him in | url=https://www.hindustantimes.com/cities/patna-news/nitish-to-take-oath-at-gandhi-maidan-again-arif-mohammad-eighth-governor-to-swear-him-in-101763444433489-amp.html }}</ref> And finally on 10 April 2026, he was sworn in as the [[Member of parliament|Member of Parliament]], [[Rajya Sabha]].<ref name="NewsOnAir_RajyaSabha_2026">{{cite web |url=https://www.newsonair.gov.in/nda-wins-on-all-five-rajya-sabha-seats-from-bihar/ |title=NDA wins on all five Rajya Sabha seats from Bihar |website=News On AIR |date=16 March 2026 |access-date=11 April 2026}}</ref><ref name="TheHindu_RS2026_Live">{{cite news  |title=Rajya Sabha elections highlights on March 16, 2026: Nitish Kumar, Nitin Nabin win from Bihar; BJP wins 3 in Odisha |url=https://www.thehindu.com/news/national/rajya-sabha-election-2026-live-updates/article70748537.ece |archive-url=https://web.archive.org/web/20260316033019/https://www.thehindu.com/news/national/rajya-sabha-election-2026-live-updates/article70748537.ece |url-status=live |archive-date=16 March 2026 |publisher=[[The Hindu]] |date=16 March 2026 |url-access=limited |access-date=11 April 2026}}</ref>
+
+==Early life==
+{{Nitish Kumar series}}
+[[File:Nitish Kumar paying tribute to Manju Sinha.jpg|thumb|Nitish Kumar paying tribute to his wife Manju Sinha through her statue.<ref>{{cite web|url=https://state.bihar.gov.in/main/cache/1/Smart%20City/Heartfelt%20tribute%20paid%20to%20late%20Manju%20Sinha%20on%20her%20birth%20anniversary/2.jpg|title=Nitish Kumar paying tribute to Manju Sinha|website=Government of Bihar|accessdate=1 April 2023|archive-date=1 April 2023|archive-url=https://web.archive.org/web/20230401171608/https://state.bihar.gov.in/main/cache/1/Smart%20City/Heartfelt%20tribute%20paid%20to%20late%20Manju%20Sinha%20on%20her%20birth%20anniversary/2.jpg|url-status=live}}</ref>]]
+Kumar was born on 1 March 1951 in [[Bakhtiarpur]], Bihar, to his mother Parmeshwari Devi and his father Kaviraj Ram Lakhan Singh, an [[Ayurveda|ayurvedic practitioner]].<ref>{{cite web|url=https://www.jagranjosh.com/general-knowledge/nitish-kumar-1605036925-1|title=Biography of Nitish Kumar|website=jagranjosh|accessdate=5 July 2022|archive-date=5 July 2022|archive-url=https://web.archive.org/web/20220705191131/https://www.jagranjosh.com/general-knowledge/nitish-kumar-1605036925-1|url-status=live}}</ref> Nitish belongs to [[Kurmi]] agricultural caste.<ref>{{cite book|last=Kumar|first=Sanjay|title=Post mandal politics in Bihar:Changing electoral patterns|publisher=SAGE publication|isbn=978-93-528-0585-3|url=https://books.google.com/books?id=2zhODwAAQBAJ&pg=PA71|date=5 June 2018|access-date=16 September 2020|archive-date=5 July 2022|archive-url=https://web.archive.org/web/20220705191705/https://books.google.com/books?id=2zhODwAAQBAJ&pg=PA71|url-status=live}}</ref><ref name="bio">{{cite news |url=https://timesofindia.indiatimes.com/city/patna/cm-to-attend-nit-p-alumni-meet-on-feb-3/articleshow/67678893.cms |title=Chief Minister of Bihar |newspaper=The Times of India |date=24 January 2019 |publisher=Government of Bihar |access-date=29 January 2019 |archive-date=31 March 2022 |archive-url=https://web.archive.org/web/20220331192319/https://timesofindia.indiatimes.com/city/patna/cm-to-attend-nit-p-alumni-meet-on-feb-3/articleshow/67678893.cms |url-status=live }}</ref> His nickname is 'Munna'.<ref>{{cite web|url=https://www.ndtv.com/india-news/happy-birthday-nitish-kumar-10-interesting-facts-about-bihar-chief-minister-1818587|title=Nitish Kumar's Nickname Is 'Munna': 10 Facts About Bihar Chief Minister On His Birthday|access-date=4 September 2022|archive-date=4 September 2022|archive-url=https://web.archive.org/web/20220904091546/https://www.ndtv.com/india-news/happy-birthday-nitish-kumar-10-interesting-facts-about-bihar-chief-minister-1818587|url-status=live}}</ref><ref>{{cite web|url=https://www.ndtv.com/india-news/munna-se-nitish-in-poll-bound-bihar-a-comic-starring-the-chief-minister-774570|title='Munna Se Nitish': In Poll-Bound Bihar, a Comic Starring the Chief Minister|access-date=4 September 2022|archive-date=4 September 2022|archive-url=https://web.archive.org/web/20220904091552/https://www.ndtv.com/india-news/munna-se-nitish-in-poll-bound-bihar-a-comic-starring-the-chief-minister-774570|url-status=live}}</ref> His native village is Kalyan Bigha, situated in the [[Nalanda district]].<ref>{{Cite web |last=Basu |first=Utsav |date=14 May 2019 |title='Generous' Nitish turns his native Kalyan Bigha into a model village |url=https://timesofindia.indiatimes.com/city/patna/generous-nitish-turns-his-native-kalyan-bigha-into-a-model-village/articleshow/69313834.cms |access-date=15 April 2025 |website=The Times of India}}</ref>
+
+He has earned a degree in Electrical Engineering<ref>{{Cite news|title=Nitish Kumar|newspaper=The Times of India |date=24 January 2019 |url=https://timesofindia.indiatimes.com/city/patna/cm-to-attend-nit-p-alumni-meet-on-feb-3/articleshow/67678893.cms|access-date=31 March 2022|archive-date=31 March 2022|archive-url=https://web.archive.org/web/20220331192319/https://timesofindia.indiatimes.com/city/patna/cm-to-attend-nit-p-alumni-meet-on-feb-3/articleshow/67678893.cms|url-status=live}}</ref> from Bihar College of Engineering (now [[NIT Patna]]) in 1972.<ref name="ht20150818"/> He joined the [[Bihar State Power Holding Company Limited|Bihar State Electricity Board]], half-heartedly, and later moved into politics.<ref>{{cite web|url=https://www.deccanherald.com/national/east-and-northeast/the-many-sides-of-sushasan-babu-1134772.html|title=The many sides of 'sushasan babu'|website=Deccan Herald|accessdate=16 April 2023|archive-date=10 August 2022|archive-url=https://web.archive.org/web/20220810024915/https://www.deccanherald.com/national/east-and-northeast/the-many-sides-of-sushasan-babu-1134772.html|url-status=live}}</ref><ref>{{cite news | url=http://timesofindia.indiatimes.com/home/sunday-toi/special-report/I-dream-of-the-old-glory-days-of-Bihar/articleshow/11323112.cms | work=The Times Of India | title=I dream of the old glory days of Bihar | date=1 January 2012 | access-date=21 October 2018 | archive-date=15 April 2019 | archive-url=https://web.archive.org/web/20190415131521/https://timesofindia.indiatimes.com/home/sunday-toi/special-report/I-dream-of-the-old-glory-days-of-Bihar/articleshow/11323112.cms | url-status=live }}</ref> He married Manju Kumari Sinha (1955–2007) on 22 February 1973 and the couple has one son, named [[Nishant Kumar (politician)|Nishant]].<ref name="bio"/> Manju Sinha died in New Delhi on 14 May 2007 due to [[pneumonia]].<ref>{{Cite web |date=14 May 2007 |title=Nitish Kumar's wife passes away in Delhi |url=https://www.hindustantimes.com/india/nitish-kumar-s-wife-passes-away-in-delhi/story-W6jz9FvoNtuKkb772mo5zH.html |website=Hindustan Times |access-date=4 October 2020 |archive-date=7 October 2020 |archive-url=https://web.archive.org/web/20201007170437/https://www.hindustantimes.com/india/nitish-kumar-s-wife-passes-away-in-delhi/story-W6jz9FvoNtuKkb772mo5zH.html |url-status=live }}</ref>
+
+==Early political career==
+Kumar belongs to a [[socialist]] class of politicians. During his early years as a politician, he was associated with [[Ram Manohar Lohia]], [[Satyendra Narayan Sinha|S. N. Sinha]], [[Karpuri Thakur]], and [[V. P. Singh]].<ref name="ht20150818">{{cite news|url=http://www.hindustantimes.com/india-news/bihar-elections-the-leaders-who-matter-the-most/article1-1378907.aspx|title=Bihar leader-Mr. Nitish Kumar|work=Hindustan Times|date=18 August 2015|access-date=18 August 2015|archive-date=17 August 2015|archive-url=https://web.archive.org/web/20150817201004/http://www.hindustantimes.com/india-news/bihar-elections-the-leaders-who-matter-the-most/article1-1378907.aspx|url-status=dead}}</ref><ref>{{cite web|url=http://polityindia.com/index.php?option=com_content&view=article&id=192:a-politician-other-politicians-should-emulate-&catid=13:article&Itemid=61|title=A Politician other Politicians should Emulate!|publisher=Polityindia.com|date=18 January 2011|access-date=17 September 2012|archive-date=30 March 2012|archive-url=https://web.archive.org/web/20120330154556/http://polityindia.com/index.php?option=com_content&view=article&id=192:a-politician-other-politicians-should-emulate-&catid=13:article&Itemid=61|url-status=live}}</ref> Kumar participated in [[Jayaprakash Narayan]]'s movement between 1974 and 1977<ref>{{cite web|url=https://www.thehinducentre.com/the-arena/current-issues/article25188707.ece|title=Jayaprakash Narayan- His Journey & Movements|website=www.thehinducentre.com|date=11 October 2018 |access-date=12 November 2019|archive-date=7 June 2020|archive-url=https://web.archive.org/web/20200607121135/https://www.thehinducentre.com/the-arena/current-issues/article25188707.ece|url-status=live}}</ref> and joined the Janata party headed by [[Satyendra Narayan Sinha|Satyendra Narain Sinha]].<ref>{{cite book |url=https://books.google.com/books?id=MEzIDAAAQBAJ&dq=Nitish+Kumar+joined+Janata+party&pg=PP4 |title=Nitish Kumar |first=A.K |last=Gandhi |date=1 January 2021 |publisher=Prabhat Prakashan |isbn=9788184304718 |access-date=4 August 2020 |archive-date=6 August 2022 |archive-url=https://web.archive.org/web/20220806221252/https://www.google.com/books/edition/Nitish_Kumar/MEzIDAAAQBAJ?hl=en&gbpv=1&dq=Nitish+Kumar+joined+Janata+party&pg=PP4&printsec=frontcover |url-status=live }}</ref> Unlike [[Lalu Prasad Yadav]], who is considered as a crowd puller, Kumar is considered as a deft communicator.<ref>{{cite web|url=https://www.forbesindia.com/article/person-of-the-year-10/nitish-kumar-the-super-ceo/20592/1|title=Nitish Kumar: The Super CEO|website=Fobes india|accessdate=27 July 2023}}</ref>
+
+Kumar fought and won his first election to the state assembly from [[Harnaut (Vidhan Sabha constituency)|Harnaut]] in 1985. In the initial years, Lalu Prasad Yadav was backed by Kumar as leader of the opposition in the Bihar Assembly in the year 1989, but Kumar later switched his loyalty to the BJP in 1996, after winning his first [[Lok Sabha]] seat from [[Barh]].<ref name="TOI"/>
+
+The [[Janata Dal]] had survived splits in the past, when leaders like Kumar and [[George Fernandes]] defected to form the [[Samata Party]] in 1994. Still, it remained a baseless party after the decision of [[Lalu Prasad Yadav]] to form [[Rashtriya Janata Dal]] in 1997. The second split took place before [[Rabri Devi]] assuming power, which resulted in Janata Dal having only two leaders of any consequence in it, namely [[Sharad Yadav]] and [[Ram Vilas Paswan]]. Paswan was regarded as the rising leader of Dalits and had the credit of winning his elections with unprecedented margins. His popularity reached the national level when he was awarded the post of Minister of Railways in the [[United Front (India, 1996)|United Front]] government in 1996 and was subsequently made the leader of Lok Sabha. His outreach was witnessed in the western [[Uttar Pradesh]] too, when his followers organised an impressive rally at the behest of a newly floated organisation called ''Dalit Panthers''.<ref>{{cite book|author1=Paranjoy Guha Thakurta|url=https://books.google.com/books?id=ur6GAwAAQBAJ&pg=PA296|title=Divided We Stand: India in a Time of Coalitions|author2=Shankar Raghuraman|publisher=SAGE Publications India|year=2007|isbn=978-8132101642|pages=296–297|access-date=18 December 2020|archive-date=6 August 2022|archive-url=https://web.archive.org/web/20220806221252/https://books.google.com/books?id=ur6GAwAAQBAJ&pg=PA296|url-status=live}}</ref>
+
+Sharad Yadav was also a veteran socialist leader, but without a massive support base. In the 1998 parliamentary elections, the [[Samata Party]] and Janata Dal, which were in a much weaker position after the formation of [[Rashtriya Janata Dal|RJD]], ended up eating each other's vote base. This made Kumar merge both parties to form the [[Janata Dal (United)]].<ref>{{cite book|author1=M. Govinda Rao|url=https://books.google.com/books?id=0_bzCAAAQBAJ&pg=PT170|title=The Making of Miracles in Indian States: Andhra Pradesh, Bihar, and Gujarat|author2=Arvind Panagariya|publisher=Oxford University Press|year=2015|isbn=978-0190236649|page=170|access-date=18 December 2020|archive-date=6 August 2022|archive-url=https://web.archive.org/web/20220806221252/https://books.google.com/books?id=0_bzCAAAQBAJ&pg=PT170|url-status=live}}</ref>
+
+In [[1999 Indian general election|1999 Lok Sabha elections]], Rashtriya Janata Dal received a setback at the hands of [[Bharatiya Janata Party|BJP]]+[[Janata Dal (United)|JD(U)]] combine. The new coalition emerged leading in 199 out of 324 assembly constituencies, and it was widely believed that in the [[2000 Bihar Legislative Assembly election|forthcoming election to the Bihar state assembly]], the Lalu-Rabri rule would come to an end. The RJD had fought the election in an alliance with the Congress, but the coalition didn't work, making state leadership of Congress believe that the maligned image of Lalu Prasad after his name was drawn in the [[Fodder Scam]] had eroded his support base. Consequently, Congress decided to fight the [[2000 Bihar Legislative Assembly election|2000 assembly elections]] alone.<ref name="Sanjay2"/>
+
+The RJD had to be satisfied with the communist parties as coalition partners, but the seat-sharing conundrum in the camp of [[National Democratic Alliance]] made Kumar pull his Samta Party out of the Sharad Yadav and Ram Vilas Paswan faction of the Janata Dal. Differences also arose between the BJP and Kumar as the latter wanted to be projected as the Chief Minister of Bihar, but the former was not in favour. Even Paswan also wanted to be a [[Chief Minister|CM]] face. The Muslims and OBCs were too divided in their opinion. A section of Muslims, which included the poor communities like Pasmanda, were of the view that Yadav only strengthened upper Muslims like Shaikh, Sayyid and Pathans, and they were in search of new options.<ref name="Sanjay2">{{cite book|author=Sanjay Kumar|title=Post-Mandal Politics in Bihar: Changing Electoral Patterns|publisher=SAGE publishing India|year=2018|isbn=978-9352805860|pages=85–86|chapter=Re-emergence of RJD: elections of 2000|access-date=19 December 2020|chapter-url=https://books.google.com/books?id=IVxODwAAQBAJ&pg=PT85|archive-date=6 August 2022|archive-url=https://web.archive.org/web/20220806221253/https://books.google.com/books?id=IVxODwAAQBAJ&pg=PT85|url-status=live}}</ref>
+
+Yadav also alienated other dominant backward castes like [[Koeri]] and [[Kurmi]] since his projection as the saviour of Muslims. It is argued by Sanjay Kumar that the belief that "the dominant OBCs like the twin caste of Koeri-Kurmi will ask for a share in power if he seeks their support, while the Muslims will remain satisfied with the protection during communal riots only" made Yadav neglect them. Moreover, the divisions in both camps made the political atmosphere in the state a charged one in which many parties were fighting against each other with no visible frontiers. JD(U) and BJP were fighting against each other on some of the seats, and so was the Samta Party. The [[2000 Bihar Legislative Assembly election|result]] was a setback for the BJP, which in media campaigns was emerging with a massive victory. RJD emerged as the single largest party and with the political manoeuvring of Lalu Yadav, [[Rabri Devi]] was sworn in as the Chief Minister again.<ref>{{cite web|url=https://www.firstpost.com/india/rjd-silver-jubilee-high-and-low-points-the-bihar-party-went-through-in-the-last-25-years-9779821.html|website=Firstpost|title=RJD silver jubilee: High and low points the Bihar party went through in last 25 years|date=5 July 2021|access-date=4 September 2022|archive-date=4 September 2022|archive-url=https://web.archive.org/web/20220904090224/https://www.firstpost.com/india/rjd-silver-jubilee-high-and-low-points-the-bihar-party-went-through-in-the-last-25-years-9779821.html|url-status=live}}</ref> The media largely failed to gauge the ground level polarisation in Bihar.<ref name="Sanjay2" /> According to Sanjay Kumar:
+{{Blockquote|There can be no doubt about one thing: the upper-caste media was always anti-Lalu, and it was either not aware of the ground-level polarisation in Bihar, or deliberately ignored it. If the election result did not appear as a setback for RJD, it was largely because of the bleak picture painted by the media. Against this background, RJD's defeat had appeared like a victory.<ref name="Sanjay">{{cite book|chapter-url=https://books.google.com/books?id=IVxODwAAQBAJ&pg=PT85|title=Post-Mandal Politics in Bihar: Changing Electoral Patterns|chapter=Re-emergence of RJD: elections of 2000|author=Sanjay Kumar|publisher=SAGE publishing India|year=2018|isbn=978-9352805860|pages=85–86|access-date=19 December 2020|archive-date=6 August 2022|archive-url=https://web.archive.org/web/20220806221253/https://books.google.com/books?id=IVxODwAAQBAJ&pg=PT85|url-status=live}}</ref>}} Even after serving imprisonment in connection with the 1997 scam, Lalu seemed to relish his role as the lower-caste jester. He argued that corruption charges against him and his family were the conspiracy of the upper-caste bureaucracy and media elites threatened by the rise of peasant cultivator castes.
+
+In [[2004 Indian general election|2004 General elections]], Lalu's RJD had outperformed other state-based parties by winning 26 Lok Sabha seats in Bihar. He was awarded the post of [[Minister of Railways (India)|Union Railway minister]] but the rising aspirations of the extremely backward castes unleashed by him resulted in JD(U) and BJP led coalition to defeat his party in [[October 2005 Bihar Legislative Assembly election|2005 Bihar Assembly elections]].<ref name=":0">{{cite book|author=Jason A. Kirk|url=https://books.google.com/books?id=07ONmXvnb2oC&pg=PA129|title=India and the World Bank: The Politics of Aid and Influence|publisher=Anthem Press|year=2010|isbn=978-0857289513|page=129|access-date=20 December 2020|archive-date=6 August 2022|archive-url=https://web.archive.org/web/20220806221253/https://books.google.com/books?id=07ONmXvnb2oC&pg=PA129|url-status=live}}</ref>
+
+===Kumar as a Union Minister===
+[[File:The Union Minister for Railways Shri Nitish Kumar entering Parliament to present Interim Railway Budget (2004-05) in New Delhi on January 30, 2004.jpg|thumb| [[Ministry of Railways (India)|Union Minister for Railways]] Shri Nitish Kumar entering Parliament to present Interim Railway Budget (2004–05) in New Delhi on 30 January 2004]]
+Nitish was briefly the [[Ministry of Railways (India)|Union Minister for Railways]] and Minister for Surface Transport and later, the [[Ministry of Agriculture (India)|Minister for Agriculture]] in 1998–99, in the NDA government of [[Atal Bihari Vajpayee]]. In August 1999, he resigned following the [[Gaisal train disaster]], for which he took responsibility as a minister.<ref>{{cite web|url=https://zeenews.india.com/bihar/know-how-many-times-nitish-kumar-resigned-from-govt-in-past-2027323.html|title=Know how many times Nitish Kumar resigned from govt in past|website=Zee News|accessdate=16 July 2022|archive-date=16 July 2022|archive-url=https://web.archive.org/web/20220716213142/https://zeenews.india.com/bihar/know-how-many-times-nitish-kumar-resigned-from-govt-in-past-2027323.html|url-status=live}}</ref> However, in his short stint as Railway Minister, he brought in widespread reforms, such as internet ticket booking facility in 2002,<ref>{{Cite web|url=http://www.thehindu.com/2002/08/04/stories/2002080401231000.htm|title=Railway online booking through credit cards}}</ref><ref>{{Cite web |url=http://www.outlookindia.com/newswire/story/railway-reservation-through-internet/73655 |title=Railway Reservation through internet |access-date=25 April 2017 |archive-date=26 April 2017 |archive-url=https://web.archive.org/web/20170426151416/http://www.outlookindia.com/newswire/story/railway-reservation-through-internet/73655 |url-status=dead }}</ref> opening a record number of railway ticket booking counters and introducing the [[tatkal scheme]] for instant booking.
+
+Later that year, he rejoined the Union Cabinet as Minister for Agriculture. From 2001 to May 2004, he was – again – the Union Minister for Railways.<ref>{{cite web|url=https://www.livehindustan.com/bihar/story-political-journey-of-nitish-kumar-6th-time-becomes-chief-minister-of-bihar-1204747.html|title=राजनीतिक सफर: बिहार के CM नीतीश कुमार के बारे में जानिए सब कुछ|website=livehindustan.com|date=27 July 2017 |accessdate=17 March 2023|archive-date=17 March 2023|archive-url=https://web.archive.org/web/20230317050556/https://www.livehindustan.com/bihar/story-political-journey-of-nitish-kumar-6th-time-becomes-chief-minister-of-bihar-1204747.html|url-status=live}}</ref> In the 2004 Lok Sabha elections, he contested elections from two places, when he was elected from [[Nalanda]] but lost from his traditional constituency, [[Barh]].<ref>{{cite web |url=http://www.rediff.com/election/2004/may/13nitish.htm |title=Nitish Kumar voted out of Barh, wins in Nalanda |work=rediff.com |date=13 May 2004 |access-date=23 December 2012 |archive-date=21 February 2014 |archive-url=https://web.archive.org/web/20140221170834/http://www.rediff.com/election/2004/may/13nitish.htm |url-status=live }}</ref>
+
+==Chief Minister of Bihar==
+Kumar is a member of the [[Janata Dal (United)]] political party. As the chief minister, he appointed more than 100,000 school teachers, ensured that doctors worked in primary health centres, electrified many villages,<ref name="sify1">{{cite news
+|url=http://sify.com/news/fullstory.php?a=jfbn4Ebeibj&title=Nitish_Kumar_s_development_agenda_makes_waves_in_Bihar&?vsv=TopHP3
+|archive-url=https://web.archive.org/web/20150524065254/http://www.sify.com/news/fullstory.php?a=jfbn4Ebeibj&title=Nitish_Kumar_s_development_agenda_makes_waves_in_Bihar&%3fvsv=TopHP3
+|url-status=dead
+|archive-date=24 May 2015
+|title=Nitish Kumar's development agenda makes waves in Bihar
+|date=1 May 2009|department=Lok Sabha Elections 2009
+|work=Sify News
+|access-date=26 May 2009}}</ref> paved roads, cut female illiteracy by half, turned around a lawless state by cracking down on criminals and doubled the income of the average Bihari.<ref>{{cite web|last1=Antholis|first1=William|title=New Players on the World Stage: Chinese Provinces and Indian States|url=http://www.brookings.edu/research/essays/2013/new-players-on-the-world-stage#section4|publisher=Brookings Institution|date=22 October 2013|access-date=12 November 2015|archive-date=13 January 2016|archive-url=https://web.archive.org/web/20160113190312/http://www.brookings.edu/research/essays/2013/new-players-on-the-world-stage#section4|url-status=live}}</ref>{{Promotion inline|date=July 2025}} Nitish Kumar is often criticised for frequently changing and dumping alliances<ref>{{cite web |title=INDIA bloc failed my expectations, Nitish Kumar says after resigning as Bihar CM: Latest developments |url=https://www.msn.com/en-in/news/India/india-bloc-failed-my-expectations-nitish-kumar-says-after-resigning-as-bihar-cm-latest-developments/ar-BB1hmTww |website=[[MSN]]}}</ref><ref>{{cite web |title=Bihar Chief Minister Nitish Kumar a 'chameleon', 'expert' of betrayal: Congress |url=https://www.msn.com/en-in/news/India/bihar-chief-minister-nitish-kumar-a-chameleon-expert-of-betrayal-congress/ar-BB1hnoaX |website=[[MSN]]}}</ref> throughout his political career for the sake of continuing as chief minister. This behaviour has resulted in him earning the nickname ''Paltu Ram'', meaning a person who frequently changes allegiance.<ref>{{cite web |title=Why is Nitish Kumar named 'Paltu Ram'? Bihar CM to rejoin NDA; this is 4th time he switched sides since 2015 |url=https://www.theweek.in/news/india/2024/01/28/why-is-nitish-kumar-nicknamed-paltu-ram-bihar-cm-resigns-switch-sides-4-times.html |website=[[The Week (Indian magazine)|The Week]]}}</ref>
+
+=== First term (2000) ===
+{{main|First Nitish Kumar ministry}}
+
+In March 2000, Nitish was elected [[Chief Minister of Bihar]] for the first time at the behest of the [[Vajpayee Government]] in the centre, as Samata Party member.<ref>{{Cite web |title=From the archives (2000) {{!}} When Nitish Kumar became Bihar CM for first time |url=https://www.indiatoday.in/india-today-insight/story/from-the-archives-2000-when-nitish-kumar-became-bihar-cm-for-first-time-1985894-2022-08-09 |access-date=7 October 2022 |website=India Today |date=9 August 2022 |language=en |archive-date=4 September 2022 |archive-url=https://web.archive.org/web/20220904085537/https://www.indiatoday.in/india-today-insight/story/from-the-archives-2000-when-nitish-kumar-became-bihar-cm-for-first-time-1985894-2022-08-09 |url-status=live }}</ref> NDA and allies had 151 MLAs whereas [[Lalu Prasad Yadav]] had 159 MLAs in the 324 member house. Both alliances were less than the majority mark that is 163. Nitish resigned before he could prove his numbers in the house.<ref>{{Cite web |last=Kumar |first=Abhay |date=24 November 2019 |title=March 2000: When Nitish quit as CM, before floor test |url=https://www.deccanherald.com/national/national-politics/march-2000-when-nitish-quit-as-cm-before-floor-test-779422.html |access-date=29 March 2022 |website=Deccan Herald |language=en |archive-date=7 April 2020 |archive-url=https://web.archive.org/web/20200407134118/https://www.deccanherald.com/national/national-politics/march-2000-when-nitish-quit-as-cm-before-floor-test-779422.html |url-status=live }}</ref><ref>{{Cite web |url=https://www.indiatoday.in/magazine/nation/story/20000320-nitish-kumars-government-in-bihar-not-outvoted-as-much-as-outmanoeuvred-by-laloo-yadav-777236-2000-03-20 |title=Outvoted as much as outmanoeuvred by Laloo Yadav |date=20 March 2000 |access-date=7 April 2020 |archive-date=7 April 2020 |archive-url=https://web.archive.org/web/20200407134118/https://www.indiatoday.in/magazine/nation/story/20000320-nitish-kumars-government-in-bihar-not-outvoted-as-much-as-outmanoeuvred-by-laloo-yadav-777236-2000-03-20 |url-status=live }}</ref> He lasted 7 days in the post.<ref>{{cite news |url=https://www.thehindu.com/news/national/other-states/nitish-kumars-swinging-affections-for-bjp-and-rjd/article65751235.ece |title=Nitish Kumar's wavering affections for BJP and RJD |newspaper=The Hindu |date=9 August 2022 |last1=Nair |first1=Sobhana K. |access-date=4 September 2022 |archive-date=4 September 2022 |url-access=limited |archive-url=https://web.archive.org/web/20220904090016/https://www.thehindu.com/news/national/other-states/nitish-kumars-swinging-affections-for-bjp-and-rjd/article65751235.ece |url-status=live }}</ref> There was no one as deputy cm. This was the only time he served as chief minister of United Bihar before bifurcation of Jharkhand.<ref name="auto"/>
+
+=== Second term (2005–2010) ===
+{{main|Second Nitish Kumar ministry}}
+
+[[File:The Chief Minister of Bihar, Shri Nitish Kumar discussing with the Prime Minister, Dr. Manmohan Singh about the relief operations on flood-affected areas, in Bihar, August 28, 2008.jpg|thumb|
+Nitish Kumar and [[Lalu Prasad Yadav]] discussing with the Prime Minister, [[Manmohan Singh]] about the relief operations on flood-affected areas, in Bihar, 28 August 2008]]
+
+After victory in [[October 2005 Bihar Legislative Assembly election|2005 Bihar Assembly elections]], Kumar a leader of OBC [[Kurmi]] caste was sworn in as the chief minister with Sushil Modi as his deputy. During Lalu's time, backward caste candidates came to dominate the Bihar assembly claiming half of the seats in it and it was the aspiration of this powerful social community that led to friction among the united backwards, leading to the rise of Kumar who made both social justice and development as his political theme.<ref name=":0" />
+
+=== Third term (2010–2014) ===
+{{main|Third Nitish Kumar ministry}}
+
+Kumar's government also initiated bicycle and meal programs. Giving bicycles to girls who stayed in school resulted in the state getting a huge number of girls into schools and a reduction in school drop-out rates.<ref>{{cite news | url=https://www.economist.com/blogs/asiaview/2010/11/indias_poorest_state%26fsrc%3Dnwl | newspaper=The Economist | title=A triumph in Bihar | date=25 November 2010 | access-date=13 July 2017 | archive-date=4 March 2016 | archive-url=https://web.archive.org/web/20160304041612/http://www.economist.com/blogs/asiaview/2010/11/indias_poorest_state%26fsrc%3Dnwl | url-status=live }}</ref>
+
+In [[2010 Bihar Legislative Assembly election|2010]], Kumar's party swept back to power along with its then allies, the [[Bharatiya Janata Party]], and he again became Chief Minister along with Sushil Modi as deputy.<ref name="TOI">{{cite news|url=https://timesofindia.indiatimes.com/city/patna/nitish-kumars-political-journey-from-a-socialist-leader-to-saffron-ally/articleshow/79158616.cms|title=Nitish Kumar's political journey: From a socialist leader to saffron ally|website=Times of India|date=12 November 2020 |access-date=16 July 2022|archive-date=16 July 2022|archive-url=https://web.archive.org/web/20220716214026/https://timesofindia.indiatimes.com/city/patna/nitish-kumars-political-journey-from-a-socialist-leader-to-saffron-ally/articleshow/79158616.cms|url-status=live}}</ref> The alliance won 206 seats, while the RJD won 22.<ref>{{cite news |date=25 November 2010 |title=Nitish sweeps Bihar polls; Cong crushed, Lalu eclipsed |work=The Times of India |url=http://articles.timesofindia.indiatimes.com/2010-11-25/india/28213318_1_nitish-kumar-bihar-hands-bihar-assembly-elections |url-status=dead |archive-url=https://web.archive.org/web/20130714235847/http://articles.timesofindia.indiatimes.com/2010-11-25/india/28213318_1_nitish-kumar-bihar-hands-bihar-assembly-elections |archive-date=14 July 2013}}</ref> For the first time, electorates witnessed high turnout of women and young voters, while this was declared as the fairest election in Bihar, with no bloodshed or poll violence.<ref>{{cite web |date=24 November 2010 |title=A landslide sweep for JD(U)-BJP combine in Bihar |url=https://www.indiatoday.in/bihar-elections-2010/election-updates/story/a-landslide-sweep-for-jdubjp-combine-in-bihar-86103-2010-11-23 |access-date=17 September 2012 |publisher=India Today |archive-date=19 July 2012 |archive-url=https://web.archive.org/web/20120719053039/http://indiatoday.intoday.in/story/a-landslide-sweep-for-jdubjp-combine-in-bihar/1/121031.html |url-status=live }}</ref> On 16 June 2013, the [[JDU]] separated from [[National Democratic Alliance|NDA]] after [[Narendra Modi]] was announced as the Prime Ministerial candidate of the [[BJP]] for the [[2014 Indian general election]], following which Ministers from the [[BJP]] were dropped from the cabinet.
+
+On 17 May 2014, Kumar submitted his resignation to the [[Governor of Bihar]], [[D. Y. Patil]] a day after his party fared poorly in the [[2014 Indian general election in Bihar|2014 Lok Sabha elections]], winning just 2 seats against 20 seats in the previous election by contesting alone.<ref name="TOI"/> Kumar resigned, taking the moral responsibility of his party's poor performance in the election, and [[Jitan Ram Manjhi]] took over.<ref name="bp">{{cite web|title=Nitish Kumar resigns as the Chief Minister of Bihar|url=http://news.biharprabha.com/2014/05/nitish-kumar-resigns-as-the-chief-minister-of-bihar/|work=IANS|publisher=news.biharprabha.com|access-date=17 May 2014|archive-date=17 May 2014|archive-url=https://web.archive.org/web/20140517161946/http://news.biharprabha.com/2014/05/nitish-kumar-resigns-as-the-chief-minister-of-bihar/|url-status=live}}</ref>
+
+=== Fourth term (2015) ===
+{{main|Fourth Nitish Kumar ministry}}
+
+Nitish served a fourth term for a brief period of time in 2015. Kumar again became Chief Minister on 22 February 2015, on the backdrop of upcoming [[2015 Bihar Legislative Assembly election]], considered to be his toughest election to date with no one as deputy.<ref>{{cite web|url=http://scroll.in/article/745887/frenemies-nitish-kumar-and-lalu-yadav-finally-reach-breakthrough-in-seat-sharing-talks|title=Frenemies Nitish Kumar and Lalu Yadav finally reach breakthrough in seat-sharing talks|date=3 August 2015 |access-date=3 August 2015|archive-date=6 August 2015|archive-url=https://web.archive.org/web/20150806001342/http://scroll.in/article/745887/frenemies-nitish-kumar-and-lalu-yadav-finally-reach-breakthrough-in-seat-sharing-talks|url-status=live}}</ref><ref>{{cite web|url=http://www.huffingtonpost.in/nitish-kumar-/bihar-elections-2015-impa_b_7917778.html|title=Why The Upcoming Election In Bihar Is Critical For The State And Beyond|access-date=3 August 2015|archive-date=5 August 2015|archive-url=https://web.archive.org/web/20150805012447/http://www.huffingtonpost.in/nitish-kumar-/bihar-elections-2015-impa_b_7917778.html|url-status=live}}</ref> His JD(U), along with RJD and Congress, formed the [[Mahagathbandhan (Bihar)|Mahagathbandhan]] (Grand Alliance) to counter the BJP in Bihar.<ref>{{cite news| url=http://www.abplive.in/india/2015/02/22/article508925.ece/My-priority-is-to-work-for-Bihars-development-Nitish-Kumar| work=ABP News| title=Nitish Kumar returns as Bihar CM| url-status=dead| archive-url=https://web.archive.org/web/20150223084835/http://www.abplive.in/india/2015/02/22/article508925.ece/My-priority-is-to-work-for-Bihars-development-Nitish-Kumar| archive-date=23 February 2015| df=dmy-all}}</ref>
+
+=== Fifth term (2015–2017) ===
+{{main|Fifth Nitish Kumar ministry}}
+
+{{external media| video1 =[https://youtube.com/watch?v=fRqFLycqiU0 Fir se ek bar ho Bihar me Bahar ho, fir se ek bar ho Nitish Kumar ho] Official song of Nitish Kumar's election campaign for 2015 Bihar Assembly elections.}}
+
+Kumar campaigned aggressively during the elections for the Grand Alliance, countering the allegations raised by [[Narendra Modi]] and the BJP.<ref>{{cite news|last1=Sajjad|first1=Mohammad|title=How Nitish Kumar and Lalu Yadav won Bihar|url=http://www.rediff.com/news/column/how-nitish-kumar-and-lalu-yadav-won-bihar/20151108.htm|access-date=9 November 2015|work=rediff.com|date=8 November 2015|archive-date=9 November 2015|archive-url=https://web.archive.org/web/20151109033835/http://www.rediff.com/news/column/how-nitish-kumar-and-lalu-yadav-won-bihar/20151108.htm|url-status=live}}</ref>
+
+The Grand Alliance won the Assembly election by a margin of 178 over the BJP and its allies, with RJD emerging as the largest party with 80 seats and JD(U) placed second with 71.<ref>{{cite web|url=https://www.indiatoday.in/india/story/nitish-kumar-wont-contest-polls-will-devote-time-for-campaigning-rabri-devi-286192-2015-08-03|title=Won't contest Bihar polls, will devote time for campaigning, says Nitish Kumar|date=3 August 2015 |access-date=3 August 2015|archive-date=8 August 2015|archive-url=https://web.archive.org/web/20150808234934/http://indiatoday.intoday.in/story/nitish-kumar-wont-contest-polls-will-devote-time-for-campaigning-rabri-devi/1/455939.html|url-status=live}}</ref><ref>{{cite web|url=http://economictimes.indiatimes.com/news/politics-and-nation/wont-contest-bihar-elections-nitish-kumar/articleshow/48329857.cms|title=Won't contest Bihar elections: Nitish Kumar|access-date=3 August 2015|archive-date=6 August 2015|archive-url=https://web.archive.org/web/20150806022358/http://economictimes.indiatimes.com/news/politics-and-nation/wont-contest-bihar-elections-nitish-kumar/articleshow/48329857.cms|url-status=live}}</ref> Kumar was sworn in as Chief Minister on 20 November 2015 for a record fifth time and Lalu Prasad's younger son [[Tejashwi Yadav]] became [[Deputy Chief Minister of Bihar]].<ref name="TOI"/>
+
+Kumar's campaign was managed by [[Prashant Kishor]]'s Indian Political Action Committee (I-PAC) who were hired to manage the campaign for JD(U).<ref>{{Cite news|url=https://www.news18.com/news/politics/how-ipac-made-it-click-for-nitish-kumar-in-bihar-1162279.html|title=How IPAC made it click for Nitish Kumar in Bihar|work=News18|access-date=29 September 2018|archive-date=29 September 2018|archive-url=https://web.archive.org/web/20180929155935/https://www.news18.com/news/politics/how-ipac-made-it-click-for-nitish-kumar-in-bihar-1162279.html|url-status=live}}</ref> I-PAC designed the campaign strategy which included reaching out to a larger set of voters through innovative campaigns, including sending hundreds of branded cycles for outreach,<ref>{{Cite news|url=https://www.thequint.com/news/politics/how-prashant-kishors-team-swung-the-elections-for-nitish-kumar|title=How Prashant Kishor's Team Swung the Elections for Nitish Kumar|work=The Quint|access-date=29 September 2018|language=en|archive-date=29 September 2018|archive-url=https://web.archive.org/web/20180929155655/https://www.thequint.com/news/politics/how-prashant-kishors-team-swung-the-elections-for-nitish-kumar|url-status=live}}</ref> Har Ghar Dastak (door-to-door outreach)<ref>{{Cite news|url=https://indianexpress.com/article/india/india-others/sunday-story-the-leader-and-his-machine/|title=Sunday Story: The Leader and his machine|date=5 July 2015|work=The Indian Express|access-date=29 September 2018|language=en-US|archive-date=29 September 2018|archive-url=https://web.archive.org/web/20180929210039/https://indianexpress.com/article/india/india-others/sunday-story-the-leader-and-his-machine/|url-status=live}}</ref> and the DNA campaign.<ref>{{Cite news |last=Murty |first=B Vijay |date=8 November 2015 |title=Prashant Kishor: Man behind Modi LS campaign crafts Nitish win |language=en |work=Hindustan Times |url=https://www.hindustantimes.com/india/prashant-kishor-man-behind-modi-ls-campaign-crafts-nitish-win/story-fgqyNqnz6MSVwerb86OHdJ.html |access-date=29 September 2018 |archive-date=29 September 2018 |archive-url=https://web.archive.org/web/20180929155634/https://www.hindustantimes.com/india/prashant-kishor-man-behind-modi-ls-campaign-crafts-nitish-win/story-fgqyNqnz6MSVwerb86OHdJ.html |url-status=live }}</ref>[[Bihar Excise (Amendment) Act, 2016]]
+On 26 November 2015, [[Chief Minister of Bihar|Bihar Chief Minister]] Nitish Kumar announced that alcohol would be banned in the state from 1 April 2016.<ref name=ndtvbihar>{{cite web|url=http://www.ndtv.com/india-news/take-steps-for-alcohol-ban-in-bihar-from-april-nitish-kumar-to-officials-1247852|title=Alcohol Ban in Bihar from April Next Year, Says Chief Minister Nitish Kumar|date=26 November 2015|work=NDTV.com|access-date=18 May 2016}}</ref> Kumar officially declared the total ban on 5 April 2016, and said in a press conference, "All type of liquor will be banned in the state from today. Sale [and consumption] of any type of alcohol in hotels, bars, clubs and any other place will be illegal from today onwards."<ref>{{cite news|last1=Agnihotri|first1=Sanjana|title=What led to an early liquor ban in Bihar? Why did it fail earlier?|url=https://www.indiatoday.in/fyi/story/liquor-ban-bihar-nitish-kumar-dry-state-316617-2016-04-06|access-date=7 April 2016|work=India Today}}</ref> Violating the law carries a penalty of 5 years to 10 years imprisonment.<ref>{{cite web|url=http://www.thestatesman.com/mobi/news/latest-headlines/bihar-liquor-ban-7-from-gujarat-up-jailed/139094.html|title=Bihar liquor ban: 7 from Gujarat, UP jailed|website=[[The Statesman (India)|The Statesman]]|access-date=18 May 2016|archive-date=6 May 2016|archive-url=https://web.archive.org/web/20160506054833/http://www.thestatesman.com/mobi/news/latest-headlines/bihar-liquor-ban-7-from-gujarat-up-jailed/139094.html|url-status=dead}}</ref>
+
+=== Sixth term (2017–2020) ===
+{{main|Sixth Nitish Kumar ministry}}
+
+[[File:The Prime Minister, Shri Narendra Modi visiting the Bihar Museum, in Patna on October 14, 2017. The Chief Minister of Bihar, Shri Nitish Kumar is also seen.jpg|thumb|Chief Minister of Bihar Nitish Kumar with Prime Minister [[Narendra Modi]] in 2017]]
+
+When corruption charges were levelled against [[Tejashwi Yadav]], the Deputy Chief Minister, Kumar asked for him to resign from the cabinet. The [[Rashtriya Janata Dal]] refused to do so, and therefore Kumar resigned on 26 July 2017, thus ending the Grand Alliance.<ref name="TOI"/> He joined the principal opposition, the [[National Democratic Alliance|NDA]], and came back to power within a few hours with Sushil Modi as deputy.<ref>{{Cite news|url=http://indianexpress.com/article/india/nitish-kumar-resigns-as-bihar-chief-minister-tejashwi-yadav-lalu-yadav-grand-alliance-jdu-meeting-governor-4768045/|title=Nitish Kumar resigns as Bihar Chief Minister, says had become 'difficult for me to work'|date=26 July 2017|work=The Indian Express|access-date=26 July 2017|archive-date=26 July 2017|archive-url=https://web.archive.org/web/20170726153636/http://indianexpress.com/article/india/nitish-kumar-resigns-as-bihar-chief-minister-tejashwi-yadav-lalu-yadav-grand-alliance-jdu-meeting-governor-4768045/|url-status=live}}</ref>
+
+=== Seventh term (2020–2022) ===
+{{main|Seventh Nitish Kumar ministry}}
+
+Capitalising on his 15 years consecutive terms as Chief Minister, Kumar highlighted various achievements and developments and listed various schemes carried out by his government and finally managed to get over a tightly contested election. NDA managed to get majority in Legislature Assembly by winning 125 seats as compared to Mahagathbandhan's 110 seats.<ref>{{Cite web |date=11 November 2020 |title=NDA retains power in Bihar with 125 seats |url=https://www.thehindubusinessline.com/news/nda-retains-power-in-bihar-elections/article33071525.ece |access-date=9 August 2022 |website=www.thehindubusinessline.com |language=en |archive-date=9 August 2022 |archive-url=https://web.archive.org/web/20220809142336/https://www.thehindubusinessline.com/news/nda-retains-power-in-bihar-elections/article33071525.ece |url-status=live }}</ref> He was sworn in as Bihar Chief Minister for seventh time in 20 years in the presence of top leaders of NDA.<ref>{{cite news |title=Nitish Kumar sworn in as Bihar Chief Minister for the seventh time in 20 years |url=https://theprint.in/politics/nitish-kumar-sworn-in-as-bihar-chief-minister-for-the-seventh-time-in-20-years/545540/ |access-date=22 February 2021 |publisher=ThePrint |date=16 November 2020 |archive-date=6 August 2022 |archive-url=https://web.archive.org/web/20220806221254/https://theprint.in/politics/nitish-kumar-sworn-in-as-bihar-chief-minister-for-the-seventh-time-in-20-years/545540/ |url-status=live }}</ref>
+
+On 8 December 2020, his deputy [[Sushil Kumar Modi]] was elected unopposed to the [[Rajya Sabha]] from [[Bihar]] to fill the vacant seat after the demise of [[Ram Vilas Paswan]].<ref>{{Cite news|url = https://timesofindia.indiatimes.com/india/sushil-modi-gets-elected-unopposed-to-rajya-sabha/articleshow/79610448.cms|title = Sushil Modi gets elected unopposed to Rajya Sabha &#124; India News|website = [[The Times of India]]| date=7 December 2020 |access-date = 8 December 2020|archive-date = 8 December 2020|archive-url = https://web.archive.org/web/20201208025954/https://timesofindia.indiatimes.com/india/sushil-modi-gets-elected-unopposed-to-rajya-sabha/articleshow/79610448.cms|url-status = live}}</ref> So, Nitish resigned on 16 August 2020 and returned as Chief Minister with his new deputies [[Tarkishore Prasad]] and [[Renu Devi]].<ref>{{Cite news|url=https://www.shethepeople.tv/news/renu-devi-from-extremely-backward-caste-becomes-first-woman-deputy-cm-of-bihar/?__twitter_impression=true|title= Renu Devi From Extremely Backward Caste Becomes First Woman Deputy CM Of Bihar|website=She The People}}</ref><ref>{{Cite web|url=https://www.timesnownews.com/india/bihar/article/renu-devi-bihars-first-woman-deputy-cm-is-rss-womens-wing-leader-bjps-counterweight-to-nitishs-clout/683526|title= Renu Devi, Bihar's first woman Deputy CM is RSS women's wing leader; BJP's counterweight to Nitish's clout|website= Times Now|date= 18 November 2020|language=en |access-date=18 November 2020}}</ref><ref>{{Cite web|url=https://www.indiatvnews.com/elections/news-who-is-renu-devi-bihar-bjp-deputy-chief-minister-665114|title= Who is Renu Devi: BJP's surprise pick as Bihar's deputy Chief Minister|website= India Tv|date= 16 November 2020|language=en |access-date=16 November 2020}}</ref><ref>{{Cite web|url=https://www.femina.in/trending/achievers/meet-renu-devi-first-woman-to-be-deputy-cm-of-bihar-177881.html|title= Meet Renu Devi, First Woman To Be Deputy CM Of Bihar|website= Femina|language=hi |access-date=17 November 2020}}</ref>                  
+                           
+On 9 August 2022, Kumar resigned as chief minister and removed his party from the NDA, announcing that his party had rejoined the Mahagathbandhan, and would form a governing coalition with the RJD and INC.<ref name="bihar_jd_u">{{cite news |url=https://www.hindustantimes.com/india-news/bihar-jd-u-rjd-congress-realign-after-two-months-of-secret-discussions-101660071006846.html |title=Bihar: JD(U), RJD, Congress realign after two months of secret discussions |date=10 August 2022 |access-date=10 August 2022 |website=[[The Hindustan Times]] |archive-date=9 August 2022 |archive-url=https://web.archive.org/web/20220809205143/https://www.hindustantimes.com/india-news/bihar-jd-u-rjd-congress-realign-after-two-months-of-secret-discussions-101660071006846.html |url-status=live }}</ref>
+
+=== Eighth term (2022–2024) ===
+{{main|Eighth Nitish Kumar ministry}}
+
+[[File:Nitish Kumar inaugurating caste based census in 2023 part 2.jpg|thumb|Nitish Kumar inaugurating the second phase of caste based survey in his ancestral village of Bakhtiarpur, with his family members]]
+
+On 9 August 2022, Kumar broke the alliance with the BJP and resigned as chief minister and revoked his party from the NDA, announcing that his party had rejoined the [[Mahagathbandhan (Bihar)|Mahagathbandhan]], comprising [[Rashtriya Janata Dal|RJD]], [[Indian National Congress|INC]], [[Communist Party of India (Marxist)|CPI]] and other independents, and would form a governing coalition. On 10 August he sworn in as the chief minister of the state for the eighth time in 22 years with Tejaswini as his deputy.<ref name="bihar_jd_u" /> [[Bihar caste-based survey 2023]] started in his sixth term.<ref>{{cite news|url= https://timesofindia.indiatimes.com/t10-january-21-2023/6-let-the-caste-count-begin/articleshow/97181146.cms|title= Let the caste count begin|newspaper= The Times of India|date= 20 January 2023|access-date= 16 April 2023|archive-date= 20 March 2023|archive-url= https://web.archive.org/web/20230320103836/https://timesofindia.indiatimes.com/t10-january-21-2023/6-let-the-caste-count-begin/articleshow/97181146.cms|url-status= live}}</ref>
+
+During this term, in January – February 2023, Kumar initiated his Samadhan Yatra, an outreach campaign, through which he visited various localities of the thirty eight districts of the state of Bihar. The primary motive behind these visits was overseeing the status of various state government developmental schemes and expediting their implementation on ground. During these visits, he was accompanied by his deputy [[Tejashwi Yadav|Tejaswi Yadav]] and occasionally his cabinet ministers, when required.<ref>{{cite web|url=https://www.indiatoday.in/india/story/bihar-chief-minister-nitish-kumar-concludes-his-statewide-samadhan-yatra-2335789-2023-02-16|title=Nitish Kumar concludes his statewide Samadhan Yatra|date=16 February 2023 |accessdate=26 September 2023}}</ref>
+
+On 8 November 2023, the Bihar Assembly adjourned amidst protests by the opposition BJP demanding the resignation of Chief Minister Nitish Kumar following his controversial remarks about women's education and population control.<ref>{{Cite web |title=Nitish Kumar sex remark: PM Modi says CM has 'no shame' as latter takes his words back |url=https://www.wionews.com/india-news/nitish-kumar-sex-remark-pm-modi-says-cm-has-no-shame-as-latter-takes-his-words-back-656545 |access-date=8 November 2023 |website=WION |date=8 November 2023 |language=en-us}}</ref> Kumar expressed regret for any offence his comments may have caused. Prime Minister [[Narendra Modi]] criticised Kumar, accusing him of having no shame and insulting women, without directly naming him. Kumar apologised, retracting his statements and reaffirming his support for women's education and empowerment. A complaint was also filed against Kumar for his remarks, with a hearing set for 25 November 2023. Meanwhile, women's organisations condemned the remarks, and the former Chief Minister of Bihar, [[Rabri Devi]], defended Kumar, suggesting the comments were a slip of the tongue.<ref>{{Cite news |date=8 November 2023 |title=Women education remark {{!}} Bihar CM Nitish Kumar apologises |language=en-IN |work=The Hindu |url=https://www.thehindu.com/news/national/other-states/women-education-remark-bihar-cm-nitish-kumar-apologises/article67512000.ece |archive-url=https://web.archive.org/web/20231108123754/https://www.thehindu.com/news/national/other-states/women-education-remark-bihar-cm-nitish-kumar-apologises/article67512000.ece |url-status=live |archive-date=8 November 2023 |access-date=8 November 2023 |url-access=limited |issn=0971-751X}}</ref>
+ 
+On 28 January 2024, Kumar resigned as chief minister and rejoined NDA.<ref>{{Cite web |date=28 January 2024 |title=Nitish Kumar resigns as Bihar CM after meeting governor, set to join BJP-led NDA |url=https://www.hindustantimes.com/india-news/nitish-kumar-resigns-as-bihar-cm-after-meeting-governor-may-join-bjp-led-nda-101706419257853.html |access-date=28 January 2024 |website=Hindustan Times |language=en}}</ref>
+
+=== Ninth term (2024–2025) ===
+{{main|Ninth Nitish Kumar ministry}}
+
+On 28 January, Kumar resigned as the chief minister and broke the [[Mahagathbandhan (Bihar)|Mahagathbandhan]] alliance with [[Rashtriya Janata Dal|RJD]] and [[Indian National Congress|Congress]], and rejoined the [[BJP]]-led [[National Democratic Alliance|NDA]] alliance sparking a [[2024 Bihar political crisis|political crisis]].<ref name=":1" /> On the same day, he was sworn in as the Chief Minister for the ninth time in 24 years.<ref name="hindustantimes.com"/> On 21 March 2025, a petition was filed against him in a Bihar court for allegedly disrespecting the national anthem during a public event.<ref>{{Cite news |date=21 March 2025 |title='Brought disrepute to the state': Petition filed against Bihar CM Nitish Kumar in court for 'disrespecting' national anthem |url=https://timesofindia.indiatimes.com/india/brought-disrepute-to-the-state-petition-filed-against-bihar-cm-nitish-kumar-in-court-for-disrespecting-national-anthem/articleshow/119301062.cms |access-date=21 March 2025 |work=The Times of India |issn=0971-8257}}</ref> Samrat Chaudhary and Vijay Sinha sworn as his deputies.
+
+=== Tenth term (2025–2026) ===
+{{main|Tenth Nitish Kumar ministry}}
+
+On 20 November 2025, Kumar took oath as the Chief Minister of Bihar for the 10th time along with 26 Ministers, including one Muslim and three women following the ruling alliace's landslide victory in the assembly elections.<ref>{{cite news |url=https://www.thehindu.com/news/national/bihar/nitish-kumar-sworn-in-as-bihar-cm-26-ministers-take-oath-including-one-muslim-andthreewomen/article70302158.ece |archive-url=https://web.archive.org/web/20251120090104/https://www.thehindu.com/news/national/bihar/nitish-kumar-sworn-in-as-bihar-cm-26-ministers-take-oath-including-one-muslim-andthreewomen/article70302158.ece |url-status=live |archive-date=20 November 2025 |title=Nitish Kumar sworn in as Bihar CM, 26 Ministers take oath, including one Muslim and three women |work=The Hindu|url-access=limited |date=20 November 2025}}</ref> His deputies [[Samrat Chaudhary]] and [[Vijay Kumar Sinha]] were re-elected as the deputy CM.
+
+A video of Kumar pulling down a Muslim female's veil during a ceremony which confirmed her appointment as a doctor of alternative medicine on 15 December 2025 went viral,<ref>{{Cite web |date=18 December 2025 |title=Uproar in India over Bihar chief minister pulling down Muslim woman's hijab |url=https://www.aljazeera.com/news/2025/12/18/uproar-in-india-over-bihar-chief-minister-pulling-down-muslim-womans-hijab |access-date=25 December 2025 |website=Al Jazeera |language=en}}</ref> and this incident caused widespread condemnation from various political parties.<ref>{{Cite news |last=Bhelari |first=Amit |date=15 December 2025 |title=RJD slams Nitish Kumar after video shows Bihar CM removing woman's hijab |url=https://www.thehindu.com/news/national/bihar/rjd-slams-nitish-after-video-shows-cm-removing-womans-hijab/article70399478.ece |archive-url=https://web.archive.org/web/20260112181847/https://www.thehindu.com/news/national/bihar/rjd-slams-nitish-after-video-shows-cm-removing-womans-hijab/article70399478.ece |url-status=live |archive-date=12 January 2026 |access-date=17 December 2025 |work=The Hindu |language=en-IN |url-access=limited |issn=0971-751X}}</ref><ref>{{Cite news |date=16 December 2025 |title=Kashmir parties slam Bihar CM Nitish Kumar over removing veil of a female doctor |url=https://www.thehindu.com/news/national/jammu-and-kashmir/kashmir-parties-slam-bihar-cm-nitish-kumar-over-removing-veil-of-a-female-doctor/article70403582.ece |archive-url=https://web.archive.org/web/20251216223320/https://www.thehindu.com/news/national/jammu-and-kashmir/kashmir-parties-slam-bihar-cm-nitish-kumar-over-removing-veil-of-a-female-doctor/article70403582.ece |url-status=live |archive-date=16 December 2025 |access-date=17 December 2025 |work=The Hindu |language=en-IN |url-access=limited |issn=0971-751X}}</ref><ref>{{Cite news |date=17 December 2025 |title=Nitish Kumar hijab video row: SP leader files complaint against Bihar CM, UP minister Sanjay Nishad; strict action sought |url=https://timesofindia.indiatimes.com/city/patna/nitish-kumar-hijab-video-row-sp-leader-files-complaint-against-bihar-cm-up-minister-sanjay-nishad-strict-action-sought/articleshow/126029130.cms |access-date=17 December 2025 |work=The Times of India |issn=0971-8257}}</ref><ref>{{Cite news |agency=PTI |date=16 December 2025 |title=Nitish was being fatherly when he pulled hijab off doctor's face: Bihar Minister |url=https://www.thehindu.com/news/national/bihar/nitish-was-being-fatherly-when-he-pulled-hijab-off-doctors-face-bihar-minister/article70403640.ece |archive-url=https://web.archive.org/web/20251216153707/https://www.thehindu.com/news/national/bihar/nitish-was-being-fatherly-when-he-pulled-hijab-off-doctors-face-bihar-minister/article70403640.ece |url-status=live |archive-date=16 December 2025 |access-date=17 December 2025 |work=The Hindu |language=en-IN |url-access=limited |issn=0971-751X}}</ref> The doctor eventually joined 4 weeks after the controversy.<ref>{{Cite web |title=Nitish Kumar-Hijab Row: AYUSH Doctor Misses Last Day to Join Service |url=https://thewire.in/politics/nitish-kumar-hijab-row-ayush-doctor-misses-last-day-to-join-service |access-date=25 December 2025 |website=The Wire |language=en}}</ref>
+
+After Kumar announced his pending resignation in March 2026, his son [[Nishant Kumar (politician)|Nishant]] joined the JD(U); this was seen as a departure from his previous policy of anti-dynasticism.<ref>{{Cite web|url=https://www.oneindia.com/india/who-is-nishant-kumar-education-personal-life-and-possible-political-role-8020017.html|title=Who Is Nishant Kumar: Education, Personal Life and Possible Political Role|first=Gaurav|last=Sharma|date=8 March 2026|website=oneindia.com}}</ref> Nishant was inducted in the [[Choudhary ministry]] as health minister.<ref>{{cite web |title=Nishant Kumar, son of JD(U) chief Nitish Kumar, to join Bihar CM Samrat Choudhary's cabinet |url=https://www.hindustantimes.com/india-news/nishant-kumar-son-of-jdu-chief-nitish-kumar-to-join-bihar-cm-samrat-choudharys-cabinet-101778065134222.html|access-date=7 May 2026 |website=Hindustan Times|language=en-in}}</ref><ref>{{cite web |title=Bihar Cabinet expansion today: Nishant Kumar likely to be inducted; heavy security across Patna|url=https://www.thestatesman.com/india/bihar-cabinet-expansion-today-nishant-kumar-likely-to-be-inducted-heavy-security-across-patna-1503590868.html|access-date=7 May 2026 |website=The Statesman|language=en-in}}</ref><ref>{{cite web |title=Nishant Kumar May Join Bihar Cabinet Tomorrow. How It Happened|url=https://www.ndtv.com/india-news/nishant-kumar-may-join-bihar-cabinet-tomorrow-how-it-happened-11458354 |access-date=7 May 2026 |website=NDTV|language=en-in}}</ref>
+
+==Issues surrounding mental health==
+
+Allegations and rumours about failing mental health of Nitish Kumar have long been in circulation, based primarily on his behavioural aspects on many public occasions, many of which have also hit media limelights. While his political opponents question his mental health, his supporters call it entirely baseless.<ref>{{cite web |title="Nitish Kumar Not Mentally, Physically Fit": Prashant Kishor Doubles Down|url=https://www.ndtv.com/india-news/prashant-kishor-exclusive-pk-doubles-down-says-nitish-kumar-not-mentally-physically-fit-9662241 |access-date=7 May 2026 |website=NDTV|language=en-in}}</ref><ref>{{cite web |title=Is Bihar Chief Minister Nitish Kumar Facing Mental Health Crisis? |url=https://twocircles.net/2025may28/452037.html|access-date=7 May 2026 |website=Two Circles|language=en-in}}</ref><ref>{{cite web |title=Questions over Bihar CM Nitish Kumar's mental health after he pulls down doctor's hijab |url=https://www.newindianexpress.com/videos/videos-nation/2025/Dec/16/questions-over-bihar-cm-nitish-kumars-mental-health-after-he-pulls-down-doctors-hijab |access-date=7 May 2026 |website=New Indian Express|language=en-in}}</ref><ref>{{cite web |title=Nitish Kumar mentally unfir|url=https://timesofindia.indiatimes.com/india/nitish-kumar-mentally-unfit-impossible-pm-modi-unaware-prashant-kishors-big-charge-against-bihar-cm/articleshow/119371412.cms|access-date=7 May 2026 |website=The Times of India|language=en-in}}</ref><ref>{{cite web |title=Oppositon [sic] Questions Nitish Kumar's 'Mental Health' As He Pulls Doctor's Hijab |url=https://www.thequint.com/news/breaking-news/nitish-kumar-pulls-doctor-hijab-mental-health-rjd-opposition|access-date=7 May 2026 |website=The Quint|language=en-in}}</ref><ref>{{cite web |title=Nitish Kumar bumbles at PM's rally, detractors question his mental health |url=https://www.moneycontrol.com/news/business/nitish-kumar-bumbles-at-pms-rally-detractors-question-his-mental-health-12593171.html |access-date=7 May 2026 |website=Money Control|language=en-in}}</ref>
+
+== Policies ==
+
+=== Law and order reform ===
+
+[[File:Nitish Kumar inspecting Sardar Patel Bhavan with police officials.jpg|thumb|300px|Nitish Kumar in conversation with higher police officials of state, while inspecting Sardar Patel Bhavan, Patna]]
+
+One of the biggest challenges before Kumar after becoming Chief Minister, during his first term, was deteriorated law and order situation of the state. There were many organised criminal gangs active in the state, and [[kidnapping]] was rampant. Besides this, the challenge of [[Naxalite–Maoist insurgency|left wing extremism]] in some of the backward areas of the state was also persisting for a long time. Kumar brought the [[Arms Act, 1959|Arms Act]], and special courts were set up to expedite the process of conviction of those held under this act. Bringing of the Arms Act and stringent implementation brought two-way benefits for the Government; first, it became easy for the police to arrest a criminal and second, the use of lethal weapons became prohibited.<ref name="Singh Santosh">{{cite book|url=https://books.google.com/books?id=SVu8CgAAQBAJ&pg=PT239|pages=239–241|last=Singh|first=Santosh|year=2015|title=Ruled Or Misruled: Story and Destiny of Bihar|place=India|publisher=[[Bloomsbury Publishing]]|isbn=9789385436420|access-date=14 March 2023|archive-date=16 April 2023|archive-url=https://web.archive.org/web/20230416110120/https://books.google.com/books?id=SVu8CgAAQBAJ&pg=PT239|url-status=live}}</ref>
+
+Kumar also recruited the retired [[Indian Army|army officials]] and soldiers to create a special wing of Police called Special Auxiliary Police (SAP), in order to deal with the [[Naxalite–Maoist insurgency|Maoist challenge]] in the state. It brought some kind of economic engagement for the retired military personnel, and at the same time, made available professionally trained [[commando]]s for the [[Bihar Police]] at low budgetary expense. These commandos were better than the [[police constable]]s recruited by the state, in order to deal with the extremists. They just needed a special category of weapons, which was provided by the state under Kumar. The retired [[intelligence officer]]s were also recruited to form an investigation department, called "Special Vigilance Unit" (SVU). This body dealt with the offences at the level of high level government officials. For acquisition of property of the accused during trial, ''Bihar Special Court Act 2009'' was brought, which became effective since 2010. The SVU remained a successful idea in dealing with corruption at the higher level of [[bureaucracy]]. One of the first case before it was the trial of former [[Director General of Police]], Narayan Mishra, who was held for several corruption charges against him.<ref name="Singh Santosh"/>
+
+In order to recruit only the qualified candidates in the state Police, the reform in recruitment examination was also brought. Kumar introduced the "Carbon Copy system" in the written examination, which was to be held to recruit the new entrants. In order to prevent tampering of the examination copy, the original copy marked by the candidate was sent directly to the strong room after the examination. The evaluators used to get only the Carbon Copy, and in case of any discrepancy, the original copy was matched with the Carbon Copy evaluated by the evaluators. Further, a permanent recruitment examination was also made compulsory and the physical examination was made qualifying in determining merit, for selection to [[constabulary]]. In the tenure of Chief Ministers prior to Kumar, only physical examination was deciding factor in selecting the constables. This system was prone to [[corruption]] and [[Cronyism|favoritism]].<ref name="Singh Santosh"/>
+
+The push to the [[speedy trial]] under Kumar's government brought results within a short period of time, and in 2006 itself, a total of 6,839 offenders were convicted. There witnessed a massive drop in cases registered under the Arms act in the forthcoming terms of Kumar as the Chief Minister. It declined to just 495 by the end of 2010 from 1609 in 2006. According to one opinion, the massive decline was a result of fleeing of many criminals from the state, in order to seek refuse in the [[terai]] region of [[Nepal]] as well as eschewing of crime by others to become [[good samaritan]]s.<ref>{{cite book|url=https://books.google.com/books?id=rT2xWp_iTCYC&pg=PA240|page=|last=Sinha|first=Arun|year=2011|title=Nitish Kumar and the Rise of Bihar|place=India|publisher=Viking|isbn=9780670084593|access-date=14 March 2023|archive-date=16 April 2023|archive-url=https://web.archive.org/web/20230416110127/https://books.google.com/books?id=rT2xWp_iTCYC&pg=PA240|url-status=live}}</ref>
+
+[[File:Nitish Kumar and Tejaswi Yadav inaugurating Bihar Police office.jpg|thumb|Nitish Kumar and Tejaswi Yadav inaugurating the office building of Bihar Police in 2023.]]
+Kumar's government also took step to empower the [[District Magistrate]] to apprehend the officials taking bribe in order to reduce corruption. One of the major problem of the prison system of Bihar was laxity available to criminals to operate cell phones from the jail. Many a time, organised crime were planned from within the premise of Bihar's prison. The government took step to fix [[Mobile phone jammer]]s in jails, to prohibit the gangsters from operating cell phones. Bihar also actively enforced the All India Prison reforms program, outlined by [[Supreme Court of India]] in a judgement, in order to reform the entire operating system of jails. It included reducing the number of inmates to be included in a particular prison, a step, which was necessary to prevent the overcrowding.<ref>{{cite book|url=https://books.google.com/books?id=0_bzCAAAQBAJ&pg=PT178|pages=178–180|last=Rao|first=M G|year=2015|title=The Making of Miracles in Indian States: Andhra Pradesh, Bihar, and Gujarat|place=United States|publisher=[[Oxford University Press]]|isbn=978-0-19-023664-9|access-date=14 March 2023|archive-date=8 April 2023|archive-url=https://web.archive.org/web/20230408074122/https://books.google.com/books?id=0_bzCAAAQBAJ&pg=PT178|url-status=live}}</ref>
+
+In order to break the link of the prisoners with the jail authorities, Kumar's government took step like periodically transferring the dreaded criminals, who were convicted in large number of criminal cases from one prison to more secure cells located in [[Bhagalpur]] and [[Beur Central Jail|Beur]]. One of the significant example of this include, the transfer of Ajay Kanu, a [[naxalite]], who was prime accused in "[[2005 Jahanabad prison attack|2005 Jahanabad Jail Break case]]", to Beur Jail. In 2022, gangsters like [[Rakesh Mahto]], who was leader of crime syndicate being organised from [[Muzaffarpur]], was also transferred from Muzaffarpur to Bhagalpur Jail, in a high security [[Prison cell]].<ref>{{cite web|url=https://www.jagran.com/bihar/bhagalpur-jehanabad-jailbreak-case-mastermind-hardcore-naxalite-ajay-kanu-now-in-patna-beur-jail-sent-secretly-from-bhagalpur-22774634.html|title=जहानाबाद जेलब्रेक कांड : मास्टरमाइंड हार्डकोर नक्सली अजय कानू अब पटना बेऊर जेल में, भागलपुर से गोपनीय तरीके से भेजा|website=Dainik Jagaran|accessdate=13 March 2023|archive-date=13 March 2023|archive-url=https://web.archive.org/web/20230313175807/https://www.jagran.com/bihar/bhagalpur-jehanabad-jailbreak-case-mastermind-hardcore-naxalite-ajay-kanu-now-in-patna-beur-jail-sent-secretly-from-bhagalpur-22774634.html|url-status=live}}</ref> Other example, which is part of this routine procedure is of [[Rashtriya Janata Dal]] Member of [[Bihar Legislative Council]], [[Ritlal Yadav]], who had numerous cases of [[extortion]] and murder against him.<ref>{{cite web|url=https://www.telegraphindia.com/bihar/shift-order-for-44-beur-jail-inmates/cid/1310903|title=Shift order for 44 Beur jail inmates|website=The Telegraph|accessdate=13 March 2023|archive-date=13 March 2023|archive-url=https://web.archive.org/web/20230313181012/https://www.telegraphindia.com/bihar/shift-order-for-44-beur-jail-inmates/cid/1310903|url-status=live}}</ref> D.N Gautam, who served as Director General of [[Bihar Police]], stated in his autobiography that Nitish Kumar was instrumental in improving the law and order situation in the state of Bihar. Gautam compared the tenures of Kumar's predecessors and has mentioned that in the 1980s, politicians used to come out in support of criminals openly. When Gautam was serving as Rohtas SP and Shahabad Range DIG, he mentions that at least six Members of [[Bihar Legislative Assembly]] had extended patronage to dreaded dacoit gangs of [[Rohtas Plateau|Kaimur hills]], and they were strictly opposed to any sort of police action against dacoit Ramchandra Koeri, who operated out of Kaimur hills in [[Rohtas district]]. Gautam also mentions that though Kumar had kept his proposal of creation of 'Anti Terrorist Squad' in abeyance, after the Bodhgaya blasts, it was established expeditiously.<ref>{{cite web|url=https://indianexpress.com/article/cities/patna/growing-mass-appeal-prevented-lalu-police-reforms-nitish-shot-down-ats-former-bihar-dgp-7946082/|title=Growing mass appeal and hangers-on prevented Lalu from effecting police reforms, Nitish shot down ATS: Former Bihar DGP|website=Indian express|date=31 May 2022 |accessdate=27 July 2023|archive-date=27 July 2023|archive-url=https://web.archive.org/web/20230727192039/https://indianexpress.com/article/cities/patna/growing-mass-appeal-prevented-lalu-police-reforms-nitish-shot-down-ats-former-bihar-dgp-7946082/|url-status=live}}</ref>
+
+===Consolidation of Extremely Backward Castes===
+[[File:Samrat Chaudhary and Nitish Kumar participated in Rajya Sabha nomination of Upendra Kushwaha.jpg|thumb|Nitish Kumar with Deputy Chief Minister of Bihar Samrat Chaudhary participating in nomination of [[Upendra Kushwaha]] to Rajya Sabha.]]
+Kumar had dual challenge of keeping his core political base of [[Koeri]]s, [[Kurmi]]s and Extremely Backward Castes together with a section of upper castes. The [[National Democratic Alliance]], of which Kumar's party was a part, was relying upon the support of a section of upper caste. The share of this section in the political power structure was making it difficult for Kumar to carry on his program of [[social justice]], specially with respect to consolidation of 'Extremely Backward Castes' (EBC). This group comprised the lower backwards– the castes other than the Koeri, Kurmi, Yadav and Bania. Kumar's government brought the idea of 50% reservation for the women in the [[Panchayati raj in India|Panchayati Raj]] institutions at all level. This plan also included 20% reservation in these bodies for the members of Extremely Backward Castes. These quotas, which were given separately to already existing quotas for [[Schedule Caste]]s and [[Schedule Tribe]]s in local bodies, led to political consolidation of Extremely Backward Castes.<ref name=Sammdar>{{cite book|isbn=978-1317125389|title=Government of Peace Social Governance Security and the Problematic of Peace|date=3 March 2016 |url=https://books.google.com/books?id=Ew2rCwAAQBAJ&pg=PA197|publisher=Taylor & Francis|language=English|editor=Ranabir Samaddar|pages=197–198|access-date=11 April 2023|archive-date=11 April 2023|archive-url=https://web.archive.org/web/20230411184709/https://books.google.co.in/books?id=Ew2rCwAAQBAJ&pg=PA197&dq=|url-status=live}}</ref>
+
+The reservation to this section of society brought a massive increase in their representation in the three tier Panchayati Raj system. There were many representatives of the EBCs for the post of [[Mukhi]]ya, Pramukhs of Panchayat Samiti as well as President of [[District council (India)|Zila Parishad]]. The membership of this social group in Panchyat Samiti and Zila Parishad also increased.<ref name=Sammdar/> Kumar's government also announced a scheme of 50% reservation in state judicial services, within this, the EBCs were given 21% share as against the Other Backward Class, which was given 12% share. The Schedule Castes were also given 16% share of this 50% reservation pie. The step was intended to bring more and more candidates from these social groups in lower judiciary.<ref>{{cite web|url=https://www.indiatoday.in/india/story/nitish-cabinet-declares-50-per-cent-reservation-in-bihar-judicial-services-359840-2016-12-27|title=Nitish cabinet declares 50 per cent reservation in Bihar judicial services|website=India Today|date=27 December 2016 |accessdate=12 April 2023|archive-date=12 April 2023|archive-url=https://web.archive.org/web/20230412210734/https://www.indiatoday.in/india/story/nitish-cabinet-declares-50-per-cent-reservation-in-bihar-judicial-services-359840-2016-12-27|url-status=live}}</ref>
+
+In order to strengthen his outreach and acceptability among the members of Extremely Backward Castes, and to expand his voter base beyond his traditional vote bank, Nitish Kumar embarked on a project to promote EBC leaders within his party. In 2005, a less known leader from the [[Kahar]] caste, [[Chandeshwar Prasad]] grabbed his attention and Kumar promoted him by making the head of Extremely Backward Caste wing of his party. He was also given significant positions like those of membership of syndicate of [[Magadh University]]. At the behest of Nitish Kumar, National Democratic Alliance in 2019 projected Prasad as the candidate for Indian General Elections from [[Jahanabad Lok Sabha constituency]], which was believed to be a [[Bhumihar]] caste dominated constituency. But, with the backing of Janata Dal United, Prasad as a NDA candidate was able to defeat Rashtriya Janata Dal leader [[Surendra Prasad Yadav]]. This was first instance in the history of constituency that an Extremely Backward Caste leader was elected from an upper caste dominated constituency.<ref>{{cite web|url=https://indianexpress.com/article/political-pulse/jehanabad-mp-bihar-ambulance-contract-row-nitish-kumar-8680149/|title=Jahanabad MP in Bihar Ambulance contract row|website=Indian express|date=22 June 2023 |accessdate=4 October 2023}}</ref> Prior to 2024 Lok Sabha polls, on the direction of Nitish Kumar, JDU state president [[Umesh Singh Kushwaha]] also launched ''Bheem Samvad'', ''Karpoori Charcha'' and ''Bhaichara Yatra'' (campaigns) to mobilise [[Dalit]]s, Extremely Backward Castes and [[Muslim]]s.<ref>{{cite news|url=https://www.thehindu.com/news/national/nitish-kumars-jdu-launches-three-drives-in-bihar-to-draw-dalit-muslim-ebc-votes-in-2024-lok-sabha-poll/article67166112.ece|archive-url=https://web.archive.org/web/20230806204954/https://www.thehindu.com/news/national/nitish-kumars-jdu-launches-three-drives-in-bihar-to-draw-dalit-muslim-ebc-votes-in-2024-lok-sabha-poll/article67166112.ece|url-status=live|archive-date=6 August 2023|title=Nitish Kumar's JDU launched three drive to draw EBC, Dalit and Muslim votes|website=The Hindu|date=6 August 2023 |accessdate=4 October 2023 |last1=Bhelari |url-access=limited|first1=Amit }}</ref>
+
+===Promotion of sport culture===
+[[File:Samrat Chaudhary and Nitish Kumar at Rajgir Sports Academy.jpg|thumb|Nitish Kumar and Samrat Chaudhary at the Rajgir Sports Academy felicitating sport persons of the state on 29 August 2024.]]
+On 29 August 2024, Kumar inaugurated Rajgir Sports Complex and Cricket stadium, which was built in his tenure with the overall funding of 
+[[₹]] 750 crore. Kumar was joined by Deputy Chief Minister Samrat Chaudhary and Building Construction minister [[Jayant Raj Kushwaha]]. The sport complex was built on 90 acre of land and contained the facilities for more than 23 sports. This was built to realise the vision of Kumar to create a suitable environment for the sport persons of the state to have proper training environment, in order to enhance their performance in the international gaming events. The complex was thus built with world class sporting infrastructure and technology.<ref>{{cite web|url=https://navbharattimes.indiatimes.com/state/bihar/nalanda/cm-nitish-kumar-inspected-the-rajgir-international-cricket-stadium-worth-rs-750-crore-know-the-features/articleshow/112589102.cms|title=750 करोड़ के क्रिकेट स्टेडियम का CM नीतीश ने किया निरीक्षण, 29 अगस्त को उद्घाटन, जानिए खूबियां|website=Navbharat Times|accessdate=2 September 2024}}</ref> It was only in 2007 that Kumar announced that Rajgir will get its own sport stadium. The complex contains a main cricket stadium along with eight smaller stadiums. It contains a world class sports library and training academies.<ref>{{cite web|url=https://www.hindustantimes.com/education/news/bihar-gets-its-first-sports-academy-and-sports-university-cm-nitesh-kumar-inaugurates-facilities-on-sports-day-101724943085066.html|title= Bihar gets its first Sports Academy and Sports University, CM Nitish Kumar inaugurates facilities on sports day|website= Hindustan Times|date= 29 August 2024|accessdate=2 September 2024}}</ref>
+
+Soon after the inauguration by Kumar, [[Asian Hockey Federation]] announced that this state sports academy of Bihar will host the Asian Women's Hockey Championship of 2024.<ref>{{cite web|url=https://theprint.in/india/cm-nitish-kumar-inaugurates-bihar-sports-university-and-academy-at-rajgir/2244436/|title=CM Nitish Kumar inaugurates Bihar sports university and academy at Rajgir |website=The Print|date=29 August 2024 |accessdate=2 September 2024}}</ref>
+
+===Jeevika project for rural livelihood promotion===
+[[File:Nitish Kumar visiting the stalls set up by Jivika Didis.jpg|thumb|CM Nitish Kumar inspecting the stalls set up by Jivika Didis on 2 September 2024.]]
+Nitish Kumar's government launched the Jeevika project also known as Bihar Rural Livelihood Project in 2006-07. This was launched with the support of [[World Bank]]. Under this project the bank accounts of rural women were opened and credit was distributed to them for livelihood generation. The women were trained and work according to their skills was provided to them locally. This was achieved through promotion of small cooperatives consisting of group of up to twelve women. Later, the ambit of work given to women under Jeevika project, who are locally known as Jeevika Didis in Bihar, was expanded to providing financial services in rural areas and acting as banking correspondents (Bank Sakhis) from producing agricultural commodities.<ref>{{cite web|url=https://www.prabhatkhabar.com/state/bihar/central-government-appreciates-jivika-didi-works-started-by-nitish-kumar-in-bihar-skt|title=Bihar: नीतीश कुमार ने वर्ल्ड बैंक से लिया था लोन, अब केंद्र सरकार भी कर रही जीविका दीदियों की तारीफ |website=Prabhat Khabar|date=February 2023 |accessdate=2 September 2024}}</ref>
+
+Kumar government also launched 'Didi Ki Rasoi'. Under this project, women run pantries were opened which were tasked with providing home made fresh food for the schools, hospitals, offices and other places run by state government. Later, states like [[Gujarat]] and [[Karnataka]] also decided to adopt this scheme in their local developmental programmes. The governments of these states thus sent officials to study the implementation of the scheme by the Bihar government.<ref>{{cite web|url=https://www.livehindustan.com/bihar/jivika-didi-rasoi-model-of-nitish-kumar-bihar-to-be-implemened-in-many-states-including-modi-gujrat-201724290190795.html|title=बिहार के इस मॉडल का बजा डंका, नीतीश की जीविका दीदी की रसोई मोदी के गुजरात समेत कई राज्यों में|website=Hindustan|date=22 August 2024 |accessdate=2 September 2024}}</ref>
+
+===Other developmental initiatives===
+[[File:Nitish Kumar and Samrat Chaudhary inaugurating Patna Science City.jpg|thumb|Nitish Kumar and Deputy Chief Minister Samrat Chaudhary inaugurating APJ Abdul Kalam science city in Patna in 2025.]]
+Kumar government also initiated the project to establish a [[Dr. A. P. J. Abdul Kalam Science City|science city]] in the capital city Patna named after former president Dr [[A.P.J Abdul Kalam]]. It was established with the total budget of 889 crores with an aim to explain various scientific principles in a lucid way for the science enthusiasts. Its foundation was laid in 2019 and it completed in 2025.<ref>{{cite web|url=https://timesofindia.indiatimes.com/city/patna/cm-opens-science-city-praises-construction/articleshow/124030402.cms|title= CM opens science city, praises construction|website=The Times of India|accessdate=5 December 2025}}</ref>
+
+In 2025, Kumar also led establishment of [[Buddha Samyak Darshan Museum and Memorial Stupa]] in [[Vaishali district]] of Bihar to celebrate Budhhist culture of the state.<ref>{{cite web|url=https://theprint.in/india/bihar-cm-inaugurates-buddha-samyak-darshan-museum-cum-memorial-stupa-in-vaishali/2706658/|title= Bihar CM inaugurates Buddha Samyak Darshan Museum-cum-Memorial Stupa in Vaishali|website=The Print |accessdate=12 December 2025}}</ref>
+
+==Biographies==
+[[File:Nitish Kumar with Alok Mehta.jpg|thumb|Nitish Kumar during his Samadhan Yatra (reachout campaign to oversee the implementation of schemes) with ministers [[Alok Kumar Mehta]] (left) and [[Sunil Kumar (born 1988)|Sunil Kumar]] (right)]]
+*[[Sankarshan Thakur]] authored ''Single Man: The Life and Times of Nitish Kumar of Bihar''.<ref>{{Cite web |url=http://www.rediff.com/news/slide-show/slide-show-1-when-nitish-cancelled-the-modi-dinner/20140228.htm |title=When Nitish Kumar canceled the Modi dinner |access-date=5 March 2014 |archive-date=5 March 2014 |archive-url=https://web.archive.org/web/20140305104712/http://www.rediff.com/news/slide-show/slide-show-1-when-nitish-cancelled-the-modi-dinner/20140228.htm |url-status=live }}</ref>
+*Arun Sinha has authored a book titled Nitish Kumar ''and The Rise of Bihar''.<ref>{{cite news | url=https://www.thehindu.com/books/the-man-who-transformed-bihar/article3013622.ece | location=Chennai, India | work=The Hindu | first=T. | last=Ramakrishnan | title=The man who transformed Bihar | date=19 March 2012 | access-date=5 March 2014 | archive-date=13 January 2016 | url-access=limited | archive-url=https://web.archive.org/web/20160113190311/http://www.thehindu.com/books/the-man-who-transformed-bihar/article3013622.ece | url-status=live }}</ref>
+
+==Awards and recognition==
+
+* Anuvrat Puraskar, by Shwetambar Terapanthi Mahasabha (Jain organisation), for enforcing total prohibition on liquor in Bihar, 2017
+* JP Memorial Award, Nagpur's Manav Mandir, 2013<ref>{{cite news |url=http://timesofindia.indiatimes.com/home/The-day-Patil-took-oath-of-office-on-Friday-he-honoured-Nitish-with-the-JP-Memorial-Award-on-behalf-of-Nagpurs-Manav-Mandir-/articleshow/19150828.cms |title=The day Patil took oath of office on Friday he honoured Nitish with the JP Memorial Award on behalf of Nagpur's Manav Mandir. |work=The Times of India |date=23 March 2013 |access-date=21 October 2018 |archive-date=22 February 2018 |archive-url=https://web.archive.org/web/20180222054232/https://timesofindia.indiatimes.com/home/The-day-Patil-took-oath-of-office-on-Friday-he-honoured-Nitish-with-the-JP-Memorial-Award-on-behalf-of-Nagpurs-Manav-Mandir-/articleshow/19150828.cms |url-status=live }}</ref>
+* Ranked 77th in ''[[Foreign Policy Magazine]]''{{'}} top 100 global thinkers 2012<ref>{{cite news|title=Nitish Kumar in Foreign Policy's top 100 global thinkers|url=https://www.indiatoday.in/world/americas/story/nitish-kumar-foreign-policy-top-100-global-thinkers-122606-2012-11-25|access-date=14 June 2016|publisher=indiatoday.intoday.in|archive-date=13 August 2016|archive-url=https://web.archive.org/web/20160813120812/http://indiatoday.intoday.in/story/nitish-kumar-foreign-policy-top-100-global-thinkers/1/234869.html|url-status=live}}</ref>
+* [[XLRI]], Jamshedpur Sir Jehangir Ghandy Medal for Industrial & Social Peace 2011<ref>{{cite web |author=Our Bureau |url=http://www.thehindubusinessline.com/industry-and-economy/economy/article1571232.ece |title=Business Line : Industry & Economy / Economy : XLRI to fete Nitish Kumar |publisher=Thehindubusinessline.com |access-date=17 September 2012 |archive-date=6 August 2022 |archive-url=https://web.archive.org/web/20220806221256/https://www.thehindubusinessline.com/economy/ |url-status=live }}</ref>
+* "MSN Indian of the Year 2010"<ref>{{cite web |url=http://news.in.msn.com/national/article.aspx?cp-documentid=4719413 |title=MSN Indian Of The Year: Nitish Kumar |publisher=News.in.msn.com |date=20 December 2010 |access-date=17 September 2012 |archive-url=https://web.archive.org/web/20120615165648/http://news.in.msn.com/national/article.aspx?cp-documentid=4719413 |archive-date=15 June 2012 |url-status=dead }}</ref>
+* [[NDTV Indian of the Year]] – Politics, 2010<ref>{{cite web |author=NDTV Indian of the Year: The winners |url=http://www.ndtv.com/video/shows/indian-of-the-year/ndtv-s-indian-of-the-year-awards-2010-191081 |title=NDTV Indian of the Year: The winners |publisher=NDTV.com |date=18 February 2011 |access-date=17 September 2012 |archive-date=9 August 2016 |archive-url=https://web.archive.org/web/20160809001542/http://www.ndtv.com/video/shows/indian-of-the-year/ndtv-s-indian-of-the-year-awards-2010-191081 |url-status=live }}</ref>
+* ''[[Forbes]]''{{'}} "India's Person of the Year", 2010<ref>{{cite news | url=https://www.forbes.com/2011/01/03/forbes-india-person-of-the-year-nitish-kumar.html | work=Forbes | title=A Person of the Year: Nitish Kumar | date=3 January 2011 | access-date=6 September 2017 | archive-date=8 September 2017 | archive-url=https://web.archive.org/web/20170908192605/https://www.forbes.com/2011/01/03/forbes-india-person-of-the-year-nitish-kumar.html | url-status=live }}</ref>
+* [[CNN-IBN]] "Indian of the Year Award" – Politics, 2010<ref>{{Cite web|url=http://ibnlive.in.com/videos/137243/cnnibn-ioty-in-politics-nitish-kumar.html|title=CNN-IBN IOTY in politics: Nitish Kumar - Videos - Politics - Politics News - IBNLive|website=ibnlive.in.com}}</ref>
+* NDTV Indian of the Year – Politics, 2009<ref>{{cite web |url=http://www.ndtv.com/news/videos/video_player.php?id=1204670 |title=News " Videos |publisher=NDTV |access-date=17 September 2012 |archive-date=28 February 2010 |archive-url=https://web.archive.org/web/20100228163905/http://www.ndtv.com/news/videos/video_player.php?id=1204670 |url-status=live }}</ref>
+* ''Economics Times'' "Business Reformer of the Year 2009"<ref>{{cite news | url=http://economictimes.indiatimes.com/articleshow/4931000.cms | work=The Times Of India | location=India | title=Features | date=25 August 2009 | access-date=23 October 2010 | archive-date=21 February 2018 | archive-url=https://web.archive.org/web/20180221163346/https://economictimes.indiatimes.com/articleshow/4931000.cms | url-status=live }}</ref>
+* Polio Eradication Championship Award 2009, by Rotary International<ref>{{cite news | url=http://timesofindia.indiatimes.com/city/patna/Awards-galore-for-Nitish/articleshow/7153302.cms | work=The Times Of India | location=India | title=Awards galore for Nitish | date=24 December 2010 | access-date=24 December 2010 | archive-date=9 November 2018 | archive-url=https://web.archive.org/web/20181109184404/https://timesofindia.indiatimes.com/city/patna/Awards-galore-for-Nitish/articleshow/7153302.cms | url-status=live }}</ref>
+* [[CNN-IBN]] Great Indian of the Year – Politics, 2008<ref>{{Cite web|url=https://www.news18features.com/indianoftheyear/|archiveurl=https://web.archive.org/web/20110713025026/http://www.indianoftheyear.com/index08.php|url-status=dead|title=Indian of the Year (IOTY) Awards 2025 – CNN-News18 Initiative on News18.com|archivedate=13 July 2011|website=News18}}</ref>
+* The Best [[Chief Minister]],<ref>{{cite web|url=http://ibnlive.in.com/features/rday/stateofthenation/cm.php |title=IBN |publisher=Ibnlive.in.com |access-date=17 September 2012 |url-status=dead |archive-url=https://web.archive.org/web/20120424025902/http://ibnlive.in.com/features/rday/stateofthenation/cm.php |archive-date=24 April 2012 }}</ref> according to the [[CNN-IBN]] and ''[[Hindustan Times]]'' State of the Nation Poll 2007
+
+==Positions held==
+{| class="wikitable"
+|-
+! Period
+! Positions
+! Note
+|-
+|1977
+|Contested first assembly elections on a [[Janata Party]] ticket from [[Harnaut (Vidhan Sabha constituency)|Harnaut]] but lost
+|
+|-
+|1980
+|Contested from [[Harnaut (Vidhan Sabha constituency)|Harnaut]] again, this time on [[Janata Party (Secular)]] ticket. But he lost again.<ref>{{cite web |url=https://www.elections.in/bihar/assembly-constituencies/1980-election-results.html |title=Bihar Assembly Election Results in 1980 |access-date=18 November 2020 |archive-date=12 June 2021 |archive-url=https://web.archive.org/web/20210612193957/https://www.elections.in/bihar/assembly-constituencies/1980-election-results.html |url-status=live }}</ref> 
+|
+|-
+|1985–89
+|Member, Bihar Legislative Assembly, from [[Harnaut (Vidhan Sabha constituency)|Harnaut]]
+|1st term in Legislative Assembly
+|-
+|1986–87
+|Member, Committee on Petitions, [[Bihar Legislative Assembly]]
+|
+|-
+|1987–88
+|President, Yuva Lok Dal, [[Bihar]]
+|
+|-
+|1987–89
+|Member, Committee on Public Undertakings, [[Bihar Legislative Assembly]].
+|
+|-
+|1989
+|Secretary-General, [[Janata Dal]], Bihar
+|
+|-
+|1989
+|Elected to [[9th Lok Sabha]] from [[Barh (Lok Sabha constituency)|Barh]]
+|1st term in [[Lok Sabha]]
+|-
+|1989 – 16 July 1990
+|Member, House Committee
+|Resigned
+|-
+|April 1990 – November 1990
+|[[Minister of Agriculture and Farmers' Welfare|Union Minister of State, Agriculture and Co-operation]]
+|
+|-
+|1991
+|Re-elected to [[10th Lok Sabha]]
+|2nd term in [[Lok Sabha]]
+|-
+|1991–93
+|General-Secretary, [[Janata Dal]]. <br/>Deputy Leader of [[Janata Dal]] in Parliament
+|
+|-
+|17 December 1991 – 10 May 1996
+|Member, [[Railways]] Convention Committee
+|
+|-
+|8 April 1993 – 10 May 1996
+|Chairman, Committee on [[Agriculture]]
+|
+|-
+|1996
+|Re-elected to [[11th Lok Sabha]]. <br/> Member, Committee on Estimates. <br/>Member, General Purposes Committee.<br/> Member, Joint Committee on the Constitution (Eighty-first Amendment Bill, 1996)
+|3rd term in [[Lok Sabha]]
+|-
+|1996–98
+|Member, Committee on Defence
+|
+|-
+|1998
+|Re-elected to [[12th Lok Sabha]]
+|4th term in [[Lok Sabha]]
+|-
+|19 March 1998 – 5 August 1999
+|[[Minister of Railways (India)|Union Cabinet Minister, Railways]]
+|
+|-
+|14 April 1998 – 5 August 1999
+|[[Minister of Road Transport and Highways|Union Cabinet Minister, Surface Transport (additional charge)]]
+|
+|-
+|1999
+|Re-elected to [[13th Lok Sabha]]
+|5th term in [[Lok Sabha]]
+|-
+|13 October 1999 – 22 November 1999
+|[[Minister of Road Transport and Highways|Union Cabinet Minister, Surface Transport]]
+|
+|-
+|22 November 1999 – 3 March 2000
+|Union Cabinet Minister, Agriculture
+|
+|-
+| March 2000 –  March 2000
+|Chief Minister, Bihar
+| as 29th Chief Minister of Bihar, only for 7 days
+|-
+|27 May 2000 – 20 March 2001
+|Union Cabinet Minister, Agriculture
+|
+|-
+|20 March 2001 – 21 July 2001
+|Union Cabinet Minister, Agriculture, with an additional charge of Railways
+|
+|-
+|22 July 2001 – 21 May 2004
+|Union Cabinet Minister, Railways
+|
+|-
+|2004
+|Re-elected to [[14th Lok Sabha]], from [[Nalanda (Lok Sabha constituency)|Nalanda]]. <br/>Member, Committee on Coal & Steel. <br/>Member, General Purposes Committee. <br/>Member, Committee of Privileges. <br/>Leader Janata Dal (U) Parliamentary Party, Lok Sabha
+|6th term in [[Lok Sabha]]
+|-
+|November 2005 –  November 2010
+|[[List of chief ministers of Bihar|Chief Minister, Bihar]]
+| as 31st Chief Minister of Bihar
+|-
+|2006
+|Elected to [[Bihar Legislative Council|Bihar Vidhan Parishad]], First term
+|
+|-
+|November 2010 –  May 2014
+|[[List of chief ministers of Bihar|Chief Minister, Bihar]]
+| as 32nd Chief Minister of Bihar
+|-
+|2012
+|Elected to Bihar Vidhan Parishad, Second term 
+|
+|-
+|February 2015 – November 2015
+| rowspan="3" |[[List of chief ministers of Bihar|Chief Minister, Bihar]]
+| as 34th Chief Minister of Bihar
+|-
+|November 2015 – July 2017
+|as 35th Chief Minister of Bihar
+|-
+|July 2017 – 16 November 2020
+|as 36th Chief Minister of Bihar
+|-
+|2018
+|Elected to Bihar Vidhan Parishad, Third term 
+|<ref name="No surprises in U.P., Bihar Council polls">{{cite news |title=No surprises in U.P., Bihar Council polls |url=https://www.thehindu.com/news/national/other-states/no-surprises-in-up-bihar-council-polls/article23608245.ece |access-date=25 November 2025 |publisher=The Hindu |date=19 April 2018 |archive-url=https://web.archive.org/web/20251125133019/https://www.thehindu.com/news/national/other-states/no-surprises-in-up-bihar-council-polls/article23608245.ece |archive-date=25 November 2025 |language=en-IN}}</ref>
+|-
+|16 November 2020 – 10 August 2022
+| rowspan="3" |[[List of chief ministers of Bihar|Chief Minister, Bihar]]
+|as 37th Chief Minister of Bihar                       
+|-
+|10 August 2022 – January 2024
+|as 38th Chief Minister of Bihar                     
+|-
+|31 January 2024 – November 2025
+|as 39th Chief Minister of Bihar                      
+|-
+|2024
+|Elected to Bihar Vidhan Parishad, Fourth term      
+|<ref name="CM Nitish Kumar, RJD leader Rabri Devi among 11 elected unopposed to Bihar Legislative Council">{{cite news |last1= |first1= |date=14 March 2024 |title=CM Nitish Kumar, RJD leader Rabri Devi among 11 elected unopposed to Bihar Legislative Council |url=https://www.thehindu.com/news/national/nitish-rabri-among-11-elected-unopposed-to-bihar-legislative-council/article67950467.ece |archive-url=https://web.archive.org/web/20251125132709/https://www.thehindu.com/news/national/nitish-rabri-among-11-elected-unopposed-to-bihar-legislative-council/article67950467.ece |archive-date=25 November 2025 |access-date=25 November 2025 |publisher=The Hindu |language=en-IN}}</ref>
+|-
+|November 2025 – April 2026
+|[[List of chief ministers of Bihar|Chief Minister, Bihar]]
+| as 40th Chief Minister of Bihar
+|-
+|March 2026 –
+| [[Member of Parliament, Rajya Sabha]]
+| 1st term in the [[Rajya Sabha]]
+|}
+
+== Political affiliations ==
+{| class="wikitable" style="width:100%; text-align:center;"
+|+Political affiliation of Nitish Kumar
+!Political Party
+!Alliance
+!From
+!To
+|- style="background:#008000; color:white;"
+|[[Janata Dal]]
+|None
+|1989
+|1994
+|- style="background:#FFFF00; color:black;"
+|[[Samata Party]]
+|None
+|1994
+|1998
+|- style="background:#FF9933; color:black;"
+|[[Samata Party]]
+|[[National Democratic Alliance|NDA]]
+|1998
+|2003
+|- style="background:#FF9933; color:black;"
+|[[Janata Dal (United)|JD(U)]]
+|[[National Democratic Alliance|NDA]]
+|2003
+|2013
+|- style="background:#ADD8E6; color:black;"
+|[[Janata Dal (United)|JD(U)]]
+|[[Mahagathbandhan (Bihar)|Mahagathbandhan]] (UPA)
+|2015
+|2017
+|- style="background:#FF9933; color:black;"
+|[[Janata Dal (United)|JD(U)]]
+|[[National Democratic Alliance|NDA]]
+|2017
+|2022
+|- style="background:#ADD8E6; color:black;"
+|[[Janata Dal (United)|JD(U)]]
+|[[Mahagathbandhan (Bihar)|Mahagathbandhan]] (UPA)
+|2022
+|2023
+|- style="background:#90EE90; color:black;"
+|[[Janata Dal (United)|JD(U)]]
+|[[I.N.D.I.A.]]
+|2023
+|2024
+|- style="background:#FF9933; color:black;"
+|[[Janata Dal (United)|JD(U)]]
+|[[National Democratic Alliance|NDA]]
+|2024
+|Present
+|}
+
+==See also==
+* {{annotated link|Ganga Water Lift Project}}
+* [[List of politicians from Bihar]]
+* [[Pragati Yatra]]
+
+==References==
+{{reflist|30em}}
+
+==External links==
+{{Commons category}}
+* {{Official website|http://nitishspeaks.blogspot.in/|name=Official Blog}}
+* {{Official website|http://gov.bih.nic.in/Governance/NitishKumar.htm|name=Nitish Kumar Website at Government of Bihar}}
+ 
+{{s-start}}
+{{s-off}}
+{{s-bef|before=[[Rabri Devi]]}}
+{{s-ttl|title=[[Chief Minister of Bihar]]|years=3 March 2000 – 10 March 2000}}
+{{s-aft|after=[[Rabri Devi]]}}
+|-
+{{s-bef|before=[[President's rule]]}}
+{{s-ttl|title=[[Chief Minister of Bihar]]|years=24 November 2005 – 17 May 2014}}
+{{s-aft|after=[[Jitan Ram Manjhi]]}}
+|-
+{{s-bef|before=[[Jitan Ram Manjhi]]}}
+{{s-ttl|title=[[Chief Minister of Bihar]]|years=22 February 2015 – 15 April 2026}}
+{{s-aft|after=[[Samrat Chaudhary]]}}
+{{S-end}}
+{{Chief Ministers of Bihar}}
+
+{{Authority control}}
+
+{{DEFAULTSORT:Kumar, Nitish}}
+[[Category:Nitish Kumar]]
+[[Category:1951 births]]
+[[Category:Living people]]
+[[Category:People from Nalanda]]
+[[Category:India MPs 2004–2009]]
+[[Category:Rajya Sabha members from Bihar]]
+[[Category:Chief ministers of Bihar]]
+[[Category:Janata Dal politicians]]
+[[Category:Janata Dal (United) politicians]]
+[[Category:Lok Sabha members from Bihar]]
+[[Category:Railway ministers of India]]
+[[Category:Agriculture ministers of India]]
+[[Category:V. P. Singh administration]]
+[[Category:India MPs 1989–1991]]
+[[Category:India MPs 1991–1996]]
+[[Category:India MPs 1996–1997]]
+[[Category:India MPs 1998–1999]]
+[[Category:India MPs 1999–2004]]
+[[Category:Indian people of Nepalese descent]]
+[[Category:Members of the Bihar Legislative Council]]
+[[Category:Lok Dal politicians]]
+[[Category:Janata Party (Secular) politicians]]
+[[Category:Samata Party politicians]]
+[[Category:Bihar MLAs 1985–1990]]
+[[Category:Bihar MLAs 1995–2000]]

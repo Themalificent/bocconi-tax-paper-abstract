@@ -1,0 +1,707 @@
+{{short description|Head of the Government of West Bengal}}
+{{Use dmy dates|date=May 2026}}
+{{Use Indian English|date=May 2026}}
+{{Infobox political post
+| post = Chief Minister
+| body = West Bengal
+| native_name = পশ্চিমবঙ্গের মুখ্যমন্ত্রী<br>{{transliteration|bn|ISO|Paścimabaṅgera Mukhyamantrī}} ([[ISO 15919|ISO]])
+| flag = Flag of India.svg
+| flag_size = 170px
+| flag_border = yes
+| flag_caption = [[Flag of India]]
+| insignia = Seal of West Bengal.svg
+| insignia_size = 150px
+| insignia_caption = [[Emblem of West Bengal]]
+| incumbent = [[Suvendu Adhikari]]
+| incumbent_since = 9 May 2026
+| department = {{ubl|[[Writers' Building|Chief Minister's Office]]|[[Government of West Bengal]]}}
+| style = {{plainlist|
+* [[The Honourable]] (formal)
+* [[Mister|Mr. Chief Minister]] (informal)
+* [[Excellency|His Excellency]] (diplomatic)}}
+| type = [[Government of West Bengal|Head of government]]
+| status = Leader of the Executive
+| abbreviation = CM
+| member_of = {{Hlist|[[Government of West Bengal#Council of Ministers|State Cabinet]]|[[West Bengal Legislative Assembly|Legislative Assembly]]}}
+| appointer = [[Governor of West Bengal]]
+| appointer_qualified = by [[Political convention|convention]] based on appointees ability to command [[confidence]] in the [[West Bengal Legislative Assembly]]
+| reports_to = * [[Governor of West Bengal]]
+* [[West Bengal Legislative Assembly]]
+| inaugural = [[Prafulla Chandra Ghosh]] (as Premier) <br/> [[Bidhan Chandra Ray]] (as Chief Minister)
+| formation = {{Start date and age|1947|08|15|df=y|p=y|br=y}}
+| residence = 
+| seat = [[Writer's Building]], [[Kolkata]]
+| precursor = [[Prime Minister of Bengal]]
+| term_length = At the confidence of the assembly
+| term_length_qualified = Chief Minister's term is for five years and is subject to no [[term limit]]s.<ref name="term1">[[Durga Das Basu]]. ''Introduction to the Constitution of India''. 1960. 20th Edition, 2011 Reprint. pp. 241, 245. LexisNexis Butterworths Wadhwa Nagpur. {{ISBN|978-81-8038-559-9}}. Note: Although the text talks about Indian state governments in general, it applies for the specific case of West Bengal as well.</ref>
+| nominator = MLAs of the majority party or alliance
+| salary = *{{INRConvert|117000}}/monthly
+*{{INRConvert|1404000}}/annually
+| image_caption = 
+| website = {{URL|https://cmo.wb.gov.in/|CMO West Bengal}}
+| deputy = [[List of deputy chief ministers of West Bengal|Deputy Chief Minister]] (vacant)
+| image = The Chief Minister of West Bengal, Shri Suvendu Adhikari at Rashtrapati Bhavan on May 22, 2026 (cropped).jpg
+| image_size = 180px
+}}
+
+The '''Chief Minister of West Bengal''' ([[ISO 15919|ISO]]: ''Paścimabaṅgera Mukhyamantrī'') is the ''[[de facto]]'' head of the executive branch of the [[Government of West Bengal]], the subnational authority of the Indian state of [[West Bengal]]. The chief minister is the head of the Council of Ministers and advises the governor on the appointment of ministers. Along with the council of ministers, the chief minister exercises executive authority in the state. The governor appoints the chief minister, whose [[Cabinet (government)|council of ministers]] are [[Cabinet collective responsibility|collectively responsible]] to the [[West Bengal Legislative Assembly]]. The chief minister also serves as the Leader of the House in the Legislative Assembly.<ref>{{cite web |title=Leader of the House – Legislative Assembly |url=https://apuat21.cgg.gov.in/web/legislative-assembly/leader-of-the-house}}</ref>
+
+On 17 August 1947, the former [[British Raj|British Indian]] province of [[Bengal Presidency|Bengal]] was [[Partition of Bengal (1947)|partitioned]] into the Pakistani province of [[East Bengal]] and the Indian state of [[West Bengal]]. [[Prafulla Chandra Ghosh]] of the [[Indian National Congress]] (INC) became the state's first head of government as ''Premier'' before the office of chief minister formally came into effect.<ref>[http://members.tripod.com/~tanmoy/bengal/modern.html Modern Bengal] ''A Short History of Bengal''. Retrieved 18 April 2009.</ref> Following the adoption of the [[Constitution of India]] on 26 January 1950, [[Bidhan Chandra Roy|Dr. Bidhan Chandra Roy]] became the first Chief Minister of West Bengal. Between 1967 and 1972, West Bengal witnessed a prolonged period of political instability marked by three assembly elections, four coalition governments, and three periods of [[President's rule]].<ref name=assembly>[http://wbassembly.gov.in/origin_growth.aspx Origin and Growth of the West Bengal Legislative Assembly]. West Bengal Legislative Assembly. Retrieved 27 July 2018.</ref> Stability returned under [[Siddhartha Shankar Ray]] of the INC, who became the first chief minister after this phase to complete a full five-year term.
+<ref name="wbcm">{{cite web
+ |title=List of Chief Ministers of West Bengal
+ |url=https://wbxpress.com/chief-ministers-west-bengal/
+ |website=WBXPress
+ |access-date=11 May 2026
+}}</ref>
+Since independence, the state has had nine chief ministers.
+
+The victory of the [[Communist Party of India (Marxist)]]-led [[Left Front (West Bengal)|Left Front]] in the [[1977 West Bengal Legislative Assembly election|1977 assembly election]] marked the beginning of 34 years of uninterrupted Left Front rule in West Bengal. [[Jyoti Basu]] served as chief minister for over 23 years, making him the longest-serving chief minister in India at the time; the record was later surpassed in 2018 by [[Pawan Kumar Chamling]] of Sikkim.<ref>"[https://www.thehindu.com/news/national/pawan-kumar-chamling-becomes-longest-serving-chief-minister-surpassing-jyoti-basus-record/article23720589.ece Pawan Kumar Chamling crosses Jyoti Basu's record as longest-serving Chief Minister] {{webarchive |url=https://web.archive.org/web/20180731131703/https://www.thehindu.com/news/national/pawan-kumar-chamling-becomes-longest-serving-chief-minister-surpassing-jyoti-basus-record/article23720589.ece |date=2018-07-31 |url-access=limited}}". ''The Hindu''. 29 April 2018. [https://web.archive.org/web/20180731131703/https://www.thehindu.com/news/national/pawan-kumar-chamling-becomes-longest-serving-chief-minister-surpassing-jyoti-basus-record/article23720589.ece Archived] on 31 July 2018.</ref> He was succeeded by [[Buddhadeb Bhattacharya]], under whose leadership the Left Front government remained in office until its defeat in the [[2011 West Bengal Legislative Assembly election|2011 assembly election]].
+
+In the [[2011 West Bengal Legislative Assembly election|2011 assembly election]], the [[All India Trinamool Congress|Trinamool Congress]] defeated the Left Front, ending its 34-year rule in the state, one of the longest-serving democratically elected Communist governments in the world. The party's leader, [[Mamata Banerjee]], was sworn in on 20 May 2011 as the first woman chief minister of West Bengal. She was subsequently re-elected in the [[2016 West Bengal Legislative Assembly election|2016]] and [[2021 West Bengal Legislative Assembly election|2021]] assembly elections.
+
+On 7 May 2026, the [[List of governors of West Bengal|Governor of West Bengal]], [[R. N. Ravi]], dissolved the 17th Assembly, ending the 15- year tenure of TMC. A 2-day vacancy in the chief ministerships of [[West Bengal]], emerged during this period. However, no proclamation of [[President's rule]] was declared. The conclusion of this vacancy came into an effect on 9 May 2026, with the emergence of the government run by [[Suvendu Adhikari]].
+
+In the [[2026 West Bengal Legislative Assembly election|2026 assembly election]], the [[Bharatiya Janata Party]] won a majority in the Legislative Assembly, ending the 15-year tenure of the [[All India Trinamool Congress]] government in West Bengal. [[Suvendu Adhikari]] was sworn in as the first BJP Chief Minister of the state on 9 May 2026, coinciding with the birth anniversary of [[Rabindranath Tagore]], in the presence of Prime Minister [[Narendra Modi]], Union ministers, and chief ministers from several NDA-ruled states.<ref>{{cite news |title=New West Bengal CM to take oath on May 9, says state BJP chief Samik Bhattacharya |url=https://timesofindia.indiatimes.com/city/kolkata/new-west-bengal-cm-to-take-oath-on-may-9-says-state-bjp-chief-samik-bhattacharya/articleshow/130817997.cms |work=The Times of India |date=6 May 2026 |access-date=13 May 2026}}</ref><ref>{{cite news |title=Suvendu Adhikari takes oath as West Bengal's first BJP chief minister |url=https://timesofindia.indiatimes.com/india/suvendu-adhikari-takes-oath-as-west-bengals-first-bjp-chief-minister/articleshow/130971948.cms |work=The Times of India |date=9 May 2026 |access-date=13 May 2026}}</ref>
+
+[[File:Writers' Building.jpg|thumb|377x377px|Writers' Building, the official seat and office of the Chief Minister of West Bengal from 1947 to 2013, and again from 2026]]
+
+== Oath as the state chief minister ==
+'''Oath of Office'''
+
+{{Translated blockquote
+| quote = আমি, [নাম], ঈশ্বরের নামে শপথ করিতেছি/সত্যনিষ্ঠার সহিত প্রতিজ্ঞা করিতেছি যে, বিধি দ্বারা স্থাপিত ভারতের সংবিধানের প্রতি আমি অকৃত্রিম নিষ্ঠা ও আনুগত্য পোষণ করিব, আমি ভারতের সার্বভৌমত্ব ও অখণ্ডতা রক্ষা করিব, পশ্চিমবঙ্গ রাজ্যের মন্ত্রীরূপে আমার কর্তব্যসমূহ নিষ্ঠাপূর্বক এবং বিবেকসম্মতভাবে নির্বাহ করিব এবং ভয় বা পক্ষপাত, প্রীতি বা বিদ্বেষ রহিত হইয়া সকল শ্রেণীর জনগণের প্রতি সংবিধান ও বিধি অনুসারে ন্যায়াচরণ করিব।
+| translation = I, [Name], do swear in the name of God/solemnly affirm that I will bear true faith and allegiance to the Constitution of India as by law established, that I will uphold the sovereignty and integrity of India, that I will faithfully and conscientiously discharge my duties as a Minister for the State of West Bengal and that I will do right to all manner of people in accordance with the Constitution and the law without fear or favour, affection or ill-will.
+| language = bn
+| show-language = yes
+| brackets = no
+| style = 
+| class = floatright
+}}
+
+'''Oath of Secrecy'''
+
+{{Translated blockquote
+| quote = আমি, [নাম], ঈশ্বরের নামে শপথ করিতেছি/সত্যনিষ্ঠার সহিত প্রতিজ্ঞা করিতেছি যে, পশ্চিমবঙ্গ রাজ্যের মন্ত্রিরূপে যেকোন বিষয় যাহা আমার বিবেচনার জন্য আনীত হইবে বা আমি জ্ঞাত হইব, তাহা ঐ মন্ত্রিরূপে আমার কর্তব্যসমূহের যথাযথ নির্বাহের জন্য যেরূপে আবশ্যক হইতে পারে তদ্ব্যতিরেকে, আমি প্রত্যক্ষ বা পরোক্ষভাবে কোন ব্যক্তি বা ব্যক্তিগণের নিকট জ্ঞাপন করিব না বা প্রকাশ করিব না।
+| translation = I, [Name], do swear in the name of God/solemnly affirm that I will not directly or indirectly communicate or reveal to any person or persons any matter which shall be brought under my consideration or shall become known to me as a Minister for the State of West Bengal except as may be required for the due discharge of my duties as such Minister.
+| language = bn
+| show-language = yes
+| brackets = no
+}}
+
+== Premiers of West Bengal (1947–1950) ==
+{| class="wikitable" style="text-align:center"
+! #
+! Portrait
+! Name<ref name="wbcm"/>
+! colspan="3" | Tenure<ref name="Tenure">[https://web.archive.org/web/20160312211800/http://wbassembly.gov.in/html/permiChMin.html Premiers/Chief Ministers of West Bengal]. [[West Bengal Legislative Assembly]]. Archive link from 12 March 2016.</ref>
+! Assembly<br />{{small|(election)}}
+! colspan="2" |Party
+|-
+| 1
+| [[File:Prafullachandra_Ghosh_at_Writers'_Building_in_1947.jpg|alt=photo of Prafulla Chandra Ghosh|94x94px]]
+| scope="row" | '''[[Prafulla Chandra Ghosh]]'''
+| 15 August 1947
+| 23 January 1948
+| {{Age in years and days|15 August 1947|23 January 1948}}
+| rowspan="2" | Provincial{{efn|This refers to the 90-member [[rump legislature]] that emerged following partition, representing the West Bengali constituencies of the erstwhile [[Bengal Legislative Assembly]]. It was constituted under the [[Government of India Act 1935]], not the Indian Constitution, which was still in the process of being drafted.<ref name=assembly/>}}<br />{{small|([[1946 Bengal Legislative Assembly election|1946 election]])}}
+| rowspan="2" |[[Indian National Congress]]
+| rowspan="3" style="background-color: {{party color|Indian National Congress}}" |
+|-
+| 2
+| [[File:Photograph of Dr. Bidhan Chandra Roy, 2nd Chief Minister of West Bengal.jpg|95x95px]]
+| scope="row" |'''[[Bidhan Chandra Roy]]'''
+| 23 January 1948
+| 26 January 1950
+| {{Age in years and days|23 January 1948|26 January 1950}}
+|}
+
+== Chief Ministers of West Bengal (1950–present) ==
+* {{note label|†|†|†}} Died in office
+* {{note label|REM|REM|REM}} Removed 
+<ref name="WBCM" />
+{| class="wikitable sortable" style="text-align:center"
+!{{Abbr|#|No.}}
+!  colspan="2" class="unsortable"| Portrait
+!Name<ref name="wbcm"/>{{Small|<br/>(born {{ndash}} died)}}
+![[List of constituencies of the West Bengal Legislative Assembly|Constituency]]
+! From{{efn|While the tenures have been primarily sourced to a list on the West Bengal Legislative Assembly website,<ref name=Tenure/> obvious errors (mainly around the 1969–71 period) have been corrected with the help of a historical essay from the same website.<ref name=assembly/>}}
+!To
+!Time in office 
+![[West Bengal Legislative Assembly|Assembly]]
+{{small|([[Elections in West Bengal|election]])}}
+! colspan="2" |Political Party {{Small|<br/>(Alliance)}}
+!Appointed By
+|-
+! rowspan="4"|'''1'''
+|rowspan="4" style="background-color: {{party color|Indian National Congress}};color:white" | 
+| rowspan="4" |[[File:Photograph_of_Dr._Bidhan_Chandra_Roy,_2nd_Chief_Minister_of_West_Bengal.jpg|95x95px]]
+| rowspan="4" |'''[[Bidhan Chandra Roy]]'''{{Small|<br/>(1882 {{ndash}} 1962)}}
+|
+|26 January 1950
+|30 March 1952
+| rowspan="1" |{{Age in years and days|26 January 1950|30 March 1952}}
+|Provincial{{efn|Following the promulgation of the Constitution of India, the provincial assembly carried on as the legislative assembly of West Bengal until fresh elections could be organised in 1952.<ref name=assembly/>}}
+<small>([[1946 Bengal Legislative Assembly election|1946 election]])</small>
+| rowspan="5" |[[Indian National Congress]] {{Small|<br/>([[United Progressive Alliance|Indian National Congress+]])}}
+| rowspan="5" style="background-color: {{party color|Indian National Congress}}" |
+|[[Kailash Nath Katju]]
+|-
+| rowspan="2" |[[Bowbazar Assembly constituency|Bowbazar]]
+|31 March 1952
+|5 April 1957
+|rowspan="3"|{{ayd|31 Mar 1952|1 July 1962}}
+|1st<br/>{{small|([[1952 West Bengal Legislative Assembly election|1952 election]])}}
+|[[Harendra Coomar Mookerjee]]
+|-
+|6 April 1957
+|2 April 1962
+|2nd<br/>{{small|([[1957 West Bengal Legislative Assembly election|1957 election]])}}
+|rowspan="4"|[[Padmaja Naidu]]
+|-
+|[[Chowrangee Assembly constituency|Chowrangee]]
+|3 April 1962
+|1 July 1962{{ref label|†|†|†}}
+| rowspan="2" |3rd<br/>{{small|([[1962 West Bengal Legislative Assembly election|1962 election]])}}
+|-
+!'''2'''
+|style="background-color: {{party color|Indian National Congress}};color:white" |
+|[[File:PrafullaChandraSen.png|106x106px]]
+|'''[[Prafulla Chandra Sen]]'''{{Small|<br/>(1897 {{ndash}} 1990)}}
+|[[Arambagh Assembly constituency|Arambagh]]
+|2 July 1962
+|1 March 1967
+|{{Age in years and days|2 July 1962|1 March 1967}}
+|-
+!'''3'''
+|style="background-color: {{party color|Bangla Congress}};color:white" |
+|[[File:Ajoy_Mukherjee.jpg|113x113px]]
+|'''[[Ajoy Mukherjee]]'''{{Small|<br/>(1901 {{ndash}} 1986)}}
+|[[Tamluk Assembly constituency|Tamluk]]
+|1 March 1967
+|21 November 1967
+|{{Age in years and days|1 March 1967|21 November 1967}}
+| rowspan="2" |4th<br/>{{small|([[1967 West Bengal Legislative Assembly election|1967 election]])}}
+|[[Bangla Congress]] {{Small|<br/>([[Left Front (West Bengal)|United Front]])}}
+| style="background-color: {{party color|Bangla Congress}}" |
+|-
+!'''4'''
+|style="background-color: {{party color|Independent}}" |
+|[[File:Prafullachandra_Ghosh_at_Writers'_Building_in_1947.jpg|alt=photo of Prafulla Chandra Ghosh|94x94px]]
+|'''[[Prafulla Chandra Ghosh]]'''{{Small|<br/>(1891 {{ndash}} 1983)}}
+|[[Jhargram Assembly constituency|Jhargram]]
+|21 November 1967
+|20 February 1968
+|{{Age in years and days|21 November 1967|20 February 1968}}
+|[[Independent (politician)|Independent]]
+| style="background-color: {{party color|Independent}}" |
+|[[Dharma Vira]]
+|-
+!{{En dash}}
+|style="background-color: black;color:white" |
+|[[File:Emblem_of_India.svg|120x120px]]
+|''Vacant''{{efn|name=PR|Under Article 356 of the [[Constitution of India]], [[President's rule]] may be imposed when the "government in a state is not able to function as per the Constitution", which often happens because no party or coalition has a majority in the assembly. When President's rule is in force in a state, its council of ministers stands dissolved. The office of chief minister thus lies vacant, and the administration is taken over by the governor, who functions on behalf of the central government. At times, the legislative assembly also stands dissolved.<ref>Amberish K. Diwanji. "[http://www.rediff.com/news/2005/mar/15spec1.htm A dummy's guide to President's rule]". [[Rediff.com]]. 15 March 2005. [https://web.archive.org/web/20170816031157/http://www.rediff.com/news/2005/mar/15spec1.htm Archived] on 16 August 2017.</ref>}}
+([[President's rule]])
+|N/A
+|20 February 1968
+|25 February 1969
+|{{Age in years and days|20 February 1968|25 February 1969}}
+|''Dissolved''
+| colspan="2" |N/A
+|{{En dash}}
+|-
+!'''(3)'''
+|style="background-color: {{party color|Bangla Congress}};color:white" |
+|[[File:Ajoy_Mukherjee.jpg|113x113px]]
+|'''[[Ajoy Kumar Mukherjee]]'''{{Small|<br/>(1901 {{ndash}} 1986)}}
+|[[Tamluk Assembly constituency|Tamluk]]
+|25 February 1969
+|30 July 1970
+|{{Age in years and days|25 February 1969|30 July 1970}}
+|5th<br/>{{small|([[1969 West Bengal Legislative Assembly election|1969 election]])}}
+|[[Bangla Congress]] {{Small|<br/>([[Left Front (West Bengal)|United Front]])}}
+| style="background-color: {{party color|Bangla Congress}}" |
+|[[Dharma Vira]]
+|-
+!{{En dash}}
+|style="background-color: black;color:white" |
+|[[File:Emblem_of_India.svg|120x120px]]
+|''Vacant''{{efn|name=PR}}
+([[President's rule]])
+|N/A
+|30 July 1970
+|2 April 1971
+|{{Age in years and days|30 July 1970|2 April 1971}}
+|''Dissolved''
+| colspan="2" |N/A
+|{{En dash}}
+|-
+!'''(3)'''
+|style="background-color: {{party color|Bangla Congress}};color:white" |
+|[[File:Ajoy_Mukherjee.jpg|113x113px]]
+|'''[[Ajoy Kumar Mukherjee]]'''{{Small|<br/>(1901 {{ndash}} 1986)}}
+|[[Tamluk Assembly constituency|Tamluk]]
+|2 April 1971
+|29 June 1971
+|{{Age in years and days|2 April 1971|29 June 1971}}
+|6th<br/>{{small|([[1971 West Bengal Legislative Assembly election|1971 election]])}}
+|[[Bangla Congress]]{{Small|<br/>([[Left Front (West Bengal)|United Front]])}}
+| style="background-color: {{party color|Bangla Congress}}" |
+|[[Shanti Swaroop Dhavan|Shanti Swaroop Dhawan]] 
+|-
+!{{En dash}}
+|style="background-color: black;color:white" |
+|[[File:Emblem_of_India.svg|120x120px]]
+|''Vacant''{{efn|name=PR}}
+([[President's rule]])
+|N/A
+|29 June 1971
+|20 March 1972
+|{{Age in years and days|29 June 1971|20 March 1972}}
+|''Dissolved''
+| colspan="2" |N/A
+|{{En dash}}
+|-
+!'''5'''
+| style="background-color: {{party color|Indian National Congress}};color:white" |
+|[[File:SiddharthaShankarRay.png|103x103px]]
+|'''[[Siddhartha Shankar Ray]]'''{{Small|<br/>(1920 {{ndash}} 2010)}}
+|[[Maldaha Assembly constituency|Maldaha]] {{Small|<br/>''(by- elected)''}}
+|20 March 1972
+|30 April 1977
+|{{Age in years and days|20 March 1972|30 April 1977}}
+|7th<br/>{{small|([[1972 West Bengal Legislative Assembly election|1972 election]])}}
+|[[Indian National Congress]] {{Small|<br/>([[United Progressive Alliance|Indian National Congress+]])}}
+| style="background-color: {{party color|Indian National Congress}}" |
+|[[Anthony Lancelot Dias]]
+|-
+!{{En dash}}
+|style="background-color: black;color:white" |
+|[[File:Emblem_of_India.svg|120x120px]]
+|''Vacant''{{efn|name=PR}}
+([[President's rule]])
+|N/A
+|30 April 1977
+|21 June 1977
+|{{Age in years and days|30 April 1977|21 June 1977}}
+|''Dissolved''
+| colspan="2" |N/A
+|{{En dash}}
+|-
+!rowspan="5" |'''6'''
+| rowspan="5" style="background-color: {{party color|Communist Party of India (Marxist)}};color:white" |
+| rowspan="5" |[[File:Jyoti_Basu_-_Calcutta_1996-12-21_089_Cropped.png|99x99px]]
+| rowspan="5" |'''[[Jyoti Basu]]'''{{Small|<br/>(1914 {{ndash}} 2010)}}
+| rowspan="5" |[[Satgachhia Assembly constituency|Satgachhia]]
+|21 June 1977
+|23 May 1982
+| rowspan="5" |{{Age in years and days|21 June 1977|6 November 2000}}
+|8th<br/>{{small|([[1977 West Bengal Legislative Assembly election|1977 election]])}}
+| rowspan="8" |[[Communist Party of India (Marxist)]] {{Small|<br/>([[Left Front (West Bengal)|Left Front)]]}}
+| rowspan="8" style="background-color: {{party color|Communist Party of India (Marxist)}}" |
+|[[Anthony Lancelot Dias]]
+|-
+|24 May 1982
+|29 March 1987
+|9th<br/>{{small|([[1982 West Bengal Legislative Assembly election|1982 election]])}}
+|[[Bhairab Dutt Pande]]
+|-
+|30 March 1987
+|18 June 1991
+|10th<br/>{{small|([[1987 West Bengal Legislative Assembly election|1987 election]])}}
+|rowspan="2"|[[Saiyid Nurul Hasan]]
+|-
+|19 June 1991
+|15 May 1996
+|11th<br/>{{small|([[1991 West Bengal Legislative Assembly election|1991 election]])}}
+|-
+|16 May 1996
+|6 November 2000
+| rowspan="2" |12th<br/>{{small|([[1996 West Bengal Legislative Assembly election|1996 election]])}}
+|[[K. V. Raghunatha Reddy]] 
+|-
+!rowspan="3" |'''7'''
+| rowspan="3" style="background-color: {{party color|Communist Party of India (Marxist)}};color:white" |
+| rowspan="3" |[[File:Buddhadeb_Bhattacharjee_in_2009.jpg|96x96px]]
+| rowspan="3" |'''[[Buddhadeb Bhattacharya]]'''{{Small|<br/>(1944 {{ndash}} 2024)}}
+| rowspan="3" |[[Jadavpur Assembly constituency|Jadavpur]]
+|6 November 2000
+|14 May 2001
+| rowspan="3" |{{Age in years and days|6 November 2000|20 May 2011}}
+|rowspan="2"|[[Viren J. Shah]]
+|-
+|15 May 2001
+|17 May 2006
+|13th<br/>{{small|([[2001 West Bengal Legislative Assembly election|2001 election]])}}
+|-
+|18 May 2006
+|20 May 2011
+|14th<br/>{{small|([[2006 West Bengal Legislative Assembly election|2006 election]])}}
+|[[Gopalkrishna Gandhi]] 
+|-
+!rowspan="3" |'''8'''
+| rowspan="3" style="background-color: {{party color|All India Trinamool Congress}};color:white" |
+| rowspan="3" |[[File:Mamata Banerjee - Kolkata 2011-12-08 7531 (cropped).JPG|frameless|97x97px]]
+| rowspan="3" |'''[[Mamata Banerjee]]'''
+{{Small|(b. 1955)}}
+| [[Bhabanipur, West Bengal Assembly constituency|Bhabanipur]] {{Small|<br/>''(by- elected)''}}{{Efn|She was the sitting MP of [[Kolkata Dakshin Lok Sabha constituency|Kolkata Dakshin]] when she was sworn in. She became an MLA on 16 November 2011.}}
+|20 May 2011
+|25 May 2016
+| rowspan="3" |{{Age in years and days|20 May 2011|7 May 2026}}
+|15th<br/>{{small|([[2011 West Bengal Legislative Assembly election|2011 election]])}}
+| rowspan="3" |[[Trinamool Congress]] {{Small|<br/>([[United Progressive Alliance]] (till 2012); [[Trinamool Congress|Trinamool Congress+]] (from 2012))}}
+| rowspan="3" style="background-color: {{party color|All India Trinamool Congress}}" |
+|[[M. K. Narayanan]] 
+|-
+|[[Bhabanipur, West Bengal Assembly constituency|Bhabanipur]]
+|26 May 2016
+|4 May 2021
+|[[16th West Bengal Assembly|16th]]<br/>{{small|([[2016 West Bengal Legislative Assembly election|2016 election]])}}
+|[[Keshari Nath Tripathi]] 
+|-
+|[[Bhabanipur, West Bengal Assembly constituency|Bhabanipur]] {{Small|<br/>''(by- elected)''}}{{Efn|She contested the [[Nandigram Assembly constituency|Nandigram]] at the time of the [[2021 West Bengal Legislative Assembly election|elections]]. However, she lost the seat to [[Suvendu Adhikari]]. She became a by-elected MLA on 7 October 2021.}}
+|5 May 2021
+|7 May 2026{{ref label|REM|REM|REM}}<ref name="WBCM">{{cite web
+|title=Former Chief Ministers
+|url=https://assembly.wb.gov.in/report.aspx
+|website=West Bengal Legislative Assembly
+|access-date=4 June 2026
+}}</ref>
+|[[17th West Bengal Assembly|17th]]<br/>{{small|([[2021 West Bengal Legislative Assembly election|2021 election]])}}
+|[[Jagdeep Dhankhar|Jagdeep Dhankar]]
+|-
+!{{En dash}}
+|style="background-color: black;color:white" |
+|[[File:Emblem of India.svg|119x119px]]
+|''Vacant''{{Efn|Imposed by Governor [[R. N. Ravi]]}}
+Governor's Rule
+|N/A
+|7 May 2026
+|9 May 2026
+|{{Age in years and days|7 May 2026|9 May 2026}}
+|''Dissolved''
+| colspan="2"|N/A
+|{{En dash}}
+|-
+!'''9'''
+|rowspan="2"style="background-color: {{party color|Bharatiya Janata Party}};color:white" |
+|rowspan="2"| [[File:The Chief Minister of West Bengal, Shri Suvendu Adhikari at Rashtrapati Bhavan on May 22, 2026 (cropped).jpg|frameless|84x84px]]
+|rowspan="2"|'''[[Suvendu Adhikari]]''' {{Small|<br/>(b. 1970)}}
+|rowspan="2"|[[Bhabanipur, West Bengal Assembly constituency|Bhabanipur]] {{Efn|He also contested [[Nandigram Assembly constituency|Nandigram]] and won, but resigned from there.}}
+|rowspan="2"|9 May 2026
+|rowspan="2"|''Incumbent''
+|rowspan="2"|{{Age in years and days|9 May 2026|}}
+|rowspan="2"|[[18th West Bengal Assembly|18th]]<br/>{{small|([[2026 West Bengal Legislative Assembly election|2026 election]])}}
+|rowspan="2"|[[Bharatiya Janata Party]] {{Small|<br/>([[National Democratic Alliance]])}}
+|rowspan="2" style="background-color: {{party color|Bharatiya Janata Party}}" |
+|rowspan="2"|[[R. N. Ravi]]
+|-
+|}
+{{reflist|group=lower- greek}}
+
+
+
+== Statistics ==
+{{Pie chart
+| caption = Fraction of time of holding CMO by party in West Bengal (as of {{CURRENTDAY}}/ {{CURRENTMONTH}} /{{CURRENTYEAR}})
+
+<!--- Communist Party of India (Marxist) --->| label1 = [[Communist Party of India (Marxist)]]
+| color1 = {{party color|Communist Party of India (Marxist)}}
+| value1 = 42.89
+
+<!--- Indian National Congress --->| label2 = [[Indian National Congress]]
+| color2 = {{party color|Indian National Congress}}
+| value2 = 31.48
+
+<!--- Trinamool Congress --->| label3 = [[Trinamool Congress]]
+| color3 = {{party color|Trinamool Congress}}
+| value3 = 18.93
+
+<!--- Bharatiya Janata Party --->| label4 = [[Bharatiya Janata Party]]
+| color4 = {{party color|Bharatiya Janata Party}}
+| value4 = 0.35
+
+<!--- President's rule --->| label5 = [[President's rule]]
+| color5 = black
+| value5 = 3.77
+
+<!--- Bangla Congress --->| label6 = [[Bangla Congress]]
+| color6 = {{party color|Bangla Congress}}
+| value6 = 2.26
+
+<!--- Independents --->| label7 = [[Independent politician|Independent]]
+| color7 = lightgray
+| value7 = 0.32
+
+<!--- Office vacant/Governor's Rule--->| label8 = Office vacant/Governor's Rule{{efn|The office remained vacant on 8 May 2026 following the dissolution of the outgoing ministry by Governor [[R. N. Ravi]] on the night of 7 May 2026, amid outgoing chief minister [[Mamata Banerjee]]'s refusal to resign after the election defeat. [[Suvendu Adhikari]] was sworn in as chief minister at 11:34 on 9 May 2026.}}<ref>{{cite news |title=West Bengal: Governor dissolves assembly even as Mamata Banerjee refuses to quit |url=https://timesofindia.indiatimes.com/india/west-bengal-governor-dissolves-assembly-even-as-mamata-banerjee-refuses-to-quit/articleshow/130925352.cms |work=The Times of India |date=7 May 2026 |access-date=13 May 2026}}</ref>
+| color8 = white
+| value8 = 0.0036
+}}
+
+===Timeline of Chief Minister===
+{| class="wikitable sortable" style="text-align:center"
+|-
+! rowspan="2" data-sort-type="number" | #{{efn|name=durationnote|* Durations are calculated proportionally from percentage share and expressed in years and days.
+* Figures are rounded to the nearest day.}}
+! rowspan="2" | Name
+! colspan="2" rowspan="2" | Political Party 
+! colspan="2" | Time in office 
+|-
+! Longest tenure
+! Total tenure
+|-
+| data-sort-value="1" | 1
+| [[Jyoti Basu]]
+| style="background-color: {{party color|Communist Party of India (Marxist)}}" |
+| [[Communist Party of India (Marxist)|CPI(M)]]
+| {{Age in years and days|21 June 1977|6 November 2000}}
+| {{Age in years and days|21 June 1977|6 November 2000}}
+|-
+| data-sort-value="2" | 2
+| [[Mamata Banerjee]]
+| style="background-color: {{party color|Trinamool Congress}}" |
+| [[Trinamool Congress|TMC]]
+| {{Age in years and days|20 May 2011|7 May 2026}}
+| {{Age in years and days|20 May 2011|7 May 2026}}
+|-
+| data-sort-value="3" | 3
+| [[Buddhadeb Bhattacharjee|Buddhadeb Bhattacharya]] 
+| style="background-color: {{party color|Communist Party of India (Marxist)}}" |
+| [[Communist Party of India (Marxist)|CPI(M)]]
+| {{Age in years and days|6 November 2000|20 May 2011}}
+| {{Age in years and days|6 November 2000|20 May 2011}}
+|-
+| data-sort-value="4" | 4
+| [[Bidhan Chandra Roy]]
+| style="background-color: {{party color|Indian National Congress}}" |
+| [[Indian National Congress|INC]]
+| {{Age in years and days|31 March 1952|1 July 1962}}
+| {{Age in years and days|31 March 1952|1 July 1962}}
+|-
+| data-sort-value="5" | 5
+| [[Siddhartha Shankar Ray]]
+| style="background-color: {{party color|Indian National Congress}}" |
+| [[Indian National Congress|INC]]
+| {{Age in years and days|20 March 1972|30 April 1977}}
+| {{Age in years and days|20 March 1972|30 April 1977}}
+|-
+| data-sort-value="7" | 6
+| [[Prafulla Chandra Sen]]
+| style="background-color: {{party color|Indian National Congress}}" |
+| [[Indian National Congress|INC]]
+| {{Age in years and days|2 July 1962|1 March 1967}}
+| {{Age in years and days|2 July 1962|1 March 1967}}
+|-
+| data-sort-value="6" | 7
+| [[Ajoy Kumar Mukherjee]]
+| style="background-color: {{party color|Bangla Congress}}" |
+| [[Bangla Congress|BC]] / [[Indian National Congress|INC]] 
+| {{Age in years and days|25 February 1969|30 July 1970}}
+| 2 years, 139 days
+|-
+| data-sort-value="8" | 8
+| '''[[Suvendu Adhikari]]'''
+| style="background-color: {{party color|BJP}}" |
+| '''[[Bharatiya Janata Party|BJP]]'''
+| '''{{Age in years and days|9 May 2026}}'''
+| '''{{Age in years and days|9 May 2026}}'''
+|-
+| data-sort-value="9" | 9
+| [[Prafulla Chandra Ghosh]]
+| style="background-color: {{party color|Independent}}" |
+| [[Independent politician|IND]]
+| {{Age in years and days|21 November 1967|20 February 1968}}
+| 91 days
+|-
+|}
+<small>Total duration of President's rule: 930 days (approximately 2 years and 200 days)</small>
+
+{{Small|Total duration of Governor's rule: 2 days}}
+
+=== Timeline of political parties ===
+{|class="wikitable sortable"|
+!#
+!Political party 
+!Tenure
+|-
+|1
+|[[Communist Party of India (Marxist)]]
+|{{Age in years and days|21 June 1977|20 May 2011}}
+|-
+|2 
+|[[Trinamool Congress]] 
+|{{Age in years and days|20 May 2011|7 May 2026}}
+|-
+|3
+|[[Indian National Congress]] 
+|{{Age in years and days|30 March 1952|1 March 1967}}{{Efn|Excluding the term from 1948 to 1952}}{{Efn|Term between 30 March 1952 and 1 March 1967}}
+|-
+|4
+|[[Indian National Congress]] 
+|{{Age in years and days|20 March 1972|30 April 1977}}{{Efn|Term between March 1972 and 30 April 1977}}
+|-
+|5
+|[[Bangla Congress]] 
+|{{Age in years and days|25 February 1969|30 July 1970}}{{Efn|Term between 25 February 1969 and 30 July 1970}}
+|-
+|6
+|[[Bangla Congress]] 
+|{{Age in years and days|1 March 1967|21 November 1967}}{{Efn|Term between 1 March 1967 and 21 November 1967}}
+|-
+|7
+|'''[[Bharatiya Janata Party]]''' 
+|'''{{Age in years and days|9 May 2026}}'''
+|-
+|8
+|[[Independent politician|Independent]]
+|{{Age in years and days|21 November 1967|20 February 1968}}
+|-
+|9
+|[[Indian National Congress]] 
+|{{Age in years and days|2 April 1971|29 June 1971}}{{Efn|Term between 2 April 1971 and 29 June 1971}}
+|}
+
+== Detailed profile of Chief Ministers ==
+{|class="wikitable sortable"|
+!#
+!Chief Minister 
+!Born in
+!Place of birth
+!Primary residence
+!Educational qualifications
+!Public profile  before becoming Chief Minister
+!Term
+!Chief ministerial constituency
+!Public profile after term ended
+!Died in
+|-
+|1
+|[[Bidhan Chandra Roy|Bidhan Chandra Ray]]
+|1882
+|[[Patna]], [[Bihar]] (family originally came from [[Satkhira District|Satkhira]], [[Bangladesh]]) 
+|[[Kolkata]] 
+|[[Bachelor of Arts|B.A.]] ([[Patna College]]), [[Bachelor of Medicine, Bachelor of Surgery|M. B. B. S.]] and [[Doctor of Medicine|M. D.]] ([[Medical College & Hospital, Kolkata|Calcutta Medical College]]), [[Royal College of Pathologists|M. R. C. P.]] and [[Royal College of Surgeons of England|F. R. C. S.]] ([[St Bartholomew's Hospital|St. Bartholomew's Hospital]])
+|Doctor, Independence activist, member of [[Bengal Legislative Council]] (1923-1929), [[List of mayors of Kolkata|Mayor of Calcutta]] (1931-1933),  member of [[Bengal Legislative Assembly]] (1946-1947), member of interim West Bengal Legislative Assembly (1947-52)
+|1950-1962
+|[[Bowbazar Assembly constituency|Bowbazar]] (1952-62), [[Chowrangee Assembly constituency|Chowranghee]] (1962)
+|Died in office
+|1962
+|-
+|2
+|[[Prafulla Chandra Sen]]
+|1897
+|[[Senhati Union|Senhati]], [[Dighalia Upazila|Dighalia]], [[Khulna District|Khulna]] (in [[Bangladesh]])
+|[[Hooghly district|Hooghly]] 
+|[[Bachelor of Science|B.Sc]] ([[Scottish Church College]])
+|Independence activist, member of [[Constituent Assembly of India|Constituent Assembly]], Cabinet Minister under the predecessor & MLA from [[Khanakul Assembly constituency|Khanakul]] (1957-1962)
+|1962-67
+|[[Arambagh Assembly constituency|Arambagh East]]
+|MLA from [[Arambagh Assembly constituency|Arambagh]] (1969-1977), MP from [[Arambagh Lok Sabha constituency|Arambagh]] (1977-1980)
+|1990
+|-
+|3
+|[[Ajoy Mukherjee]] 
+|1901
+|[[Tamluk]], [[Purba Medinipur district|Purba Medinipur]]
+| rowspan="2" |[[Purba Medinipur district|Purba Medinipur]]
+|[[High school diploma]] 
+|Independence activist, MLA from [[Tamluk Assembly constituency|Tamluk]] (1952-1967)
+|1967-1968, 1969-1970, 1971-1972
+|[[Arambagh Assembly constituency|Arambagh]] (1967-68), [[Tamluk Assembly constituency|Tamluk]] (1969-1970, 1970-71) 
+|MLA from [[Tamluk Assembly constituency|Tamluk]] (1972-77)
+|1986
+|-
+|4
+|[[Prafulla Chandra Ghosh]] 
+|1891
+|Narisha, [[Dohar Upazila|Dohar]], [[Dhaka District|Dhaka]] (in [[Bangladesh]])
+|[[Doctor of Philosophy|Ph.D]] ([[University of Calcutta|Calcutta University]])
+|Independence activist, member of [[Bengal Legislative Assembly]](1946-1947), member of [[Constituent Assembly of India|Constituent Assembly]], Cabinet Minister under the predecessor (1967-68), member of interim West Bengal Legislative Assembly (1947-1952) MLA from [[Mahisadal Assembly constituency|Mahishadal]] (1957-1962) and [[Jhargram Assembly constituency|Jhargram]] (1967-68)
+|1968-1969
+|[[Jhargram Assembly constituency|Jhargram]]
+|Retired from politics 
+|1983
+|-
+|5
+|[[Siddhartha Shankar Ray|SIddhartha Shankar Ray]] 
+|1920
+| colspan="2" rowspan="4" |[[Kolkata]] and its [[Kolkata metropolitan area|suburbs]]
+|[[Bachelor of Arts|B.A.]] ([[Presidency University, Kolkata|Presidency College]]), [[Bachelor of Laws|LL.B]] ([[University of Calcutta|Calcutta University]]), [[Barrister|Barrister-at-Law]] ([[Inner Temple]])
+|Lawyer, MLA from [[Bhabanipur, West Bengal Assembly constituency|Bhabanipur]] (1957-1967) and [[Chowrangee Assembly constituency|Chowranghee]] (1967-1971), Cabinet Minister under Bidhan Chandra Ray (1957-58), [[Leader of the Opposition|Leader of Opposition]] in West Bengal Legislative Assembly (1969-1971), MP from [[Raiganj Lok Sabha constituency|Raiganj]] and [[Union Council of Ministers|Union Cabinet  Minister]] under [[Indira Gandhi]] (1971-72)
+|1972-1977
+|[[Maldaha Assembly constituency|Maldaha]]
+|President of [[List of presidents of the Cricket Association of Bengal|Cricket Association of Bengal]] (1982-86), [[List of governors of Punjab, India|Governor of Punjab]] (1986-1989), MLA from [[Chowrangee Assembly constituency|Chowranghee]] (1991-92),  [[List of ambassadors of India to the United States|Indian Ambassador to the United States]] (1992-96), lawyer 
+|2010
+|-
+|6
+|[[Jyoti Basu]] 
+|1914
+|[[Bachelor of Arts|B.A.]] ([[Presidency University, Kolkata|Presidency College]]), [[Bar-at-law|Barrister-at-Law]] ([[Middle Temple]])
+|Lawyer, Independence activist, Member of Bengal Legislative Assembly (1946-1947), Member of interim West Bengal Legislative Assembly (1947-1952), MLA from [[Baranagar Assembly constituency|Baranagar]] (1952-1972) Leader of Opposition in West Bengal Legislative Assembly (1957-1967), [[List of deputy chief ministers of West Bengal|Deputy Chief Minister]] (1967-1968, 1969-1970)
+|1977-2000
+|[[Satgachhia Assembly constituency|Satgachhia]] 
+|Retired from politics 
+|2010
+|-
+|7
+|[[Buddhadeb Bhattacharjee]] 
+|1944
+|[[Bachelor of Arts|B.A.]] ([[Presidency University, Kolkata|Presidency College]]) 
+|Teacher, MLA from [[Cossipur Assembly constituency|Cossipore]] (1977-1982) and [[Jadavpur Assembly constituency|Jadavpur]] (1987-2000), Cabinet minister under the predecessor (1987-1993, 1993-2000), Deputy Chief Minister (1999-2000)
+|2000-2011
+|[[Jadavpur Assembly constituency|Jadavpur]]
+|Retired from politics 
+|2024
+|-
+|8
+|[[Mamata Banerjee]] 
+|1955
+|[[Bachelor of Arts|B.A.]] ([[Jogamaya Devi College|Jogmaya Devi College]]), [[Bachelor of Education|B.Ed]] ([[Shri Shikshayatan College]]), [[Master of Arts|M.A.]] ([[University of Calcutta|Calcutta University]]), [[Bachelor of Laws|LL.B]] ([[Jogesh Chandra Chaudhuri Law College]])
+|Student activist, MP from [[Jadavpur Lok Sabha constituency|Jadavpur]] (1984-1989) and [[Kolkata Dakshin Lok Sabha constituency|South Kolkata]] (1991-2011), Union Cabinet  Minister under [[P. V. Narasimha Rao]], [[Atal Bihari Vajpayee]] and [[Manmohan Singh]] (1991-93, 1999-2000, 2004, 2009-2011)
+|2011-2026
+| rowspan="2" |[[Bhabanipur, West Bengal Assembly constituency|Bhabanipur]]
+|Retired from politics 
+|NA
+|-
+|9
+|[[Suvendu Adhikari]]
+|1970
+|[[Contai|Kanthi]], [[Purba Medinipur district|Purba Medinipur]]
+|[[Purba Medinipur district|Purba Medinipur]]
+|[[Master of Arts|M. A.]] ([[Rabindra Bharati University]])
+|Political activist, MLA from [[Kanthi Dakshin Assembly constituency|Kanthi Dakshin]] (2006-2009), MP from [[Tamluk Lok Sabha constituency|Tamluk]] (2009-2016), MLA from [[Nandigram Assembly constituency|Nandigram]] (2016-2026), Cabinet Minister under the predecessor (2016-2020), Leader of Opposition in West Bengal Legislative Assembly (2021-2026) 
+|2026-
+|NA 
+|NA
+|}
+
+==Footnotes==
+{{notelist}}
+
+==References==
+{{reflist}}
+
+==See also==
+*[[History of Bengal]]
+*[[Bengal Presidency]]
+* [[List of rulers of Bengal]]
+* [[Prime Minister of Bengal]]
+* [[ History of West Bengal]]
+* [[List of governors of West Bengal]]
+* [[List of deputy chief ministers of West Bengal]]
+*[[List of West Bengal ministries]]
+*[[West Bengal Legislative Assembly]]
+*[[Elections in West Bengal]]
+*[[Chief Minister (India)]]
+
+==Further reading==
+{{Commons category|Chief ministers of West Bengal}}
+*"[http://cpimwb.org.in/upload_all_docs/pdf/lf_govt/L.F._Govt._of_Bengal_-_A_Saga_of_Struggle.pdf Left Front Government of Bengal: A Saga of Struggle]" – a political history of West Bengal from the CPI(M)'s point of view<!-- https://web.archive.org/web/20180727104056/http://cpimwb.org.in/upload_all_docs/pdf/lf_govt/L.F._Govt._of_Bengal_-_A_Saga_of_Struggle.pdf -->
+{{featured list}}
+
+{{Chief Ministers of West Bengal}}
+{{Current Indian chief ministers}}
+{{West Bengal|status=expanded}}
+
+[[Category:Chief ministers of West Bengal| ]]
+[[Category:Lists of chief ministers of Indian states|West Bengal]]
+[[Category:West Bengal politics-related lists|Chief ministers]]

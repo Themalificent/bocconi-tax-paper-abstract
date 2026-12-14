@@ -1,0 +1,1263 @@
+year,state,part,projects,released_cr
+2020-21,Andhra Pradesh,I,26.0,688.0
+2020-21,Andhra Pradesh,II,0.0,0.0
+2020-21,Andhra Pradesh,III,0.0,0.0
+2020-21,Arunachal Pradesh,I,22.0,232.97
+2020-21,Arunachal Pradesh,II,0.0,0.0
+2020-21,Arunachal Pradesh,III,0.0,0.0
+2020-21,Assam,I,12.0,450.0
+2020-21,Assam,II,0.0,0.0
+2020-21,Assam,III,0.0,0.0
+2020-21,Bihar,I,3.0,843.0
+2020-21,Bihar,II,0.0,0.0
+2020-21,Bihar,III,0.0,0.0
+2020-21,Chhattisgarh,I,69.0,286.0
+2020-21,Chhattisgarh,II,0.0,0.0
+2020-21,Chhattisgarh,III,0.0,0.0
+2020-21,Goa,I,0.0,0.0
+2020-21,Goa,II,4.0,65.66
+2020-21,Goa,III,1.0,32.0
+2020-21,Gujarat,I,0.0,0.0
+2020-21,Gujarat,II,6.0,285.0
+2020-21,Gujarat,III,0.0,0.0
+2020-21,Haryana,I,1.0,91.0
+2020-21,Haryana,II,0.0,0.0
+2020-21,Haryana,III,0.0,0.0
+2020-21,Himachal Pradesh,I,74.0,533.0
+2020-21,Himachal Pradesh,II,0.0,0.0
+2020-21,Himachal Pradesh,III,0.0,0.0
+2020-21,Jharkhand,I,6.0,277.0
+2020-21,Jharkhand,II,0.0,0.0
+2020-21,Jharkhand,III,0.0,0.0
+2020-21,Karnataka,I,27.0,305.0
+2020-21,Karnataka,II,0.0,0.0
+2020-21,Karnataka,III,0.0,0.0
+2020-21,Kerala,I,0.0,0.0
+2020-21,Kerala,II,1.0,81.5
+2020-21,Kerala,III,0.0,0.0
+2020-21,Madhya Pradesh,I,0.0,0.0
+2020-21,Madhya Pradesh,II,16.0,660.0
+2020-21,Madhya Pradesh,III,9.0,660.0
+2020-21,Maharashtra,I,68.0,514.0
+2020-21,Maharashtra,II,0.0,0.0
+2020-21,Maharashtra,III,0.0,0.0
+2020-21,Manipur,I,16.0,317.16
+2020-21,Manipur,II,0.0,0.0
+2020-21,Manipur,III,0.0,0.0
+2020-21,Meghalaya,I,26.0,200.0
+2020-21,Meghalaya,II,0.0,0.0
+2020-21,Meghalaya,III,0.0,0.0
+2020-21,Mizoram,I,13.0,200.0
+2020-21,Mizoram,II,0.0,0.0
+2020-21,Mizoram,III,0.0,0.0
+2020-21,Nagaland,I,14.0,200.0
+2020-21,Nagaland,II,0.0,0.0
+2020-21,Nagaland,III,0.0,0.0
+2020-21,Odisha,I,21.0,388.0
+2020-21,Odisha,II,0.0,0.0
+2020-21,Odisha,III,1.0,83.5
+2020-21,Punjab,I,33.0,296.5
+2020-21,Punjab,II,0.0,0.0
+2020-21,Punjab,III,0.0,0.0
+2020-21,Rajasthan,I,33.0,1002.0
+2020-21,Rajasthan,II,0.0,0.0
+2020-21,Rajasthan,III,0.0,0.0
+2020-21,Sikkim,I,9.0,200.0
+2020-21,Sikkim,II,0.0,0.0
+2020-21,Sikkim,III,0.0,0.0
+2020-21,Tamil Nadu,I,0.0,0.0
+2020-21,Tamil Nadu,II,0.0,0.0
+2020-21,Tamil Nadu,III,0.0,0.0
+2020-21,Telangana,I,44.0,358.0
+2020-21,Telangana,II,0.0,0.0
+2020-21,Telangana,III,0.0,0.0
+2020-21,Tripura,I,50.0,200.0
+2020-21,Tripura,II,0.0,0.0
+2020-21,Tripura,III,16.0,100.0
+2020-21,Uttar Pradesh,I,4.0,976.0
+2020-21,Uttar Pradesh,II,0.0,0.0
+2020-21,Uttar Pradesh,III,0.0,0.0
+2020-21,Uttarakhand,I,126.0,450.0
+2020-21,Uttarakhand,II,0.0,0.0
+2020-21,Uttarakhand,III,81.0,225.0
+2020-21,West Bengal,I,32.0,630.0
+2020-21,West Bengal,II,0.0,0.0
+2020-21,West Bengal,III,0.0,0.0
+2021-22,Andhra Pradesh,I,0.0,0.0
+2021-22,Andhra Pradesh,II,34.0,501.79
+2021-22,Andhra Pradesh,III,0.0,0.0
+2021-22,Arunachal Pradesh,I,154.0,371.19
+2021-22,Arunachal Pradesh,II,0.0,0.0
+2021-22,Arunachal Pradesh,III,0.0,0.0
+2021-22,Assam,I,5.0,600.0
+2021-22,Assam,II,0.0,0.0
+2021-22,Assam,III,0.0,0.0
+2021-22,Bihar,I,0.0,0.0
+2021-22,Bihar,II,2.0,1246.5
+2021-22,Bihar,III,0.0,0.0
+2021-22,Chhattisgarh,I,0.0,0.0
+2021-22,Chhattisgarh,II,95.0,423.0
+2021-22,Chhattisgarh,III,0.0,0.0
+2021-22,Goa,I,0.0,0.0
+2021-22,Goa,II,10.0,111.04
+2021-22,Goa,III,0.0,0.0
+2021-22,Gujarat,I,0.0,0.0
+2021-22,Gujarat,II,3.0,432.0
+2021-22,Gujarat,III,0.0,0.0
+2021-22,Haryana,I,0.0,0.0
+2021-22,Haryana,II,2.0,135.0
+2021-22,Haryana,III,0.0,0.0
+2021-22,Himachal Pradesh,I,199.0,800.0
+2021-22,Himachal Pradesh,II,0.0,0.0
+2021-22,Himachal Pradesh,III,0.0,0.0
+2021-22,Jharkhand,I,0.0,0.0
+2021-22,Jharkhand,II,16.0,246.0
+2021-22,Jharkhand,III,0.0,0.0
+2021-22,Karnataka,I,0.0,0.0
+2021-22,Karnataka,II,3.0,451.5
+2021-22,Karnataka,III,0.0,0.0
+2021-22,Kerala,I,0.0,0.0
+2021-22,Kerala,II,2.0,238.5
+2021-22,Kerala,III,0.0,0.0
+2021-22,Madhya Pradesh,I,0.0,0.0
+2021-22,Madhya Pradesh,II,13.0,973.5
+2021-22,Madhya Pradesh,III,4.0,538.86
+2021-22,Maharashtra,I,0.0,0.0
+2021-22,Maharashtra,II,73.0,771.73
+2021-22,Maharashtra,III,0.0,0.0
+2021-22,Manipur,I,15.0,212.85
+2021-22,Manipur,II,0.0,0.0
+2021-22,Manipur,III,0.0,0.0
+2021-22,Meghalaya,I,17.0,281.2
+2021-22,Meghalaya,II,0.0,0.0
+2021-22,Meghalaya,III,0.0,0.0
+2021-22,Mizoram,I,64.0,299.99
+2021-22,Mizoram,II,0.0,0.0
+2021-22,Mizoram,III,0.0,0.0
+2021-22,Nagaland,I,23.0,300.0
+2021-22,Nagaland,II,0.0,0.0
+2021-22,Nagaland,III,0.0,0.0
+2021-22,Odisha,I,0.0,0.0
+2021-22,Odisha,II,13.0,517.12
+2021-22,Odisha,III,0.0,0.0
+2021-22,Punjab,I,0.0,0.0
+2021-22,Punjab,II,33.0,223.5
+2021-22,Punjab,III,0.0,0.0
+2021-22,Rajasthan,I,0.0,0.0
+2021-22,Rajasthan,II,2.0,692.41
+2021-22,Rajasthan,III,0.0,0.0
+2021-22,Sikkim,I,16.0,300.0
+2021-22,Sikkim,II,0.0,0.0
+2021-22,Sikkim,III,0.0,0.0
+2021-22,Tamil Nadu,I,0.0,0.0
+2021-22,Tamil Nadu,II,13.0,505.5
+2021-22,Tamil Nadu,III,0.0,0.0
+2021-22,Telangana,I,0.0,0.0
+2021-22,Telangana,II,64.0,214.14
+2021-22,Telangana,III,0.0,0.0
+2021-22,Tripura,I,167.0,118.54
+2021-22,Tripura,II,0.0,0.0
+2021-22,Tripura,III,0.0,0.0
+2021-22,Uttar Pradesh,I,24.0,1483.0
+2021-22,Uttar Pradesh,II,0.0,0.0
+2021-22,Uttar Pradesh,III,0.0,0.0
+2021-22,Uttarakhand,I,197.0,263.92
+2021-22,Uttarakhand,II,0.0,0.0
+2021-22,Uttarakhand,III,0.0,0.0
+2021-22,West Bengal,I,0.0,0.0
+2021-22,West Bengal,II,17.0,933.0
+2021-22,West Bengal,III,0.0,0.0
+2022-23,Andhra Pradesh,I,72.0,4839.11
+2022-23,Andhra Pradesh,II,2.0,202.0
+2022-23,Andhra Pradesh,III,2.0,229.75
+2022-23,Andhra Pradesh,IV,2.0,65.63
+2022-23,Arunachal Pradesh,I,196.0,1390.48
+2022-23,Arunachal Pradesh,II,3.0,87.85
+2022-23,Arunachal Pradesh,III,0.0,0.0
+2022-23,Arunachal Pradesh,IV,2.0,35.77
+2022-23,Assam,I,164.0,3753.0
+2022-23,Assam,II,2.0,156.0
+2022-23,Assam,III,0.0,0.0
+2022-23,Assam,IV,5.0,109.54
+2022-23,Bihar,I,114.0,7754.07
+2022-23,Bihar,II,20.0,490.36
+2022-23,Bihar,III,1.0,125.19
+2022-23,Bihar,IV,1.0,86.23
+2022-23,Chhattisgarh,I,247.0,2202.55
+2022-23,Chhattisgarh,II,27.0,168.42
+2022-23,Chhattisgarh,III,2.0,309.0
+2022-23,Chhattisgarh,IV,,0.0
+2022-23,Goa,I,34.0,463.5
+2022-23,Goa,II,1.0,19.0
+2022-23,Goa,III,0.0,0.0
+2022-23,Goa,IV,2.0,40.25
+2022-23,Gujarat,I,107.0,2638.0
+2022-23,Gujarat,II,3.0,174.0
+2022-23,Gujarat,III,0.0,0.0
+2022-23,Gujarat,IV,1.0,110.52
+2022-23,Haryana,I,1.0,829.0
+2022-23,Haryana,II,3.0,55.0
+2022-23,Haryana,III,0.0,0.0
+2022-23,Haryana,IV,1.0,83.0
+2022-23,Himachal Pradesh,I,42.0,488.81
+2022-23,Himachal Pradesh,II,3.0,42.0
+2022-23,Himachal Pradesh,III,0.0,0.0
+2022-23,Himachal Pradesh,IV,3.0,69.99
+2022-23,Jharkhand,I,330.0,2646.0
+2022-23,Jharkhand,II,3.0,165.0
+2022-23,Jharkhand,III,0.0,0.0
+2022-23,Jharkhand,IV,3.0,69.32
+2022-23,Karnataka,I,14.0,2918.0
+2022-23,Karnataka,II,2.0,182.0
+2022-23,Karnataka,III,0.0,0.0
+2022-23,Karnataka,IV,8.0,143.35
+2022-23,Kerala,I,112.0,1540.0
+2022-23,Kerala,II,2.0,96.0
+2022-23,Kerala,III,1.0,44.45
+2022-23,Kerala,IV,6.0,77.29
+2022-23,Madhya Pradesh,I,99.0,6280.0
+2022-23,Madhya Pradesh,II,11.0,393.0
+2022-23,Madhya Pradesh,III,2.0,105.34
+2022-23,Madhya Pradesh,IV,2.0,112.17
+2022-23,Maharashtra,I,326.0,4994.23
+2022-23,Maharashtra,II,8.0,316.0
+2022-23,Maharashtra,III,2.0,228.4
+2022-23,Maharashtra,IV,1.0,91.73
+2022-23,Manipur,I,26.0,275.75
+2022-23,Manipur,II,3.0,36.0
+2022-23,Manipur,III,0.0,0.0
+2022-23,Manipur,IV,2.0,22.81
+2022-23,Meghalaya,I,127.0,921.0
+2022-23,Meghalaya,II,2.0,38.0
+2022-23,Meghalaya,III,0.0,0.0
+2022-23,Meghalaya,IV,1.0,40.02
+2022-23,Mizoram,I,86.0,200.0
+2022-23,Mizoram,II,1.0,25.0
+2022-23,Mizoram,III,0.0,0.0
+2022-23,Mizoram,IV,1.0,22.5
+2022-23,Nagaland,I,70.0,455.0
+2022-23,Nagaland,II,5.0,28.43
+2022-23,Nagaland,III,0.0,0.0
+2022-23,Nagaland,IV,2.0,20.73
+2022-23,Odisha,I,0.0,0.0
+2022-23,Odisha,II,0.0,0.0
+2022-23,Odisha,III,0.0,0.0
+2022-23,Odisha,IV,0.0,0.0
+2022-23,Punjab,I,76.0,634.9
+2022-23,Punjab,II,1.0,90.0
+2022-23,Punjab,III,0.0,0.0
+2022-23,Punjab,IV,2.0,73.32
+2022-23,Rajasthan,I,168.0,4733.85
+2022-23,Rajasthan,II,7.0,301.0
+2022-23,Rajasthan,III,0.0,0.0
+2022-23,Rajasthan,IV,5.0,75.96
+2022-23,Sikkim,I,26.0,442.98
+2022-23,Sikkim,II,1.0,19.0
+2022-23,Sikkim,III,0.0,0.0
+2022-23,Sikkim,IV,5.0,39.38
+2022-23,Tamil Nadu,I,3.0,3263.0
+2022-23,Tamil Nadu,II,8.0,204.0
+2022-23,Tamil Nadu,III,0.0,0.0
+2022-23,Tamil Nadu,IV,1.0,120.27
+2022-23,Telangana,I,39.0,1682.0
+2022-23,Telangana,II,1.0,100.0
+2022-23,Telangana,III,2.0,573.4
+2022-23,Telangana,IV,1.0,55.58
+2022-23,Tripura,I,11.0,216.34
+2022-23,Tripura,II,4.0,35.0
+2022-23,Tripura,III,0.0,0.0
+2022-23,Tripura,IV,3.0,48.45
+2022-23,Uttar Pradesh,I,3.0,6512.66
+2022-23,Uttar Pradesh,II,14.0,896.91
+2022-23,Uttar Pradesh,III,0.0,0.0
+2022-23,Uttar Pradesh,IV,1.0,80.93
+2022-23,Uttarakhand,I,59.0,764.09
+2022-23,Uttarakhand,II,2.0,56.0
+2022-23,Uttarakhand,III,0.0,0.0
+2022-23,Uttarakhand,IV,2.0,65.92
+2022-23,West Bengal,I,318.0,2973.19
+2022-23,West Bengal,II,30.0,376.0
+2022-23,West Bengal,III,0.0,0.0
+2022-23,West Bengal,IV,3.0,74.73
+2022-23,Andhra Pradesh,V,1.0,126.0
+2022-23,Andhra Pradesh,VI,2.0,643.07
+2022-23,Andhra Pradesh,VII,0.0,0.0
+2022-23,Andhra Pradesh,VIII,0.0,0.0
+2022-23,Arunachal Pradesh,V,1.0,50.0
+2022-23,Arunachal Pradesh,VI,0.0,0.0
+2022-23,Arunachal Pradesh,VII,0.0,0.0
+2022-23,Arunachal Pradesh,VIII,0.0,0.0
+2022-23,Assam,V,1.0,79.0
+2022-23,Assam,VI,10.0,190.0
+2022-23,Assam,VII,0.0,0.0
+2022-23,Assam,VIII,3.0,12.6
+2022-23,Bihar,V,0.0,0.0
+2022-23,Bihar,VI,0.0,0.0
+2022-23,Bihar,VII,0.0,0.0
+2022-23,Bihar,VIII,0.0,0.0
+2022-23,Chhattisgarh,V,2.0,65.0
+2022-23,Chhattisgarh,VI,1.0,197.0
+2022-23,Chhattisgarh,VII,0.0,0.0
+2022-23,Chhattisgarh,VIII,0.0,0.0
+2022-23,Goa,V,1.0,50.0
+2022-23,Goa,VI,0.0,0.0
+2022-23,Goa,VII,0.0,0.0
+2022-23,Goa,VIII,0.0,0.0
+2022-23,Gujarat,V,1.0,154.0
+2022-23,Gujarat,VI,30.0,969.3
+2022-23,Gujarat,VII,0.0,0.0
+2022-23,Gujarat,VIII,0.0,0.0
+2022-23,Haryana,V,1.0,65.0
+2022-23,Haryana,VI,1.0,235.0
+2022-23,Haryana,VII,0.0,0.0
+2022-23,Haryana,VIII,0.0,0.0
+2022-23,Himachal Pradesh,V,1.0,50.0
+2022-23,Himachal Pradesh,VI,0.0,0.0
+2022-23,Himachal Pradesh,VII,0.0,0.0
+2022-23,Himachal Pradesh,VIII,0.0,0.0
+2022-23,Jharkhand,V,1.0,84.0
+2022-23,Jharkhand,VI,0.0,0.0
+2022-23,Jharkhand,VII,0.0,0.0
+2022-23,Jharkhand,VIII,0.0,0.0
+2022-23,Karnataka,V,1.0,156.0
+2022-23,Karnataka,VI,0.0,0.0
+2022-23,Karnataka,VII,0.0,0.0
+2022-23,Karnataka,VIII,0.0,0.0
+2022-23,Kerala,V,1.0,85.0
+2022-23,Kerala,VI,4.0,60.0
+2022-23,Kerala,VII,0.0,0.0
+2022-23,Kerala,VIII,0.0,0.0
+2022-23,Madhya Pradesh,V,1.0,185.0
+2022-23,Madhya Pradesh,VI,3.0,189.0
+2022-23,Madhya Pradesh,VII,1.0,20.69
+2022-23,Madhya Pradesh,VIII,1.0,75.0
+2022-23,Maharashtra,V,1.0,286.0
+2022-23,Maharashtra,VI,4.0,789.3
+2022-23,Maharashtra,VII,0.0,0.0
+2022-23,Maharashtra,VIII,3.0,38.5
+2022-23,Manipur,V,1.0,50.0
+2022-23,Manipur,VI,4.0,82.66
+2022-23,Manipur,VII,0.0,0.0
+2022-23,Manipur,VIII,0.0,0.0
+2022-23,Meghalaya,V,1.0,50.0
+2022-23,Meghalaya,VI,0.0,0.0
+2022-23,Meghalaya,VII,0.0,0.0
+2022-23,Meghalaya,VIII,0.0,0.0
+2022-23,Mizoram,V,1.0,50.0
+2022-23,Mizoram,VI,0.0,0.0
+2022-23,Mizoram,VII,0.0,0.0
+2022-23,Mizoram,VIII,0.0,0.0
+2022-23,Nagaland,V,0.0,0.0
+2022-23,Nagaland,VI,0.0,0.0
+2022-23,Nagaland,VII,0.0,0.0
+2022-23,Nagaland,VIII,0.0,0.0
+2022-23,Odisha,V,0.0,0.0
+2022-23,Odisha,VI,0.0,0.0
+2022-23,Odisha,VII,0.0,0.0
+2022-23,Odisha,VIII,1.0,75.0
+2022-23,Punjab,V,0.0,0.0
+2022-23,Punjab,VI,0.0,0.0
+2022-23,Punjab,VII,0.0,0.0
+2022-23,Punjab,VIII,0.0,0.0
+2022-23,Rajasthan,V,1.0,175.0
+2022-23,Rajasthan,VI,14.0,309.83
+2022-23,Rajasthan,VII,0.0,0.0
+2022-23,Rajasthan,VIII,0.0,0.0
+2022-23,Sikkim,V,1.0,50.0
+2022-23,Sikkim,VI,0.0,0.0
+2022-23,Sikkim,VII,0.0,0.0
+2022-23,Sikkim,VIII,0.0,0.0
+2022-23,Tamil Nadu,V,1.0,184.0
+2022-23,Tamil Nadu,VI,1.0,240.0
+2022-23,Tamil Nadu,VII,0.0,0.0
+2022-23,Tamil Nadu,VIII,0.0,0.0
+2022-23,Telangana,V,1.0,90.0
+2022-23,Telangana,VI,0.0,0.0
+2022-23,Telangana,VII,0.0,0.0
+2022-23,Telangana,VIII,0.0,0.0
+2022-23,Tripura,V,1.0,50.0
+2022-23,Tripura,VI,0.0,0.0
+2022-23,Tripura,VII,0.0,0.0
+2022-23,Tripura,VIII,0.0,0.0
+2022-23,Uttar Pradesh,V,1.0,300.0
+2022-23,Uttar Pradesh,VI,0.0,0.0
+2022-23,Uttar Pradesh,VII,0.0,0.0
+2022-23,Uttar Pradesh,VIII,7.0,150.0
+2022-23,Uttarakhand,V,1.0,50.0
+2022-23,Uttarakhand,VI,14.0,188.0
+2022-23,Uttarakhand,VII,0.0,0.0
+2022-23,Uttarakhand,VIII,0.0,0.0
+2022-23,West Bengal,V,1.0,232.0
+2022-23,West Bengal,VI,0.0,0.0
+2022-23,West Bengal,VII,0.0,0.0
+2022-23,West Bengal,VIII,0.0,0.0
+2023-24,Andhra Pradesh,I,59.0,3929.31
+2023-24,Andhra Pradesh,II,1.0,11.5
+2023-24,Andhra Pradesh,III,0.0,0.0
+2023-24,Arunachal Pradesh,I,421.0,2222.52
+2023-24,Arunachal Pradesh,II,0.0,0.0
+2023-24,Arunachal Pradesh,III,1.0,29.4
+2023-24,Assam,I,270.0,4121.39
+2023-24,Assam,II,4.0,52.4
+2023-24,Assam,III,40.0,682.5
+2023-24,Bihar,I,125.0,8614.4
+2023-24,Bihar,II,3.0,60.7
+2023-24,Bihar,III,0.0,0.0
+2023-24,Chhattisgarh,I,416.0,3170.24
+2023-24,Chhattisgarh,II,7.0,68.62
+2023-24,Chhattisgarh,III,0.0,0.0
+2023-24,Goa,I,36.0,540.4
+2023-24,Goa,II,1.0,3.5
+2023-24,Goa,III,5.0,38.94
+2023-24,Gujarat,I,132.0,3322.34
+2023-24,Gujarat,II,16.0,152.48
+2023-24,Gujarat,III,5.0,206.0
+2023-24,Haryana,I,4.0,1043.55
+2023-24,Haryana,II,1.0,50.0
+2023-24,Haryana,III,1.0,381.0
+2023-24,Himachal Pradesh,I,56.0,1162.01
+2023-24,Himachal Pradesh,II,4.0,25.0
+2023-24,Himachal Pradesh,III,1.0,69.2
+2023-24,Jharkhand,I,167.0,4367.45
+2023-24,Jharkhand,II,1.0,6.7
+2023-24,Jharkhand,III,0.0,0.0
+2023-24,Karnataka,I,20.0,3124.95
+2023-24,Karnataka,II,2.0,116.82
+2023-24,Karnataka,III,5.0,77.0
+2023-24,Kerala,I,0.0,0.0
+2023-24,Kerala,II,0.0,0.0
+2023-24,Kerala,III,15.0,0.0
+2023-24,Madhya Pradesh,I,338.0,11629.21
+2023-24,Madhya Pradesh,II,2.0,25.0
+2023-24,Madhya Pradesh,III,36.0,690.0
+2023-24,Maharashtra,I,301.0,4717.36
+2023-24,Maharashtra,II,1.0,32.29
+2023-24,Maharashtra,III,8.0,212.6
+2023-24,Manipur,I,35.0,343.76
+2023-24,Manipur,II,0.0,0.0
+2023-24,Manipur,III,2.0,103.0
+2023-24,Meghalaya,I,167.0,1022.48
+2023-24,Meghalaya,II,0.0,0.0
+2023-24,Meghalaya,III,0.0,98.49
+2023-24,Mizoram,I,201.0,466.69
+2023-24,Mizoram,II,1.0,3.5
+2023-24,Mizoram,III,6.0,82.0
+2023-24,Nagaland,I,101.0,851.7
+2023-24,Nagaland,II,0.0,0.0
+2023-24,Nagaland,III,2.0,25.3
+2023-24,Odisha,I,76.0,2946.21
+2023-24,Odisha,II,1.0,13.46
+2023-24,Odisha,III,6.0,116.0
+2023-24,Punjab,I,0.0,0.0
+2023-24,Punjab,II,1.0,0.0
+2023-24,Punjab,III,10.0,0.0
+2023-24,Rajasthan,I,440.0,7968.22
+2023-24,Rajasthan,II,2.0,70.8
+2023-24,Rajasthan,III,11.0,259.4
+2023-24,Sikkim,I,20.0,581.62
+2023-24,Sikkim,II,0.0,0.0
+2023-24,Sikkim,III,3.0,150.0
+2023-24,Tamil Nadu,I,3.0,3895.0
+2023-24,Tamil Nadu,II,0.0,0.0
+2023-24,Tamil Nadu,III,9.0,905.0
+2023-24,Telangana,I,79.0,1024.58
+2023-24,Telangana,II,0.0,0.0
+2023-24,Telangana,III,9.0,356.5
+2023-24,Tripura,I,213.0,491.92
+2023-24,Tripura,II,0.0,0.0
+2023-24,Tripura,III,1.0,83.8
+2023-24,Uttar Pradesh,I,217.0,17939.0
+2023-24,Uttar Pradesh,II,0.0,71.14
+2023-24,Uttar Pradesh,III,16.0,321.32
+2023-24,Uttarakhand,I,104.0,1624.41
+2023-24,Uttarakhand,II,6.0,33.3
+2023-24,Uttarakhand,III,2.0,36.0
+2023-24,West Bengal,I,494.0,5015.58
+2023-24,West Bengal,II,0.0,0.0
+2023-24,West Bengal,III,0.0,0.0
+2023-24,Andhra Pradesh,IV,2.0,150.0
+2023-24,Andhra Pradesh,V,0.0,0.0
+2023-24,Andhra Pradesh,VI,1.0,0.0
+2023-24,Arunachal Pradesh,IV,0.0,0.0
+2023-24,Arunachal Pradesh,V,5.0,17.5
+2023-24,Arunachal Pradesh,VI,1.0,94.0
+2023-24,Assam,IV,28.0,248.24
+2023-24,Assam,V,1.0,67.5
+2023-24,Assam,VI,1.0,113.0
+2023-24,Bihar,IV,0.0,0.0
+2023-24,Bihar,V,2.0,33.35
+2023-24,Bihar,VI,1.0,106.34
+2023-24,Chhattisgarh,IV,0.0,0.0
+2023-24,Chhattisgarh,V,4.0,26.0
+2023-24,Chhattisgarh,VI,46.0,100.39
+2023-24,Goa,IV,0.0,0.0
+2023-24,Goa,V,2.0,25.0
+2023-24,Goa,VI,1.0,50.0
+2023-24,Gujarat,IV,35.0,400.0
+2023-24,Gujarat,V,11.0,72.5
+2023-24,Gujarat,VI,1.0,101.0
+2023-24,Haryana,IV,12.0,150.0
+2023-24,Haryana,V,0.0,0.0
+2023-24,Haryana,VI,1.0,77.5
+2023-24,Himachal Pradesh,IV,15.0,125.0
+2023-24,Himachal Pradesh,V,1.0,25.0
+2023-24,Himachal Pradesh,VI,1.0,66.0
+2023-24,Jharkhand,IV,2.0,125.0
+2023-24,Jharkhand,V,0.0,0.0
+2023-24,Jharkhand,VI,1.0,81.46
+2023-24,Karnataka,IV,2.0,200.0
+2023-24,Karnataka,V,1.0,132.0
+2023-24,Karnataka,VI,1.0,96.5
+2023-24,Kerala,IV,6.0,0.0
+2023-24,Kerala,V,1.0,0.0
+2023-24,Kerala,VI,0.0,0.0
+2023-24,Madhya Pradesh,IV,11.0,150.0
+2023-24,Madhya Pradesh,V,0.0,0.0
+2023-24,Madhya Pradesh,VI,1.0,142.0
+2023-24,Maharashtra,IV,14.0,199.99
+2023-24,Maharashtra,V,2.0,116.5
+2023-24,Maharashtra,VI,1.0,97.57
+2023-24,Manipur,IV,0.0,0.0
+2023-24,Manipur,V,3.0,21.44
+2023-24,Manipur,VI,1.0,74.5
+2023-24,Meghalaya,IV,0.0,0.0
+2023-24,Meghalaya,V,14.0,25.0
+2023-24,Meghalaya,VI,1.0,66.0
+2023-24,Mizoram,IV,3.0,75.0
+2023-24,Mizoram,V,1.0,25.0
+2023-24,Mizoram,VI,1.0,63.5
+2023-24,Nagaland,IV,0.0,0.0
+2023-24,Nagaland,V,1.0,10.45
+2023-24,Nagaland,VI,1.0,72.5
+2023-24,Odisha,IV,1.0,300.0
+2023-24,Odisha,V,5.0,62.91
+2023-24,Odisha,VI,1.0,93.56
+2023-24,Punjab,IV,1.0,0.0
+2023-24,Punjab,V,0.0,0.0
+2023-24,Punjab,VI,0.0,0.0
+2023-24,Rajasthan,IV,0.0,0.0
+2023-24,Rajasthan,V,15.0,114.0
+2023-24,Rajasthan,VI,1.0,101.0
+2023-24,Sikkim,IV,0.0,0.0
+2023-24,Sikkim,V,1.0,13.23
+2023-24,Sikkim,VI,1.0,53.0
+2023-24,Tamil Nadu,IV,1.0,200.0
+2023-24,Tamil Nadu,V,4.0,108.19
+2023-24,Tamil Nadu,VI,1.0,111.5
+2023-24,Telangana,IV,6.0,350.0
+2023-24,Telangana,V,36.0,116.26
+2023-24,Telangana,VI,1.0,101.0
+2023-24,Tripura,IV,0.0,0.0
+2023-24,Tripura,V,0.0,0.0
+2023-24,Tripura,VI,1.0,57.0
+2023-24,Uttar Pradesh,IV,15.0,200.0
+2023-24,Uttar Pradesh,V,0.0,0.0
+2023-24,Uttar Pradesh,VI,3.0,185.12
+2023-24,Uttarakhand,IV,12.0,125.0
+2023-24,Uttarakhand,V,1.0,25.0
+2023-24,Uttarakhand,VI,1.0,68.0
+2023-24,West Bengal,IV,0.0,0.0
+2023-24,West Bengal,V,0.0,0.0
+2023-24,West Bengal,VI,0.0,0.0
+2023-24,Andhra Pradesh,VII,0.0,0.0
+2023-24,Andhra Pradesh,VIII,0.0,0.0
+2023-24,Arunachal Pradesh,VII,0.0,0.0
+2023-24,Arunachal Pradesh,VIII,0.0,0.0
+2023-24,Assam,VII,1.0,519.4
+2023-24,Assam,VIII,0.0,0.0
+2023-24,Bihar,VII,0.0,0.0
+2023-24,Bihar,VIII,0.0,0.0
+2023-24,Chhattisgarh,VII,0.0,0.0
+2023-24,Chhattisgarh,VIII,0.0,0.0
+2023-24,Goa,VII,1.0,37.35
+2023-24,Goa,VIII,0.0,0.0
+2023-24,Gujarat,VII,0.0,0.0
+2023-24,Gujarat,VIII,0.0,0.0
+2023-24,Haryana,VII,0.0,0.0
+2023-24,Haryana,VIII,0.0,0.0
+2023-24,Himachal Pradesh,VII,1.0,43.76
+2023-24,Himachal Pradesh,VIII,0.0,0.0
+2023-24,Jharkhand,VII,0.0,0.0
+2023-24,Jharkhand,VIII,0.0,0.0
+2023-24,Karnataka,VII,1.0,131.98
+2023-24,Karnataka,VIII,0.0,0.0
+2023-24,Kerala,VII,0.0,0.0
+2023-24,Kerala,VIII,0.0,0.0
+2023-24,Madhya Pradesh,VII,0.0,0.0
+2023-24,Madhya Pradesh,VIII,0.0,0.0
+2023-24,Maharashtra,VII,0.0,0.0
+2023-24,Maharashtra,VIII,0.0,0.0
+2023-24,Manipur,VII,0.0,0.0
+2023-24,Manipur,VIII,0.0,0.0
+2023-24,Meghalaya,VII,1.0,81.09
+2023-24,Meghalaya,VIII,0.0,0.0
+2023-24,Mizoram,VII,1.0,27.59
+2023-24,Mizoram,VIII,0.0,0.0
+2023-24,Nagaland,VII,3.0,13.25
+2023-24,Nagaland,VIII,0.0,0.0
+2023-24,Odisha,VII,0.0,0.0
+2023-24,Odisha,VIII,0.0,0.0
+2023-24,Punjab,VII,0.0,0.0
+2023-24,Punjab,VIII,0.0,0.0
+2023-24,Rajasthan,VII,0.0,0.0
+2023-24,Rajasthan,VIII,0.0,0.0
+2023-24,Sikkim,VII,0.0,0.0
+2023-24,Sikkim,VIII,0.0,0.0
+2023-24,Tamil Nadu,VII,2.0,106.73
+2023-24,Tamil Nadu,VIII,0.0,0.0
+2023-24,Telangana,VII,0.0,0.0
+2023-24,Telangana,VIII,0.0,0.0
+2023-24,Tripura,VII,1.0,30.2
+2023-24,Tripura,VIII,0.0,0.0
+2023-24,Uttar Pradesh,VII,1.0,498.5
+2023-24,Uttar Pradesh,VIII,0.0,0.0
+2023-24,Uttarakhand,VII,0.0,0.0
+2023-24,Uttarakhand,VIII,0.0,0.0
+2023-24,West Bengal,VII,0.0,0.0
+2023-24,West Bengal,VIII,0.0,0.0
+2024-25,Andhra Pradesh,I,63.0,4452.0
+2024-25,Andhra Pradesh,II,0.0,0.0
+2024-25,Andhra Pradesh,III,2.0,113.75
+2024-25,Arunachal Pradesh,I,37.0,1869.74
+2024-25,Arunachal Pradesh,II,0.0,0.0
+2024-25,Arunachal Pradesh,III,1.0,30.68
+2024-25,Assam,I,475.0,4300.0
+2024-25,Assam,II,0.0,180.5
+2024-25,Assam,III,2.0,126.64
+2024-25,Bihar,I,158.0,10021.66
+2024-25,Bihar,II,0.0,0.0
+2024-25,Bihar,III,2.0,97.1
+2024-25,Chhattisgarh,I,431.0,2728.3
+2024-25,Chhattisgarh,II,0.0,0.0
+2024-25,Chhattisgarh,III,2.0,97.46
+2024-25,Goa,I,11.0,319.5
+2024-25,Goa,II,0.0,0.0
+2024-25,Goa,III,2.0,124.21
+2024-25,Gujarat,I,89.0,2658.81
+2024-25,Gujarat,II,0.0,72.5
+2024-25,Gujarat,III,2.0,99.7
+2024-25,Haryana,I,6.0,346.66
+2024-25,Haryana,II,0.0,0.0
+2024-25,Haryana,III,0.0,0.0
+2024-25,Himachal Pradesh,I,16.0,1134.1
+2024-25,Himachal Pradesh,II,0.0,68.76
+2024-25,Himachal Pradesh,III,0.0,0.0
+2024-25,Jharkhand,I,76.0,1088.42
+2024-25,Jharkhand,II,0.0,0.0
+2024-25,Jharkhand,III,1.0,23.01
+2024-25,Karnataka,I,22.0,3009.0
+2024-25,Karnataka,II,0.0,263.98
+2024-25,Karnataka,III,2.0,131.45
+2024-25,Kerala,I,26.0,1916.26
+2024-25,Kerala,II,0.0,60.0
+2024-25,Kerala,III,2.0,102.33
+2024-25,Madhya Pradesh,I,174.0,6404.92
+2024-25,Madhya Pradesh,II,0.0,0.0
+2024-25,Madhya Pradesh,III,2.0,131.54
+2024-25,Maharashtra,I,189.0,3173.48
+2024-25,Maharashtra,II,0.0,116.5
+2024-25,Maharashtra,III,2.0,96.39
+2024-25,Manipur,I,48.0,762.04
+2024-25,Manipur,II,0.0,0.0
+2024-25,Manipur,III,1.0,59.06
+2024-25,Meghalaya,I,127.0,844.0
+2024-25,Meghalaya,II,0.0,147.09
+2024-25,Meghalaya,III,2.0,131.04
+2024-25,Mizoram,I,27.0,687.5
+2024-25,Mizoram,II,0.0,27.59
+2024-25,Mizoram,III,0.0,0.0
+2024-25,Nagaland,I,142.0,769.85
+2024-25,Nagaland,II,0.0,96.2
+2024-25,Nagaland,III,0.0,0.0
+2024-25,Odisha,I,39.0,3643.59
+2024-25,Odisha,II,0.0,62.91
+2024-25,Odisha,III,2.0,131.93
+2024-25,Punjab,I,70.0,742.39
+2024-25,Punjab,II,0.0,0.0
+2024-25,Punjab,III,1.0,35.28
+2024-25,Rajasthan,I,53.0,4624.47
+2024-25,Rajasthan,II,0.0,0.0
+2024-25,Rajasthan,III,2.0,96.31
+2024-25,Sikkim,I,14.0,532.5
+2024-25,Sikkim,II,0.0,66.23
+2024-25,Sikkim,III,2.0,109.27
+2024-25,Tamil Nadu,I,56.0,4470.69
+2024-25,Tamil Nadu,II,0.0,106.73
+2024-25,Tamil Nadu,III,3.0,112.13
+2024-25,Telangana,I,162.0,1340.96
+2024-25,Telangana,II,0.0,0.0
+2024-25,Telangana,III,2.0,93.61
+2024-25,Tripura,I,409.0,380.97
+2024-25,Tripura,II,0.0,87.2
+2024-25,Tripura,III,1.0,64.48
+2024-25,Uttar Pradesh,I,384.0,13519.41
+2024-25,Uttar Pradesh,II,0.0,0.0
+2024-25,Uttar Pradesh,III,0.0,101.83
+2024-25,Uttarakhand,I,81.0,1385.62
+2024-25,Uttarakhand,II,0.0,25.0
+2024-25,Uttarakhand,III,1.0,66.0
+2024-25,West Bengal,I,271.0,6207.0
+2024-25,West Bengal,II,0.0,0.0
+2024-25,West Bengal,III,0.0,0.0
+2024-25,Andhra Pradesh,IV,0.0,0.0
+2024-25,Andhra Pradesh,V,4.0,800.0
+2024-25,Andhra Pradesh,VI,0.0,0.0
+2024-25,Arunachal Pradesh,IV,2.0,10.24
+2024-25,Arunachal Pradesh,V,23.0,200.0
+2024-25,Arunachal Pradesh,VI,0.0,0.0
+2024-25,Assam,IV,2.0,37.66
+2024-25,Assam,V,79.0,800.0
+2024-25,Assam,VI,0.0,0.0
+2024-25,Bihar,IV,1.0,63.16
+2024-25,Bihar,V,0.0,0.0
+2024-25,Bihar,VI,0.0,0.0
+2024-25,Chhattisgarh,IV,1.0,95.52
+2024-25,Chhattisgarh,V,76.0,800.0
+2024-25,Chhattisgarh,VI,0.0,0.0
+2024-25,Goa,IV,1.0,3.0
+2024-25,Goa,V,38.0,600.0
+2024-25,Goa,VI,0.0,0.0
+2024-25,Gujarat,IV,7.0,121.92
+2024-25,Gujarat,V,1.0,200.0
+2024-25,Gujarat,VI,0.0,0.0
+2024-25,Haryana,IV,0.0,0.0
+2024-25,Haryana,V,0.0,0.0
+2024-25,Haryana,VI,5.0,332.44
+2024-25,Himachal Pradesh,IV,3.0,21.08
+2024-25,Himachal Pradesh,V,21.0,400.0
+2024-25,Himachal Pradesh,VI,0.0,0.0
+2024-25,Jharkhand,IV,0.0,0.0
+2024-25,Jharkhand,V,1.0,200.0
+2024-25,Jharkhand,VI,0.0,0.0
+2024-25,Karnataka,IV,1.0,123.53
+2024-25,Karnataka,V,0.0,0.0
+2024-25,Karnataka,VI,0.0,0.0
+2024-25,Kerala,IV,1.0,65.0
+2024-25,Kerala,V,0.0,0.0
+2024-25,Kerala,VI,0.0,0.0
+2024-25,Madhya Pradesh,IV,6.0,34.43
+2024-25,Madhya Pradesh,V,5.0,600.0
+2024-25,Madhya Pradesh,VI,0.0,0.0
+2024-25,Maharashtra,IV,3.0,98.68
+2024-25,Maharashtra,V,28.0,400.0
+2024-25,Maharashtra,VI,0.0,0.0
+2024-25,Manipur,IV,0.0,0.0
+2024-25,Manipur,V,19.0,400.0
+2024-25,Manipur,VI,0.0,0.0
+2024-25,Meghalaya,IV,0.0,0.0
+2024-25,Meghalaya,V,5.0,300.0
+2024-25,Meghalaya,VI,0.0,0.0
+2024-25,Mizoram,IV,0.0,0.0
+2024-25,Mizoram,V,21.0,400.0
+2024-25,Mizoram,VI,0.0,0.0
+2024-25,Nagaland,IV,0.0,0.0
+2024-25,Nagaland,V,43.0,400.0
+2024-25,Nagaland,VI,0.0,0.0
+2024-25,Odisha,IV,0.0,0.0
+2024-25,Odisha,V,9.0,400.0
+2024-25,Odisha,VI,0.0,0.0
+2024-25,Punjab,IV,1.0,5.81
+2024-25,Punjab,V,18.0,400.0
+2024-25,Punjab,VI,0.0,0.0
+2024-25,Rajasthan,IV,3.0,23.74
+2024-25,Rajasthan,V,40.0,400.0
+2024-25,Rajasthan,VI,14.0,288.33
+2024-25,Sikkim,IV,2.0,10.1
+2024-25,Sikkim,V,13.0,400.0
+2024-25,Sikkim,VI,0.0,0.0
+2024-25,Tamil Nadu,IV,0.0,0.0
+2024-25,Tamil Nadu,V,5.0,600.0
+2024-25,Tamil Nadu,VI,0.0,0.0
+2024-25,Telangana,IV,0.0,0.0
+2024-25,Telangana,V,1.0,200.0
+2024-25,Telangana,VI,0.0,0.0
+2024-25,Tripura,IV,1.0,8.0
+2024-25,Tripura,V,76.0,300.0
+2024-25,Tripura,VI,0.0,0.0
+2024-25,Uttar Pradesh,IV,2.0,118.81
+2024-25,Uttar Pradesh,V,0.0,0.0
+2024-25,Uttar Pradesh,VI,0.0,330.96
+2024-25,Uttarakhand,IV,0.0,0.0
+2024-25,Uttarakhand,V,17.0,200.0
+2024-25,Uttarakhand,VI,0.0,0.0
+2024-25,West Bengal,IV,0.0,0.0
+2024-25,West Bengal,V,0.0,0.0
+2024-25,West Bengal,VI,0.0,0.0
+2024-25,Andhra Pradesh,VII,5.0,783.03
+2024-25,Andhra Pradesh,VIII,0.0,0.0
+2024-25,Andhra Pradesh,IX,1.0,607.05
+2024-25,Arunachal Pradesh,VII,0.0,0.0
+2024-25,Arunachal Pradesh,VIII,0.0,0.0
+2024-25,Arunachal Pradesh,IX,32.0,263.55
+2024-25,Assam,VII,6.0,55.92
+2024-25,Assam,VIII,0.0,0.0
+2024-25,Assam,IX,15.0,309.67
+2024-25,Bihar,VII,1.0,111.77
+2024-25,Bihar,VIII,0.0,0.0
+2024-25,Bihar,IX,5.0,1238.03
+2024-25,Chhattisgarh,VII,11.0,77.36
+2024-25,Chhattisgarh,VIII,0.0,0.0
+2024-25,Chhattisgarh,IX,29.0,511.0
+2024-25,Goa,VII,4.0,67.36
+2024-25,Goa,VIII,0.0,0.0
+2024-25,Goa,IX,2.0,38.21
+2024-25,Gujarat,VII,31.0,679.17
+2024-25,Gujarat,VIII,0.0,0.0
+2024-25,Gujarat,IX,27.0,521.7
+2024-25,Haryana,VII,0.0,0.0
+2024-25,Haryana,VIII,0.0,0.0
+2024-25,Haryana,IX,38.0,85.1
+2024-25,Himachal Pradesh,VII,3.0,56.56
+2024-25,Himachal Pradesh,VIII,0.0,0.0
+2024-25,Himachal Pradesh,IX,1.0,124.5
+2024-25,Jharkhand,VII,1.0,96.94
+2024-25,Jharkhand,VIII,0.0,0.0
+2024-25,Jharkhand,IX,1.0,327.39
+2024-25,Karnataka,VII,5.0,137.85
+2024-25,Karnataka,VIII,0.0,0.0
+2024-25,Karnataka,IX,1.0,547.05
+2024-25,Kerala,VII,5.0,79.88
+2024-25,Kerala,VIII,0.0,0.0
+2024-25,Kerala,IX,6.0,288.75
+2024-25,Madhya Pradesh,VII,61.0,853.27
+2024-25,Madhya Pradesh,VIII,0.0,0.0
+2024-25,Madhya Pradesh,IX,1.0,1177.5
+2024-25,Maharashtra,VII,62.0,369.33
+2024-25,Maharashtra,VIII,0.0,0.0
+2024-25,Maharashtra,IX,2.0,947.55
+2024-25,Manipur,VII,0.0,0.0
+2024-25,Manipur,VIII,0.0,0.0
+2024-25,Manipur,IX,6.0,70.88
+2024-25,Meghalaya,VII,0.0,0.0
+2024-25,Meghalaya,VIII,0.0,0.0
+2024-25,Meghalaya,IX,3.0,115.05
+2024-25,Mizoram,VII,3.0,15.18
+2024-25,Mizoram,VIII,0.0,0.0
+2024-25,Mizoram,IX,9.0,49.5
+2024-25,Nagaland,VII,0.0,0.0
+2024-25,Nagaland,VIII,0.0,0.0
+2024-25,Nagaland,IX,4.0,55.99
+2024-25,Odisha,VII,0.0,0.0
+2024-25,Odisha,VIII,0.0,0.0
+2024-25,Odisha,IX,2.0,679.2
+2024-25,Punjab,VII,7.0,48.78
+2024-25,Punjab,VIII,0.0,0.0
+2024-25,Punjab,IX,5.0,271.05
+2024-25,Rajasthan,VII,24.0,276.13
+2024-25,Rajasthan,VIII,0.0,0.0
+2024-25,Rajasthan,IX,12.0,903.9
+2024-25,Sikkim,VII,3.0,40.31
+2024-25,Sikkim,VIII,0.0,0.0
+2024-25,Sikkim,IX,4.0,58.2
+2024-25,Tamil Nadu,VII,6.0,287.4
+2024-25,Tamil Nadu,VIII,0.0,0.0
+2024-25,Tamil Nadu,IX,1.0,611.85
+2024-25,Telangana,VII,7.0,53.54
+2024-25,Telangana,VIII,0.0,0.0
+2024-25,Telangana,IX,2.0,208.1
+2024-25,Tripura,VII,40.0,105.0
+2024-25,Tripura,VIII,0.0,0.0
+2024-25,Tripura,IX,8.0,106.2
+2024-25,Uttar Pradesh,VII,3.0,145.13
+2024-25,Uttar Pradesh,VIII,0.0,0.0
+2024-25,Uttar Pradesh,IX,2.0,2690.85
+2024-25,Uttarakhand,VII,3.0,22.57
+2024-25,Uttarakhand,VIII,0.0,0.0
+2024-25,Uttarakhand,IX,3.0,110.68
+2024-25,West Bengal,VII,5.0,95.2
+2024-25,West Bengal,VIII,0.0,0.0
+2024-25,West Bengal,IX,1.0,1128.45
+2024-25,Andhra Pradesh,X,3.0,113.52
+2024-25,Andhra Pradesh,XI,8.0,250.0
+2024-25,Andhra Pradesh,XII,37.0,746.46
+2024-25,Arunachal Pradesh,X,26.0,90.0
+2024-25,Arunachal Pradesh,XI,0.0,0.0
+2024-25,Arunachal Pradesh,XII,0.0,0.0
+2024-25,Assam,X,15.0,149.16
+2024-25,Assam,XI,48.0,500.0
+2024-25,Assam,XII,87.0,967.95
+2024-25,Bihar,X,10.0,147.18
+2024-25,Bihar,XI,0.0,0.0
+2024-25,Bihar,XII,25.0,3112.42
+2024-25,Chhattisgarh,X,16.0,133.32
+2024-25,Chhattisgarh,XI,57.0,500.0
+2024-25,Chhattisgarh,XII,60.0,1054.29
+2024-25,Goa,X,5.0,66.0
+2024-25,Goa,XI,0.0,0.0
+2024-25,Goa,XII,5.0,48.25
+2024-25,Gujarat,X,7.0,125.7
+2024-25,Gujarat,XI,19.0,250.0
+2024-25,Gujarat,XII,2.0,1076.26
+2024-25,Haryana,X,2.0,43.1
+2024-25,Haryana,XI,12.0,450.0
+2024-25,Haryana,XII,13.0,201.26
+2024-25,Himachal Pradesh,X,13.0,87.12
+2024-25,Himachal Pradesh,XI,19.0,350.0
+2024-25,Himachal Pradesh,XII,2.0,103.75
+2024-25,Jharkhand,X,9.0,107.58
+2024-25,Jharkhand,XI,5.0,250.0
+2024-25,Jharkhand,XII,2.0,609.97
+2024-25,Karnataka,X,2.0,127.38
+2024-25,Karnataka,XI,4.0,500.0
+2024-25,Karnataka,XII,2.0,455.88
+2024-25,Kerala,X,10.0,79.2
+2024-25,Kerala,XI,0.0,0.0
+2024-25,Kerala,XII,0.0,0.0
+2024-25,Madhya Pradesh,X,8.0,187.44
+2024-25,Madhya Pradesh,XI,40.0,500.0
+2024-25,Madhya Pradesh,XII,81.0,2429.16
+2024-25,Maharashtra,X,5.0,141.9
+2024-25,Maharashtra,XI,19.0,500.0
+2024-25,Maharashtra,XII,261.0,1952.75
+2024-25,Manipur,X,10.0,98.34
+2024-25,Manipur,XI,2.0,0.0
+2024-25,Manipur,XII,0.0,0.0
+2024-25,Meghalaya,X,4.0,87.12
+2024-25,Meghalaya,XI,22.0,250.0
+2024-25,Meghalaya,XII,12.0,237.34
+2024-25,Mizoram,X,7.0,83.82
+2024-25,Mizoram,XI,0.0,0.0
+2024-25,Mizoram,XII,0.0,0.0
+2024-25,Nagaland,X,11.0,95.7
+2024-25,Nagaland,XI,0.0,0.0
+2024-25,Nagaland,XII,0.0,0.0
+2024-25,Odisha,X,1.0,124.74
+2024-25,Odisha,XI,21.0,500.0
+2024-25,Odisha,XII,40.0,1401.18
+2024-25,Punjab,X,4.0,90.13
+2024-25,Punjab,XI,34.0,450.0
+2024-25,Punjab,XII,14.0,225.88
+2024-25,Rajasthan,X,1.0,109.11
+2024-25,Rajasthan,XI,45.0,500.0
+2024-25,Rajasthan,XII,157.0,1864.73
+2024-25,Sikkim,X,1.0,69.96
+2024-25,Sikkim,XI,7.0,250.0
+2024-25,Sikkim,XII,3.0,120.07
+2024-25,Tamil Nadu,X,14.0,147.18
+2024-25,Tamil Nadu,XI,10.0,500.0
+2024-25,Tamil Nadu,XII,1.0,509.88
+2024-25,Telangana,X,16.0,133.32
+2024-25,Telangana,XI,21.0,250.0
+2024-25,Telangana,XII,8.0,387.71
+2024-25,Tripura,X,1.0,75.24
+2024-25,Tripura,XI,0.0,0.0
+2024-25,Tripura,XII,60.0,219.09
+2024-25,Uttar Pradesh,X,8.0,251.83
+2024-25,Uttar Pradesh,XI,0.0,0.0
+2024-25,Uttar Pradesh,XII,0.0,0.0
+2024-25,Uttarakhand,X,1.0,86.76
+2024-25,Uttarakhand,XI,31.0,350.0
+2024-25,Uttarakhand,XII,5.0,209.21
+2024-25,West Bengal,X,7.0,96.43
+2024-25,West Bengal,XI,44.0,450.0
+2024-25,West Bengal,XII,190.0,2327.98
+2025-26,Andhra Pradesh,I,212.0,6303.75
+2025-26,Andhra Pradesh,II,0.0,0.0
+2025-26,Andhra Pradesh,III,2.0,390.0
+2025-26,Arunachal Pradesh,I,142.0,990.79
+2025-26,Arunachal Pradesh,II,0.0,0.0
+2025-26,Arunachal Pradesh,III,3.0,79.81
+2025-26,Assam,I,421.0,4614.77
+2025-26,Assam,II,0.0,76.84
+2025-26,Assam,III,3.0,301.83
+2025-26,Bihar,I,142.0,5557.86
+2025-26,Bihar,II,0.0,33.35
+2025-26,Bihar,III,26.0,966.96
+2025-26,Chhattisgarh,I,283.0,4470.0
+2025-26,Chhattisgarh,II,0.0,126.39
+2025-26,Chhattisgarh,III,6.0,320.51
+2025-26,Goa,I,39.0,442.75
+2025-26,Goa,II,0.0,0.0
+2025-26,Goa,III,7.0,37.25
+2025-26,Gujarat,I,160.0,4123.26
+2025-26,Gujarat,II,0.0,0.0
+2025-26,Gujarat,III,5.0,335.6
+2025-26,Haryana,I,2.0,717.0
+2025-26,Haryana,II,0.0,0.0
+2025-26,Haryana,III,1.0,105.47
+2025-26,Himachal Pradesh,I,228.0,1635.0
+2025-26,Himachal Pradesh,II,9.0,294.88
+2025-26,Himachal Pradesh,III,1.0,80.09
+2025-26,Jharkhand,I,168.0,1307.99
+2025-26,Jharkhand,II,0.0,81.46
+2025-26,Jharkhand,III,1.0,210.6
+2025-26,Karnataka,I,37.0,3589.5
+2025-26,Karnataka,II,0.0,0.0
+2025-26,Karnataka,III,23.0,351.9
+2025-26,Kerala,I,42.0,1172.87
+2025-26,Kerala,II,0.0,48.0
+2025-26,Kerala,III,15.0,185.75
+2025-26,Madhya Pradesh,I,34.0,7494.83
+2025-26,Madhya Pradesh,II,0.0,142.0
+2025-26,Madhya Pradesh,III,36.0,757.46
+2025-26,Maharashtra,I,443.0,6156.19
+2025-26,Maharashtra,II,0.0,97.57
+2025-26,Maharashtra,III,1.0,609.54
+2025-26,Manipur,I,118.0,470.47
+2025-26,Manipur,II,0.0,0.0
+2025-26,Manipur,III,2.0,69.09
+2025-26,Meghalaya,I,151.0,1131.75
+2025-26,Meghalaya,II,0.0,25.0
+2025-26,Meghalaya,III,4.0,48.85
+2025-26,Mizoram,I,41.0,216.48
+2025-26,Mizoram,II,16.0,275.0
+2025-26,Mizoram,III,0.0,0.0
+2025-26,Nagaland,I,91.0,567.81
+2025-26,Nagaland,II,1.0,250.0
+2025-26,Nagaland,III,3.0,36.24
+2025-26,Odisha,I,342.0,2689.24
+2025-26,Odisha,II,0.0,0.0
+2025-26,Odisha,III,21.0,436.91
+2025-26,Punjab,I,311.0,2154.75
+2025-26,Punjab,II,0.0,0.0
+2025-26,Punjab,III,3.0,174.36
+2025-26,Rajasthan,I,364.0,5606.36
+2025-26,Rajasthan,II,0.0,170.21
+2025-26,Rajasthan,III,6.0,432.0
+2025-26,Sikkim,I,17.0,573.75
+2025-26,Sikkim,II,0.0,0.0
+2025-26,Sikkim,III,8.0,37.44
+2025-26,Tamil Nadu,I,185.0,4014.0
+2025-26,Tamil Nadu,II,0.0,295.51
+2025-26,Tamil Nadu,III,1.0,393.59
+2025-26,Telangana,I,192.0,2758.0
+2025-26,Telangana,II,0.0,116.26
+2025-26,Telangana,III,2.0,202.83
+2025-26,Tripura,I,198.0,926.88
+2025-26,Tripura,II,0.0,0.0
+2025-26,Tripura,III,2.0,68.32
+2025-26,Uttar Pradesh,I,480.0,11324.4
+2025-26,Uttar Pradesh,II,0.0,0.0
+2025-26,Uttar Pradesh,III,11.0,1730.96
+2025-26,Uttarakhand,I,127.0,1442.3
+2025-26,Uttarakhand,II,0.0,68.0
+2025-26,Uttarakhand,III,12.0,71.2
+2025-26,West Bengal,I,234.0,4740.0
+2025-26,West Bengal,II,0.0,0.0
+2025-26,West Bengal,III,14.0,725.9
+2025-26,Delhi,I,41.0,472.56
+2025-26,Delhi,II,0.0,0.0
+2025-26,Delhi,III,2.0,69.47
+2025-26,Jammu and Kashmir,I,568.0,4290.09
+2025-26,Jammu and Kashmir,II,2.0,100.0
+2025-26,Jammu and Kashmir,III,10.0,210.526
+2025-26,Puducherry,I,77.0,199.11
+2025-26,Puducherry,II,1.0,64.24
+2025-26,Puducherry,III,2.0,23.15808
+2025-26,Andhra Pradesh,IV,0.0,0.0
+2025-26,Andhra Pradesh,V,2.0,100.0
+2025-26,Andhra Pradesh,VI,2.0,62.79
+2025-26,Arunachal Pradesh,IV,187.0,700.26
+2025-26,Arunachal Pradesh,V,0.0,0.0
+2025-26,Arunachal Pradesh,VI,0.0,0.0
+2025-26,Assam,IV,145.0,1246.68
+2025-26,Assam,V,52.0,500.0
+2025-26,Assam,VI,22.0,75.5
+2025-26,Bihar,IV,0.0,0.0
+2025-26,Bihar,V,0.0,0.0
+2025-26,Bihar,VI,0.0,0.0
+2025-26,Chhattisgarh,IV,11.0,1357.78
+2025-26,Chhattisgarh,V,0.0,0.0
+2025-26,Chhattisgarh,VI,0.0,0.0
+2025-26,Goa,IV,1.0,153.84
+2025-26,Goa,V,47.0,500.0
+2025-26,Goa,VI,0.0,0.0
+2025-26,Gujarat,IV,43.0,1386.17
+2025-26,Gujarat,V,9.0,500.0
+2025-26,Gujarat,VI,0.0,0.0
+2025-26,Haryana,IV,0.0,0.0
+2025-26,Haryana,V,0.0,0.0
+2025-26,Haryana,VI,0.0,0.0
+2025-26,Himachal Pradesh,IV,0.0,0.0
+2025-26,Himachal Pradesh,V,8.0,100.0
+2025-26,Himachal Pradesh,VI,6.0,66.57
+2025-26,Jharkhand,IV,0.0,0.0
+2025-26,Jharkhand,V,0.0,0.0
+2025-26,Jharkhand,VI,0.0,0.0
+2025-26,Karnataka,IV,0.0,0.0
+2025-26,Karnataka,V,0.0,0.0
+2025-26,Karnataka,VI,0.0,0.0
+2025-26,Kerala,IV,0.0,0.0
+2025-26,Kerala,V,2.0,100.0
+2025-26,Kerala,VI,0.0,0.0
+2025-26,Madhya Pradesh,IV,60.0,3128.65
+2025-26,Madhya Pradesh,V,0.0,0.0
+2025-26,Madhya Pradesh,VI,12.0,278.2
+2025-26,Maharashtra,IV,117.0,2516.92
+2025-26,Maharashtra,V,19.0,100.0
+2025-26,Maharashtra,VI,2.0,167.86
+2025-26,Manipur,IV,0.0,0.0
+2025-26,Manipur,V,0.0,0.0
+2025-26,Manipur,VI,0.0,0.0
+2025-26,Meghalaya,IV,0.0,0.0
+2025-26,Meghalaya,V,0.0,0.0
+2025-26,Meghalaya,VI,0.0,0.0
+2025-26,Mizoram,IV,27.0,199.27
+2025-26,Mizoram,V,8.0,100.0
+2025-26,Mizoram,VI,0.0,0.0
+2025-26,Nagaland,IV,0.0,0.0
+2025-26,Nagaland,V,9.0,100.0
+2025-26,Nagaland,VI,0.0,0.0
+2025-26,Odisha,IV,0.0,0.0
+2025-26,Odisha,V,0.0,0.0
+2025-26,Odisha,VI,0.0,0.0
+2025-26,Punjab,IV,0.0,0.0
+2025-26,Punjab,V,23.0,200.0
+2025-26,Punjab,VI,28.0,211.25
+2025-26,Rajasthan,IV,108.0,2401.69
+2025-26,Rajasthan,V,6.0,200.0
+2025-26,Rajasthan,VI,5.0,68.8
+2025-26,Sikkim,IV,0.0,0.0
+2025-26,Sikkim,V,2.0,100.0
+2025-26,Sikkim,VI,3.0,45.0
+2025-26,Tamil Nadu,IV,69.0,1625.7
+2025-26,Tamil Nadu,V,0.0,0.0
+2025-26,Tamil Nadu,VI,1.0,34.9
+2025-26,Telangana,IV,0.0,0.0
+2025-26,Telangana,V,0.0,0.0
+2025-26,Telangana,VI,2.0,22.16
+2025-26,Tripura,IV,33.0,282.18
+2025-26,Tripura,V,18.0,100.0
+2025-26,Tripura,VI,0.0,0.0
+2025-26,Uttar Pradesh,IV,0.0,0.0
+2025-26,Uttar Pradesh,V,0.0,0.0
+2025-26,Uttar Pradesh,VI,2.0,473.61
+2025-26,Uttarakhand,IV,0.0,0.0
+2025-26,Uttarakhand,V,7.0,200.0
+2025-26,Uttarakhand,VI,0.0,0.0
+2025-26,West Bengal,IV,0.0,0.0
+2025-26,West Bengal,V,0.0,0.0
+2025-26,West Bengal,VI,0.0,0.0
+2025-26,Delhi,IV,0.0,0.0
+2025-26,Delhi,V,0.0,0.0
+2025-26,Delhi,VI,0.0,0.0
+2025-26,Jammu and Kashmir,IV,0.0,0.0
+2025-26,Jammu and Kashmir,V,20.0,100.0
+2025-26,Jammu and Kashmir,VI,2.0,10.25
+2025-26,Puducherry,IV,0.0,0.0
+2025-26,Puducherry,V,0.0,0.0
+2025-26,Puducherry,VI,0.0,0.0
+2025-26,Andhra Pradesh,VII,17.0,221.07
+2025-26,Andhra Pradesh,VIII,10.0,125.0
+2025-26,Arunachal Pradesh,VII,0.0,0.0
+2025-26,Arunachal Pradesh,VIII,0.0,0.0
+2025-26,Assam,VII,10.0,476.1
+2025-26,Assam,VIII,2.0,115.0
+2025-26,Bihar,VII,3.0,288.13
+2025-26,Bihar,VIII,1.0,60.0
+2025-26,Chhattisgarh,VII,7.0,504.89
+2025-26,Chhattisgarh,VIII,3.0,40.0
+2025-26,Goa,VII,0.0,0.0
+2025-26,Goa,VIII,1.0,35.0
+2025-26,Gujarat,VII,13.0,215.33
+2025-26,Gujarat,VIII,0.0,0.0
+2025-26,Haryana,VII,0.0,0.0
+2025-26,Haryana,VIII,2.0,30.0
+2025-26,Himachal Pradesh,VII,54.0,352.0
+2025-26,Himachal Pradesh,VIII,5.0,20.0
+2025-26,Jharkhand,VII,0.0,0.0
+2025-26,Jharkhand,VIII,0.0,0.0
+2025-26,Karnataka,VII,2.0,292.97
+2025-26,Karnataka,VIII,1.0,90.0
+2025-26,Kerala,VII,6.0,133.44
+2025-26,Kerala,VIII,3.0,40.0
+2025-26,Madhya Pradesh,VII,39.0,920.02
+2025-26,Madhya Pradesh,VIII,1.0,25.0
+2025-26,Maharashtra,VII,84.0,935.4
+2025-26,Maharashtra,VIII,1.0,90.0
+2025-26,Manipur,VII,0.0,0.0
+2025-26,Manipur,VIII,0.0,0.0
+2025-26,Meghalaya,VII,0.0,0.0
+2025-26,Meghalaya,VIII,0.0,0.0
+2025-26,Mizoram,VII,8.0,60.0
+2025-26,Mizoram,VIII,2.0,15.0
+2025-26,Nagaland,VII,0.0,0.0
+2025-26,Nagaland,VIII,5.0,15.0
+2025-26,Odisha,VII,21.0,155.08
+2025-26,Odisha,VIII,4.0,20.0
+2025-26,Punjab,VII,17.0,100.0
+2025-26,Punjab,VIII,6.0,40.0
+2025-26,Rajasthan,VII,28.0,450.98
+2025-26,Rajasthan,VIII,5.0,60.0
+2025-26,Sikkim,VII,3.0,60.0
+2025-26,Sikkim,VIII,1.0,10.0
+2025-26,Tamil Nadu,VII,18.0,592.62
+2025-26,Tamil Nadu,VIII,7.0,150.0
+2025-26,Telangana,VII,10.0,422.64
+2025-26,Telangana,VIII,5.0,80.0
+2025-26,Tripura,VII,13.0,60.0
+2025-26,Tripura,VIII,0.0,0.0
+2025-26,Uttar Pradesh,VII,17.0,440.0
+2025-26,Uttar Pradesh,VIII,5.0,30.0
+2025-26,Uttarakhand,VII,0.0,0.0
+2025-26,Uttarakhand,VIII,2.0,25.0
+2025-26,West Bengal,VII,0.0,0.0
+2025-26,West Bengal,VIII,0.0,0.0
+2025-26,Delhi,VII,0.0,0.0
+2025-26,Delhi,VIII,0.0,0.0
+2025-26,Jammu and Kashmir,VII,6.0,60.0
+2025-26,Jammu and Kashmir,VIII,1.0,4.59
+2025-26,Puducherry,VII,0.0,0.0
+2025-26,Puducherry,VIII,1.0,5.0
+2025-26,Andhra Pradesh,IX,8.0,250.0
+2025-26,Andhra Pradesh,X,69.0,837.0
+2025-26,Arunachal Pradesh,IX,0.0,0.0
+2025-26,Arunachal Pradesh,X,15.0,188.19
+2025-26,Assam,IX,20.0,350.0
+2025-26,Assam,X,79.0,1007.18
+2025-26,Bihar,IX,0.0,0.0
+2025-26,Bihar,X,3.0,293.5
+2025-26,Chhattisgarh,IX,20.0,350.0
+2025-26,Chhattisgarh,X,23.0,271.3
+2025-26,Goa,IX,40.0,650.0
+2025-26,Goa,X,21.0,260.15
+2025-26,Gujarat,IX,0.0,0.0
+2025-26,Gujarat,X,56.0,546.61
+2025-26,Haryana,IX,0.0,0.0
+2025-26,Haryana,X,1.0,70.0
+2025-26,Himachal Pradesh,IX,42.0,500.0
+2025-26,Himachal Pradesh,X,7.0,336.5
+2025-26,Jharkhand,IX,0.0,0.0
+2025-26,Jharkhand,X,2.0,55.0
+2025-26,Karnataka,IX,0.0,0.0
+2025-26,Karnataka,X,3.0,417.25
+2025-26,Kerala,IX,,250.0
+2025-26,Kerala,X,32.0,699.0
+2025-26,Madhya Pradesh,IX,23.0,350.0
+2025-26,Madhya Pradesh,X,16.0,436.96
+2025-26,Maharashtra,IX,0.0,0.0
+2025-26,Maharashtra,X,62.0,693.75
+2025-26,Manipur,IX,0.0,0.0
+2025-26,Manipur,X,23.0,332.0
+2025-26,Meghalaya,IX,87.0,600.0
+2025-26,Meghalaya,X,15.0,527.0
+2025-26,Mizoram,IX,38.0,350.0
+2025-26,Mizoram,X,38.0,295.0
+2025-26,Nagaland,IX,0.0,0.0
+2025-26,Nagaland,X,57.0,297.0
+2025-26,Odisha,IX,0.0,0.0
+2025-26,Odisha,X,25.0,305.25
+2025-26,Punjab,IX,61.0,350.0
+2025-26,Punjab,X,30.0,660.7
+2025-26,Rajasthan,IX,7.0,350.0
+2025-26,Rajasthan,X,69.0,807.84
+2025-26,Sikkim,IX,11.0,350.0
+2025-26,Sikkim,X,10.0,217.5
+2025-26,Tamil Nadu,IX,11.0,339.88
+2025-26,Tamil Nadu,X,62.0,1219.89
+2025-26,Telangana,IX,0.0,0.0
+2025-26,Telangana,X,52.0,606.95
+2025-26,Tripura,IX,71.0,500.0
+2025-26,Tripura,X,122.0,511.05
+2025-26,Uttar Pradesh,IX,0.0,0.0
+2025-26,Uttar Pradesh,X,14.0,648.0
+2025-26,Uttarakhand,IX,0.0,0.0
+2025-26,Uttarakhand,X,48.0,264.5
+2025-26,West Bengal,IX,0.0,0.0
+2025-26,West Bengal,X,0.0,0.0
+2025-26,Delhi,IX,0.0,0.0
+2025-26,Delhi,X,0.0,0.0
+2025-26,Jammu and Kashmir,IX,0.0,0.0
+2025-26,Jammu and Kashmir,X,45.0,391.01
+2025-26,Puducherry,IX,0.0,0.0
+2025-26,Puducherry,X,0.0,0.0

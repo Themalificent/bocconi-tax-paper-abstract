@@ -1,0 +1,8 @@
+states part of 1 lakh crore (states income-tax share / total income tax, RE 2025-26): 37918 crore
+poorest 9 cost % 54.7 filers % 29.4 cost % of GSDP 0.261
+richest 9 cost % 20.8 filers % 45.9 cost % of GSDP 0.059
+ratio 4.39
+aligned 2025-26: 19 same set 2024-25: True
+aligned FC share 74.3 | non-formula 74.3 | Part-I 75.2 | Part-III 74.6 | all 74.9 | non-formula excl. capex incentive 68.1
+three states 2024-25 approved crore 4328 released 0.0 | any other state with zero release: []
+Part-I 2025-26 per FC point: [('Jharkhand', 396), ('Mizoram', 433), ('Bihar', 553), ('Arunachal Pradesh', 564), ('Odisha', 594), ('Kerala', 609), ('West Bengal', 630), ('Uttar Pradesh', 631), ('Haryana', 656), ('Manipur', 657), ('Rajasthan', 930), ('Madhya Pradesh', 955), ('Maharashtra', 975), ('Tamil Nadu', 984), ('Karnataka', 984), ('Nagaland', 998), ('Goa', 1147), ('Gujarat', 1186), ('Punjab', 1192), ('Uttarakhand', 1290), ('Tripura', 1309), ('Chhattisgarh', 1312), ('Telangana', 1312), ('Assam', 1475), ('Meghalaya', 1476), ('Sikkim', 1479), ('Andhra Pradesh', 1558), ('Himachal Pradesh', 1970)]

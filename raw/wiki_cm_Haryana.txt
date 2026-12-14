@@ -1,0 +1,523 @@
+{{pp|small=yes}}
+{{Short description|Leader of the executive branch of Government of Haryana}}
+{{Use Indian English|date=May 2024}}
+{{Use dmy dates|date=October 2024}}
+{{Infobox political post
+| image = Nayab Singh Saini October 2024.jpg
+| post = Chief Minister
+| body = Haryana
+| image_size = 200px
+| incumbent = [[Nayab Singh Saini]]
+| incumbent_since = 12 March 2024
+| department = {{ubl|[[Chief Minister (India)|Chief Minister's Office]]|[[Government of Haryana]]}}
+| flag = Flag of India.svg
+| flag_size = 100px
+| flag_border = yes
+| flag_caption = [[Flag of India]]
+| nominator = MLAs of the majority party or alliance
+| appointer = [[Governor of Haryana]]
+| appointer_qualified = by [[Political convention|convention]] based on appointees ability to command [[confidence]] in the Legislative Assembly
+| reports_to = [[Governor of Haryana]]<br />[[Haryana Legislative Assembly]]
+| inaugural = [[Bhagwat Dayal Sharma]]
+| formation = {{Start date and age|1966|11|1|df=yes|p=y|br=y}}
+| insignia = Emblem of Haryana.svg
+| insignia_size = 125px
+| insignia_caption = [[Emblem of Haryana]]
+| style = [[The Honourable]] {{small|(formal)}}<br />[[Mister|Mr. Chief Minister]] {{small|(informal)}}
+| status = [[Head of government]]
+| type = Leader of the Executive
+| abbreviation = CMoHaryana
+| residence = 1, Sector-3, [[Chandigarh]]
+| seat = [[Chandigarh]]
+| term_length = At the confidence of the assembly
+| term_length_qualified = Chief minister's term is for five years and is subject to no [[term limit]]s.<ref name="Basu 1960">[[Durga Das Basu]]. ''Introduction to the Constitution of India''. 1960. 20th Edition, 2011 Reprint. pp. 241, 245. LexisNexis Butterworths Wadhwa Nagpur. {{ISBN|978-81-8038-559-9}}. Note: although the text talks about Indian state governments in general, it applies for the specific case of Haryana as well.</ref>
+| salary = *{{INRConvert|288000}}/monthly
+* {{INRConvert|3456000}}/annually
+| website = [https://haryanacmoffice.gov.in/ Office of the Chief Minister]
+| precursor = [[List of chief ministers of Punjab, India|Chief Minister of Punjab]]
+| deputy = [[List of deputy chief ministers of Haryana|Deputy Chief Minister]]
+| member_of = [[Second Saini ministry|State Cabinet]]<br />[[Haryana Legislative Assembly|Legislative Assembly]]
+}}
+The '''chief minister of Haryana''' is the [[head of government|chief executive]] of the [[India]]n state of [[Haryana]]. As per the [[Constitution of India]], the [[Governors of states of India|governor]] is a state's ''[[de jure]]'' head, but ''[[de facto]]'' executive authority rests with the [[Chief Minister (India)|chief minister]]. Following elections to the [[Haryana Legislative Assembly]], the [[Governor of Haryana|state's governor]] usually invites the party (or coalition) with a majority of seats to form the [[Government of Haryana|government]]. The governor appoints the chief minister, whose [[Cabinet (government)|council of ministers]] are [[Cabinet collective responsibility|collectively responsible]] to the assembly. Given that they have the confidence of the assembly, the chief minister's term is for five years and is not subjected to any [[term limit]]s.<ref name="Basu 1960" />Chief Minister also serves as Leader of the House in the Legislative Assembly.<ref>{{Cite web | title=Leader of the House - Legislative Assembly - Liferay | url=https://apuat21.cgg.gov.in/web/legislative-assembly/leader-of-the-house | archive-url=https://web.archive.org/web/20260103100906/https://apuat21.cgg.gov.in/web/legislative-assembly/leader-of-the-house | access-date=2026-09-06 | archive-date=2026-01-03}}</ref>
+
+{{multiple image
+| perrow      = 3
+| total_width = 300
+| image1      = Pt Bhagwat Dayal Sharma.JPG
+| width1      = 500
+| height1     = 600
+| image2      = Bhajan Lal Bishnoi.jpg
+| width2      = 500
+| height2     = 600
+| image3      = Bhupinder Singh Hooda (cropped).jpg
+| width3      = 500
+| height3     = 600
+| footer      = {{bulleted list
+|Left: [[Bhagwat Dayal Sharma]] was the 1st chief minister of Haryana.
+|Centre: [[Bhajan Lal Bishnoi]] was the longest chief minister in Haryana history.
+|Right: [[Bhupinder Singh Hooda]] was the first chief minister who complete a second term, making him the longest-incumbent Chief Minister in Haryana’s history.}}
+}}
+
+Eleven people have served as the state's chief minister since Haryana's formation in 1966. The first was [[B. D. Sharma]] of the [[Indian National Congress]] party. [[Bhajan Lal Bishnoi]] is Haryana's longest-serving chief minister; he held office for 11 years and 10 months (4317 days). [[Bansi Lal]] the 3rd chief minister is the state's second longest-serving chief minister. [[Devi Lal]], the fifth chief minister of Haryana, went on to twice serve as [[Deputy Prime Minister of India]], under prime ministers [[V. P. Singh]] and [[Chandra Shekhar]]. [[Om Prakash Chautala]] served the most discontinuous stints as chief minister (four), as a member of three different parties (he was first Never-INC associated member to occupy the post). [[Bhupinder Singh Hooda]] is the only Chief Minister in the state’s history to have completed two consecutive terms in office, making him the third longest-serving chief minister of Haryana. The [[List of current Indian chief ministers|incumbent chief minister]] is [[Nayab Singh Saini]], the second officeholder from the [[Bharatiya Janata Party]], who was sworn in on 12 March 2024.
+
+== Chief ministers of Haryana (1966-present)==
+{| class="wikitable" style="text-align:center"
+|-
+! scope="col" | #
+! scope="col" class="unsortable" | Portrait
+! scope="col" | Name
+! scope="col" | [[List of constituencies of the Haryana Legislative Assembly|Constituency]]
+! colspan="3" scope="colgroup" | Term of office<ref>{{Cite web |url=https://haryanacmoffice.gov.in/previous-chief-minister-of-haryana |title=EX-CMs |publisher=Chief Minister's Office, Harayana |url-status=dead |archive-url=https://web.archive.org/web/20211205082952/https://haryanacmoffice.gov.in/previous-chief-minister-of-haryana |archive-date=5 December 2021}}</ref><ref>{{Cite web |url=http://legislativebodiesinindia.nic.in/STATISTICAL/Haryana.htm |title=Haryana Legislative Assembly |access-date=8 May 2014 |archive-url=https://web.archive.org/web/20170513091707/http://legislativebodiesinindia.nic.in/STATISTICAL/Haryana.htm |archive-date=13 May 2017 |url-status=dead}}</ref><ref>{{cite web |url=https://timesofindia.indiatimes.com/politics/haryana-chief-minister/articleshow/98654009.cms |title=Haryana Chief Minister |work=[[The Times of India]] | date=15 March 2023 |access-date=27 May 2024 |archive-date=27 May 2024 |archive-url=https://web.archive.org/web/20240527094905/https://timesofindia.indiatimes.com/politics/haryana-chief-minister/articleshow/98654009.cms |url-status=live}}</ref>
+! scope="col" | Assembly <br /> <small>([[Elections in Haryana|Elections]])</small>
+! colspan="2" | Party{{efn|This column only names the chief minister's party. The state government he headed may have been a complex coalition of several parties and independents; these are not listed here.}}
+|-
+| rowspan="2" | 1
+| rowspan="2" | [[File:Pt Bhagwat Dayal Sharma.JPG|93x93px|alt=Bhagwat Dayal Sharma]]
+| rowspan="2" scope="row" | [[Bhagwat Dayal Sharma]]
+| rowspan="2" | [[Jhajjar Assembly constituency|Jhajjar]]
+| 1 November 1966
+| 21 February 1967
+| rowspan="2" | {{Age in years and days|1 November 1966|24 March 1967}}
+| 1st<br /><small>[[1962 Punjab Legislative Assembly election|(1962 elections)]]</small>
+| rowspan="2" | [[Indian National Congress]]
+| rowspan="2" style="background-color: {{party color|Indian National Congress}}" |
+|-
+|21 February 1967
+|24 March 1967
+| rowspan="2" |2nd<br /><small>[[1967 Haryana Legislative Assembly election|(1967 elections)]]</small>
+|-
+| 2
+| [[File:Rao Birender Singh stamp (cropped).jpg|75px|alt=Birender Singh]]
+| scope="row" | [[Rao Birender Singh]]
+| [[Pataudi Assembly constituency|Pataudi]]
+| 24 March 1967
+| 20 November 1967
+| {{Age in years and days|24 March 1967|20 November 1967}}
+| [[Vishal Haryana Party]]
+| style="background-color: {{party color|Vishal Haryana Party}}" |
+|-
+| –
+| [[File:Emblem of India.svg|120x120px|alt=Emblem of India]]
+| scope="row" | ''Vacant''{{efn|name=PR| [[President's rule]] may be imposed when the "government in a state is not able to function as per the Constitution", which often happens because no party or coalition has a majority in the assembly. When President's rule is in force in a state, its council of ministers stands dissolved. The office of chief minister thus lies vacant, and the administration is taken over by the governor, who functions on behalf of the central government. At times, the legislative assembly also stands dissolved.<ref>Amberish K. Diwanji. "[http://www.rediff.co.in/news/2005/mar/15spec1.htm A dummy's guide to President's rule] {{Webarchive|url=https://web.archive.org/web/20130519111701/http://www.rediff.co.in/news/2005/mar/15spec1.htm |date=19 May 2013 }}". Rediff.com. 15 March 2005.</ref>}}<br /><small>([[President's rule]])</small>
+| N/A
+| 20 November 1967
+| 21 May 1968
+| {{Age in years and days|20 November 1967|21 May 1968}}
+| ''Dissolved''
+| colspan="2" |N/A
+|-
+| rowspan="2" | 3
+| rowspan="2" | [[File:Bansi Lal (cropped).jpg|82x82px]]
+| rowspan="2" scope="rowgroup" | [[Bansi Lal]]
+| rowspan="2" | [[Tosham Assembly constituency|Tosham]]
+| 21 May 1968
+| 14 March 1972
+| rowspan="2" | {{Age in years and days|21 May 1968|1 December 1975}}
+| 3rd<br /><small>[[1968 Haryana Legislative Assembly election|(1968 elections)]]</small>
+| rowspan="3" | [[Indian National Congress]]
+| rowspan="3" style="background-color: {{party color|Indian National Congress}}" |
+|-
+| 14 March 1972
+| 1 December 1975
+| rowspan="2" | 4th<br /><small>[[1972 Haryana Legislative Assembly election|(1972 elections)]]</small>
+|-
+| 4
+| [[File:Banarsi Das Gupta.jpeg|82x82px|alt=Banarsi Das Gupta]]
+| scope="row" | [[Banarsi Das Gupta]]
+| [[Bhiwani Assembly constituency|Bhiwani]]
+| 1 December 1975
+| 30 April 1977
+| {{Age in years and days|1 December 1975|30 April 1977}}
+|-
+| –
+| [[File:Emblem of India.svg|120x120px|alt=Emblem of India]]
+| scope="row" | ''Vacant''{{efn|name=PR}}<br /><small>([[President's rule]])</small>
+| N/A
+| 30 April 1977
+| 21 June 1977
+| {{Age in years and days|30 April 1977|21 June 1977}}
+| ''Dissolved''
+| colspan="2" | N/A
+|-
+| 5
+| [[File:Devi Lal.jpg|98x98px|alt=Devi Lal]] 
+| scope="row" | [[Devi Lal]]
+| [[Bhattu Kalan Assembly constituency|Bhattu Kalan]]
+| 21 June 1977
+| 28 June 1979
+| {{Age in years and days|21 June 1977|28 June 1979}}
+| rowspan="3" | 5th<br /><small>[[1977 Haryana Legislative Assembly election|(1977 elections)]]</small>
+| rowspan="2" | [[Janata Party]]
+| rowspan="2" style="background-color: {{party color|Janata Party}}" |
+|-
+| rowspan="3" | 6
+| rowspan="3" | [[File:Bhajan Lal Bishnoi.jpg|107x107px|alt=Bhajan Lal]]
+| rowspan="3" scope="rowgroup" | [[Bhajan Lal]]
+| rowspan="3" | [[Adampur, Haryana Assembly constituency|Adampur]]
+| 28 June 1979
+| 23 January 1980
+| rowspan="3" | {{Age in years and days|28 June 1979|5 June 1986}}
+|-
+|23 January 1980
+|23 May 1982
+| rowspan="3" |[[Indian National Congress]]
+| rowspan="3" style="background-color: {{party color|Indian National Congress}}" |
+|-
+| 23 May 1982
+| 5 June 1986
+| rowspan="2" | 6th<br />[[1982 Haryana Legislative Assembly election|<small>(1982 elections)</small>]]
+|-
+| (3)
+| [[File:Bansi Lal (cropped).jpg|82x82px]]
+| scope="row" | [[Bansi Lal]]
+| [[Tosham Assembly constituency|Tosham]]
+| 5 June 1986
+| 20 June 1987
+| {{Age in years and days|5 June 1986|20 June 1987}}
+|-
+| (5)
+| [[File:Devi Lal.jpg|98x98px|alt=Devi Lal]]
+| scope="row" | [[Devi Lal]]
+| [[Meham Assembly constituency|Meham]]
+| 20 June 1987
+| 2 December 1989
+| {{Age in years and days|20 June 1987|2 December 1989}}
+| rowspan="6" | 7th<br />([[1987 Haryana Legislative Assembly election|<small>1987 election</small>]])
+| rowspan="5" | [[Janata Dal]]
+| rowspan="5" style="background-color: {{party color|Janata Dal}}" |
+|-
+| 7
+| [[File:Op-chautala.jpg|102x102px|alt=Om Prakash Chautala]]
+| scope="row" | [[Om Prakash Chautala]]
+| [[Uchana Kalan Assembly constituency|Uchana Kalan]]
+| 2 December 1989
+| 22 May 1990
+| {{Age in years and days|2 December 1989|22 May 1990}}
+|-
+| (4)
+| [[File:Banarsi Das Gupta.jpeg|82x82px|alt=Banarsi Das Gupta]]
+| scope="row" | [[Banarsi Das Gupta]]
+| [[Bhiwani Assembly constituency|Bhiwani]]
+| 22 May 1990
+| 12 July 1990
+| {{Age in years and days|22 May 1990|12 July 1990}}
+|-
+| (7)
+| [[File:Op-chautala.jpg|102x102px|alt=Om Prakash Chautala]]
+| scope="row" | [[Om Prakash Chautala]]
+| [[Uchana Kalan Assembly constituency|Uchana Kalan]]
+| 12 July 1990
+| 17 July 1990
+| {{Age in years and days|12 July 1990|17 July 1990}}
+|-
+| 8
+|
+| scope="row" | [[Hukam Singh (Haryana politician)|Hukam Singh]]
+| [[Dadri, Haryana Assembly constituency|Dadri]]
+| 17 July 1990
+| 22 March 1991
+| {{Age in years and days|17 July 1990|22 March 1991}}
+|-
+| (7)
+| [[File:Op-chautala.jpg|102x102px|alt=Om Prakash Chautala]]
+| scope="row" | [[Om Prakash Chautala]]
+| [[Uchana Kalan Assembly constituency|Uchana Kalan]]
+| 22 March 1991
+| 6 April 1991
+| {{Age in years and days|22 March 1991|6 April 1991}}
+| [[Samajwadi Janata Party (Rashtriya)]]
+| style="background-color: {{party color|Samajwadi Janata Party (Rashtriya)}}" |
+|-
+| –
+| [[File:Emblem of India.svg|120x120px|alt=Emblem of India]]
+| scope="row" | ''Vacant''{{efn|name=PR}}<br /><small>([[President's rule]])</small>
+| N/A
+| 6 April 1991
+| 23 June 1991
+| {{Age in years and days|6 April 1991|23 June 1991}}
+| ''Dissolved''
+| colspan="2" | N/A
+|-
+| (6)
+| [[File:Bhajan Lal Bishnoi.jpg|107x107px|alt=Bhajan Lal]]
+| scope="row" | [[Bhajan Lal]]
+| [[Adampur, Haryana Assembly constituency|Adampur]]
+| 23 June 1991
+| 11 May 1996
+| {{Age in years and days|23 June 1991|11 May 1996}}
+| 8th<br />([[1991 Haryana Legislative Assembly election|<small>1991 election</small>]])
+| [[Indian National Congress]]
+| style="background-color: {{party color|Indian National Congress}}" |
+|-
+| (3)
+| [[File:Bansi Lal (cropped).jpg|82x82px]]
+| scope="row" | [[Bansi Lal]]
+| [[Tosham Assembly constituency|Tosham]]
+| 11 May 1996
+| 24 July 1999
+| {{Age in years and days|11 May 1996|24 July 1999}}
+| rowspan="2" | 9th<br /><small>([[1996 Haryana Legislative Assembly election|1996 elections]])</small>
+| [[Haryana Vikas Party]]
+| style="background-color: {{party color|Haryana Vikas Party}}" |
+|-
+| rowspan="2" | (7)
+| rowspan="2" | [[File:Op-chautala.jpg|102x102px|alt=Om Prakash Chautala]]
+| rowspan="2" scope="rowgroup" | [[Om Prakash Chautala]]
+| rowspan="2" | [[Narwana Assembly constituency|Narwana]]
+| 24 July 1999
+| 2 March 2000
+| rowspan="2" | {{Age in years and days|24 July 1999|5 March 2005}}
+| rowspan="2" | [[Indian National Lok Dal]]
+| rowspan="2" style="background-color: {{party color|Indian National Lok Dal}}" |
+|-
+| 2 March 2000
+| 5 March 2005
+| 10th<br /><small>([[2000 Haryana Legislative Assembly election|2000 elections]])</small>
+|-
+| rowspan="2" | 9
+| rowspan="2" | [[File:Bhupinder Singh Hooda in WEF, 2010.jpg|92x92px]]
+| rowspan="2" scope="rowgroup" | [[Bhupinder Singh Hooda]]
+| [[Kiloi Assembly constituency|Kiloi]]
+| 5 March 2005
+| 25 October 2009
+| rowspan="2" | {{Age in years and days|5 March 2005|26 October 2014}}
+| 11th<br /><small>([[2005 Haryana Legislative Assembly election|2005 elections]])</small>
+| rowspan="2" | [[Indian National Congress]]
+| rowspan="2" style="background-color: {{party color|Indian National Congress}}" |
+|-
+| [[Garhi Sampla-Kiloi Assembly constituency|Garhi Sampla-Kiloi]]
+| 25 October 2009
+| 26 October 2014
+| 12th<br /><small>([[2009 Haryana Legislative Assembly election|2009 elections]])</small>
+|-
+| rowspan="2" | 10
+| rowspan="2" | [[File:Manohar Lal.jpg|75px|alt=Manohar Lal Khattar]]
+| rowspan="2" scope="rowgroup" | [[Manohar Lal Khattar]]
+| rowspan="3" | [[Karnal Assembly constituency|Karnal]]
+| 26 October 2014
+| 27 October 2019
+| rowspan="2" | {{Age in years and days|26 October 2014|12 March 2024}}
+| [[13th Haryana Assembly|13th]]<br /><small>([[2014 Haryana Legislative Assembly election|2014 elections]])</small>
+| rowspan="4" | [[Bharatiya Janata Party]]
+| rowspan="4" style="background-color: {{party color|Bharatiya Janata Party}}" |
+|-
+| 27 October 2019
+| 12 March 2024
+| rowspan="2" | [[14th Haryana Assembly|14th]]<br /><small>([[2019 Haryana Legislative Assembly election|2019 elections]])</small>
+|-
+| rowspan="2" | 11
+| rowspan="2" | [[File:Nayab Singh Saini 2018.jpg|110x110px]]
+| rowspan="2" scope="row" | [[Nayab Singh Saini]]
+| 12 March 2024
+| 17 October 2024
+| rowspan="2" | {{Age in years and days|12 March 2024|}}
+|-
+| [[Ladwa Assembly constituency|Ladwa]]
+| 17 October 2024
+| ''Incumbent''
+| [[15th Haryana Assembly|15th]]<br /><small>([[2024 Haryana Legislative Assembly election|2024 elections]])</small>
+|}
+
+== Statistics ==
+{{Pie chart
+ | | caption= Fraction of time of holding CMO by party (as of 8 November 2026)
+
+ | label1 = [[Indian National Congress]]
+ | value1 = 53.22 | color1 = {{party color|Indian National Congress}}
+ | label2 = [[Bharatiya Janata Party]]
+ | value2 = 19.79 | color2 = {{party color|Bharatiya Janata Party}}
+ | label3 = [[Indian National Lok Dal]]
+ | value3 = 9.39  | color3 = {{party color|Indian National Lok Dal}}
+ | label4 = [[Janata Dal]]
+ | value4 = 6.28  | color4 = {{party color|Janata Dal}}
+ | label5 = [[Haryana Vikas Party]]
+ | value5 = 5.35  | color5= {{party color|Haryana Vikas Party}}
+ | label6 = [[Janata Party]]
+ | value6 = 3.37  | color6 = {{party color|Janata Party}}
+ | label7 = [[Vishal Haryana Party]]
+ | value7 = 1.10  | color7 = {{party color|Vishal Haryana Party}}
+ | label8 = [[Samajwadi Janata Party (Rashtriya)]]
+ | value8 = 0.07  | color8 = {{party color|Samajwadi Janata Party (Rashtriya)}}
+ | label9 = [[President's Rule]]
+ | value9 = 1.43 | color9 = grey
+}}
+{| class="wikitable sortable" style="line-height:1.4em; text-align:center"
+! data-sort-type=number rowspan="2" | #
+! rowspan="2" |Chief Minister
+! rowspan="2" colspan=2 |Party
+! colspan="2" | Length of term
+|-
+! Longest tenure
+! Total tenure
+|-
+| data-sort-value="1" | 1
+| [[Bhajan Lal]]
+| {{Party name with color|Indian National Congress}}/[[Janata Party|JP]]
+| {{Age in years and days|28 June 1979|5 June 1986}}
+| 11 years, 300 days
+|-
+| data-sort-value="2" | 2
+| [[Bansi Lal]]
+| {{Party name with color|Indian National Congress}}/[[Haryana Vikas Party|HVP]]
+| {{Age in years and days|21 May 1968|1 December 1975}}
+| 11 years, 283 days
+|-
+| data-sort-value="3" | 3
+| [[Bhupinder Singh Hooda]]
+| {{Party name with color|Indian National Congress}}
+| {{Age in years and days|5 March 2005|26 October 2014}}
+| {{Age in years and days|5 March 2005|26 October 2014}}
+|-
+| data-sort-value="4" | 4
+| [[Manohar Lal Khattar]]
+| {{Party name with color|Bharatiya Janata Party}}
+| {{Age in years and days|26 October 2014|12 March 2024}}
+| {{Age in years and days|26 October 2014|12 March 2024}}
+|-
+| data-sort-value="5" | 5
+| [[Om Prakash Chautala]]
+| {{Party name with color|Indian National Lok Dal}}/[[Janata Dal|JD]]/[[Samajwadi Janata Party (Rashtriya)|SJP(R)]]
+| {{Age in years and days|24 July 1999|5 March 2005}}
+| 6 years, 50 days
+|-
+| data-sort-value="6" | 6
+| [[Devi Lal]]
+| {{Party name with color|Janata Party}}/[[Janata Dal|JD]]
+| {{Age in years and days|20 June 1987|2 December 1989}}
+| 4 years, 172 days
+|-
+| data-sort-value="9" | 7
+| '''[[Nayab Singh Saini]]'''
+| {{Party name with color|Bharatiya Janata Party}}
+| '''{{age in years and days|2024|3|12}}'''
+| '''{{age in years and days|2024|3|12}}'''
+|-
+| data-sort-value="7" | 8
+| [[Banarsi Das Gupta]]
+| {{Party name with color|Indian National Congress}}/[[Janata Dal|JD]]
+| {{Age in years and days|1 December 1975|30 April 1977}}
+| 1 year, 201 days
+|-
+| data-sort-value="8" | 9
+| [[Hukam Singh (Haryana politician)|Hukam Singh]]
+| {{Party name with color|Janata Dal}}
+| {{Age in years and days|17 July 1990|22 March 1991}}
+| {{Age in years and days|17 July 1990|22 March 1991}}
+|-
+| data-sort-value="10" | 10
+| [[Rao Birender Singh]]
+| {{Party name with color|Vishal Haryana Party}}
+| {{Age in years and days|24 March 1967|20 November 1967}}
+| {{Age in years and days|24 March 1967|20 November 1967}}
+|-
+| data-sort-value="11" | 11
+| [[Bhagwat Dayal Sharma]]
+| {{Party name with color|Indian National Congress}}
+| {{Age in years and days|1 November 1966|24 March 1967}}
+| {{Age in years and days|1 November 1966|24 March 1967}}
+|}
+
+== Timeline ==
+{{#tag:timeline
+|ImageSize = width:1000 height:auto barincrement:15
+PlotArea  = top:10 bottom:50 right:200 left:20
+AlignBars = late
+
+Colors    = 
+
+  id:inc value:rgb(0,0.748,1) legend: INC
+  id:vhp value:rgb(1,1,0) legend: VHP
+  id:jan value:rgb(0.121,0.457,0.996) legend: JP
+  id:jdl value:rgb(0.176,0.545,0.341) legend: JDL
+  id:sjp value:rgb(0.345,0.765,0.396) legend: SJP(R)
+  id:hvp value:rgb(0.8,0,0.8) legend: HVP
+  id:nld value:rgb(0.2,0.4,0) legend: INLD
+  id:bjp value:rgb(1,0.6,0.2) legend: BJP
+  id:gray1 value:gray(0.8)
+  id:gray2 value:gray(0.9)
+
+Define $today = {{#time:d/m/Y}}
+
+DateFormat = dd/mm/yyyy
+Period     = from:01/01/1966 till:$today
+TimeAxis   = orientation:horizontal
+ScaleMinor = gridcolor:gray2 unit:year increment:1 start:1966
+ScaleMajor = gridcolor:gray1 unit:year increment:5 start:1966
+
+Legend     = columns:4 left:150 top:24 columnwidth:150
+
+TextData = 
+  pos:(20,27) textcolor:black fontsize:M
+  text: Political Party
+
+BarData = 
+  bar:Sharma
+  bar:BSingh
+  bar:BansiLal
+  bar:Gupta
+  bar:DeviLal
+  bar:BhajanLal
+  bar:Chautala
+  bar:HSingh
+  bar:Hooda
+  bar:Khattar
+  bar:Saini
+
+PlotData =
+  width:5 align:left fontsize:S shift:(5,-4) anchor:till
+
+  bar:Sharma
+ from: 01/11/1966 till: 23/03/1967 color:inc text:"[[B. D. Sharma]]" fontsize:10
+  bar:BSingh
+ from: 23/03/1967 till: 20/11/1967 color:vhp text:"[[Birender Singh]]" fontsize:10
+  bar:BansiLal
+ from: 29/05/1968 till: 30/11/1975 color:inc
+ from: 05/06/1986 till: 20/06/1987 color:inc
+ from: 11/05/1996 till: 24/07/1999 color:hvp text:"[[Bansi Lal]]" fontsize:10
+  bar:Gupta
+ from: 01/12/1975 till: 30/04/1977 color:inc
+ from: 22/05/1990 till: 12/07/1990 color:jdl text:"[[Banarsi Das Gupta]]" fontsize:10
+  bar:DeviLal
+ from: 21/06/1977 till: 28/06/1979 color:jan
+ from: 20/06/1987 till: 02/12/1989 color:jdl text:"[[Devi Lal]]" fontsize:10
+  bar:BhajanLal
+ from: 28/06/1979 till: 23/05/1982 color:jan
+ from: 23/05/1982 till: 04/06/1986 color:inc
+ from: 23/06/1991 till: 10/05/1996 color:inc text:"[[Bhajan Lal Bishnoi|Bhajan Lal]]" fontsize:10
+  bar:Chautala
+ from: 02/12/1989 till: 22/05/1990 color:jdl
+ from: 12/07/1990 till: 17/07/1990 color:jdl
+ from: 22/03/1991 till: 05/04/1991 color:sjp
+ from: 24/07/1999 till: 05/03/2005 color:nld text:"[[Om Prakash Chautala]]" fontsize:10
+  bar:HSingh
+ from: 17/07/1990 till: 22/03/1991 color:jdl text:"[[Hukam Singh]]" fontsize:10
+  bar:Hooda
+ from: 05/03/2005 till: 26/10/2014 color:inc text:"[[Bhupinder Singh Hooda]]" fontsize:10
+  bar:Khattar
+ from: 26/10/2014 till: 12/03/2024 color: bjp text:"[[Manohar Lal Khattar]]" fontsize:10
+  bar:Saini
+ from: 12/03/2024 till: $today color: bjp text:"[[Nayab Singh Saini]]" fontsize:10
+}}
+
+== Notes ==
+=== Footnotes ===
+{{notelist}}
+== Oath as the state chief minister ==
+The chief minister serves five years in the office. The following is the oath of the chief minister of state:
+{{Blockquote|text= I, <Name of Chief Minister>, do swear in the name of God/solemnly affirm that I will bear true faith and allegiance to the Constitution of India as by law established, that I will uphold the sovereignty and integrity of India, that I will faithfully and conscientiously discharge my duties as a Minister for the State of () and that I will do right to all manner of people in accordance with the Constitution and the law without fear or favour, affection or ill-will.|sign=|source=}}Oath of Secrecy
+"I, [Name], do swear in the name of God / solemnly affirm that I will not directly or indirectly communicate or reveal to any person or persons any matter which shall be brought under my consideration or shall become known to me as a Minister for the State of [Name of State] except as may be required for the due discharge of my duties as such Minister."Pad ki Shapath (Oath of Office)
+"Main, [CM ka Naam], Ishwar ki shapath leta hoon / satyanishtha se pratigyan karta hoon ki main vidhi dwara sthapit Bharat ke Samvidhan ke prati sachi shraddha aur nishtha rakhunga. Main Bharat ki prabhuta aur akhandta akshunn rakhunga. Main [State ka Naam] ke Rajya ke Mukhya Mantri ke roop mein apne kartavyon ka shraddhapoorvak aur shuddh antahkaran se nirvahan karunga, tatha main bhay ya pakshpat, anurag ya dwesh ke bina, sabhi prakar ke logon ke prati Samvidhan aur vidhi ke anusar nyay karunga."
+B. Gopniyata ki Shapath (Oath of Secrecy)
+"Main, [CM ka Naam], Ishwar ki shapath leta hoon / satyanishtha se pratigyan karta hoon ki jo vishay [State ka Naam] ke Rajya ke Mukhya Mantri ke roop mein mere vichar ke liye laya jayega athva mujhe gyaat hoga, use kisi vyakti ya vyaktityon ko, tab ke sivay jab ki aise Mukhya Mantri ke roop mein apne kartavyon ke uchit nirvahan ke liye aisa karna apekshit ho, main pratyaksh (directly) ya apratyaksh (indirectly) roop mein sansuchit ya prakat nahi karunga."
+=== References ===
+{{reflist}}
+
+== External links ==
+* [http://haryana.gov.in/ Government of Haryana, Official website]
+
+{{Current Indian chief ministers}}
+{{Haryana}}
+
+[[Category:Chief ministers of Haryana| ]]
+[[Category:Haryana-related lists|Chief Ministers]]
+[[Category:Lists of chief ministers of Indian states|Haryana]]

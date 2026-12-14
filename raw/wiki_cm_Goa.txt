@@ -1,0 +1,614 @@
+{{short description|Leader of the executive branch of Government of Goa}}
+{{Use Indian English|date=October 2026}}
+{{Use dmy dates|date=October 2026}}
+{{Infobox political post
+| post                  = Chief Minister
+| body                  = Goa
+| insignia              = File:Emblem of Goa.svg
+| insignia_caption      = [[Emblem of Goa]]
+| insignia_size         = 125px
+| flag                  = Flag of India.svg
+| flag_size             = 100px
+| flag_caption          = [[Flag of India]]
+| flag_border           = yes
+| style                 = [[The Honourable]]
+| status                = [[Head of government]]
+| abbreviation          = CMoGoa
+| department            = {{ubl|[[Chief Minister (India)|Chief Minister's Office]]|[[Government of Goa]]}}
+| member_of             = *[[Goa Legislative Assembly|Legislative Assembly]]
+*[[Second Pramod Sawant ministry|State Cabinet]]
+| reports_to            = [[Governor of Goa]]<br />[[Goa Legislative Assembly]]
+| term_length           = At the confidence of the assembly
+| term_length_qualified = Chief minister's term is for five years and is subject to no [[term limit]]s.<ref name="term1">[[Durga Das Basu]]. ''Introduction to the Constitution of India''. 1960. 20th Edition, 2011 Reprint. pp. 241, 245. LexisNexis Butterworths Wadhwa Nagpur. {{ISBN|978-81-8038-559-9}}. Note: although the text talks about Indian state governments in general, it applies for the specific case of Goa as well.</ref>
+| formation             = {{Start date and age|1963|12|20|df=y|p=y|br=y}}
+| image                 = The Chief Minister of Goa, Shri Pramod Sawant.jpg
+| incumbent             = [[Pramod Sawant]]
+| incumbent_since       = 19 March 2019
+| image_size            = 200px
+| appointer             = [[Governor of Goa]]
+| appointer_qualified   = by [[Political convention|convention]] based on appointees ability to command [[confidence]] in the Legislative Assembly
+| deputy                = [[List of deputy chief ministers of Goa|Deputy Chief Minister of Goa]]
+| inaugural             = '''[[Pratapsingh Rane]]''' (as Chief Minister of [[Goa|Goa state]])<br />'''[[Dayanand Bandodkar]]''' (as Chief Minister of the [[Goa, Daman and Diu|Union Territory of Goa, Daman and Diu]])
+| nominator             = MLAs of the majority party or alliance
+| type                  = Leader of the Executive
+| seat                  = State Secretariat, [[Panaji]]
+| residence             = [[Panaji]]
+| salary                = ₹220,000 (US$2,300)
+| website               = https://secretariat.goa.gov.in/cm
+}}
+
+The '''chief minister of Goa''' is  [[head of government|chief executive]] of the [[India]]n state of [[Goa]]. As per the [[Constitution of India]], the [[Governors of states of India|governor]] is a state's ''[[de jure]]'' head, but ''[[de facto]]'' executive authority rests with the [[Chief Minister (India)|chief minister]]. Following elections to the [[Goa Legislative Assembly]], the [[Governor of Goa|state's governor]] usually invites the party (or coalition) with a majority of seats to form the [[Government of Goa|government]]. The governor appoints the chief minister, whose [[Cabinet (government)|council of ministers]] are [[Cabinet collective responsibility|collectively responsible]] to the assembly. Given that he has the confidence of the assembly, the chief minister's term is for five years and is subject to no [[term limit]]s.<ref name="term1">[[Durga Das Basu]]. ''Introduction to the Constitution of India''. 1960. 20th Edition, 2011 Reprint. pp. 241, 245. LexisNexis Butterworths Wadhwa Nagpur. {{ISBN|978-81-8038-559-9}}. Note: although the text talks about Indian state governments in general, it applies for the specific case of Goa as well.</ref> Chief Minister also serves as Leader of the House in the Legislative Assembly.<ref>{{Cite web | title=Leader of the House - Legislative Assembly - Liferay | url=https://apuat21.cgg.gov.in/web/legislative-assembly/leader-of-the-house | archive-url=https://web.archive.org/web/20260103100906/https://apuat21.cgg.gov.in/web/legislative-assembly/leader-of-the-house | access-date=2026-10-01 | archive-date=2026-01-03}}</ref>
+
+After the [[annexation of Goa]], the [[Portuguese India|former Portuguese colony]] became part of the [[Goa, Daman and Diu]] union territory. In 1987 Goa achieved full [[States and union territories of India|statehood]], while [[Daman and Diu]] became a separate union territory. Since 1963, thirteen people have served as the chief minister of Goa, Daman and Diu union territory and of Goa state. The first was [[Dayanand Bandodkar]] of the [[Maharashtrawadi Gomantak Party]], who was succeeded by his daughter [[Shashikala Kakodkar]], Goa's only [[List of female Indian chief ministers|woman chief minister]]. [[Pratapsingh Rane]] of the [[Indian National Congress]], during whose reign Goa had achieved statehood, is the longest-serving officeholder also holds the record for the longest continuous tenure, with over 15 years across four discontinuous stints.
+
+The current incumbent is [[Pramod Sawant]] of the [[Bharatiya Janata Party]], who was sworn in on 19 March 2019 after the death of [[Manohar Parrikar]] on 17 March 2019.
+
+== Oath as the state  chief minister ==
+The chief minister serves five years in the office. The following is the oath of the Deputy chief minister of state:
+{{Blockquote|text= I, <Name of  Chief Minister>, do swear in the name of God/solemnly affirm that I will bear true faith and allegiance to the Constitution of India as by law established, that I will uphold the sovereignty and integrity of India, that I will faithfully and conscientiously discharge my duties as a Minister for the State of () and that I will do right to all manner of people in accordance with the Constitution and the law without fear or favour, affection or ill-will.|sign=|source=}}
+Oath of Secrecy
+{{Blockquote|text=  I, <Name>, do swear in the name of God / solemnly affirm that I will not directly or indirectly communicate or reveal to any person or persons any matter which shall be brought under my consideration or shall become known to me as a Minister for the State of <Name of State> except as may be required for the due discharge of my duties as such Minister.|sign=|source=}}
+
+==Chief ministers of Goa, Daman and Diu (1963-1987)==
+[[Goa, Daman and Diu]] (Konkani: Goem, Damanv ani Diu) was a union territory of the Republic of India established in 1961 following the annexation of Portuguese India, with Maj Gen K P Candeth as its first Military Governor. 
+{| class="wikitable" style="text-align:center"
+|-
+! rowspan="2" | #{{efn|name="no1"|A parenthetical number indicates that the incumbent has previously held office.}}
+! rowspan="2" | Portrait
+! rowspan="2" | Name
+! rowspan="2" | Constituency
+! colspan="3" | Term of office<ref name="CMs">[https://web.archive.org/web/20030824214302/http://www.goainformation.org/html/modules.php?name=Sections&sop=viewarticle&artid=41 Chief Ministers of Goa]. Department of Information and Publicity, [[Government of Goa]]. Retrieved on 20 March 2014.</ref>
+! rowspan="2" |[[Goa Legislative Assembly|Assembly]]
+<small>([[Elections in Goa|election]])</small>
+! colspan="2" rowspan="2" | Party{{efn|name=party|This column only names the chief minister's party. The state government he heads may be a complex coalition of several parties and independents; these are not listed here.}}
+|-
+! From
+! To
+! Days in office
+|-
+|- align="center" style="height: 60px;"
+ | 1
+ | [[File:Dayanand Bandodkar (cropped).jpg|94x94px]]
+ | [[Dayanand Bandodkar]]
+ | [[Marcaim Assembly constituency|Marcaim]]
+ | 20 December 1963
+ | 2 December 1966
+ |{{Ayd|20 december 1963|2 December 1966}}
+|Interim
+| [[Maharashtrawadi Gomantak Party]]
+ | style="background-color: {{party color|Maharashtrawadi Gomantak Party}}" |
+|-
+ | –
+ | [[File:Emblem of India.svg|120x120px]]
+| ''Vacant''{{efn|name=PR|When [[President's rule]] is in force in a state, its council of ministers stands dissolved. The office of chief minister thus lies vacant. At times, the legislative assembly also stands dissolved.<ref>Amberish K. Diwanji. "[http://www.rediff.co.in/news/2005/mar/15spec1.htm A dummy's guide to President's rule]". [[Rediff.com]]. 15 March 2005.</ref>}}<br />([[President's rule]])
+ | N/A
+ | 2 December 1966
+ | 5 April 1967
+|{{Ayd|2 december 1966|5 April 1967}}
+|
+| N/A
+ | style="background-color: white" |
+|- align="center"
+ | rowspan="2" | (1)
+ | rowspan="2" |[[File:Dayanand Bandodkar (cropped).jpg|94x94px]]
+| rowspan="2" | [[Dayanand Bandodkar]]
+ | rowspan="2" |[[Marcaim Assembly constituency|Marcaim]]
+ | style="height: 30px;" | 5 April 1967
+ | 23 March 1972
+ | rowspan="2" |{{Ayd|5 April 1967|12 August 1973}}
+|1st
+<small>([[1967 Goa, Daman and Diu Legislative Assembly election|1967 election]])</small>
+| rowspan="4" | [[Maharashtrawadi Gomantak Party]]
+ | rowspan="4" style="background-color: {{party color|Maharashtrawadi Gomantak Party}}" |
+|- align="center"
+ | style="height: 30px;" | 23 March 1972
+ | 12 August 1973
+| rowspan="2" |2nd
+<small>([[1972 Goa, Daman and Diu Legislative Assembly election|1972 election]])</small>
+|- align="center"
+ | rowspan="2" | 2
+ | rowspan="2" |[[File:Shashikala Kakodkar.jpg|111x111px]]
+ | rowspan="2" | [[Shashikala Kakodkar]]
+ | rowspan="2" | [[Bicholim Assembly constituency|Bicholim]]
+ | style="height: 30px;" | 12 August 1973
+ | 7 June 1977
+ | rowspan="2" |{{Ayd|12 August 1973|27 April 1979}}
+|- align="center"
+ | style="height: 30px;" | 7 June 1977
+ | 27 April 1979
+|3rd
+<small>([[1977 Goa, Daman and Diu Legislative Assembly election|1977 election]])</small>
+|- align="center" style="height: 60px;"
+ | –
+ | [[File:Emblem of India.svg|120x120px]]
+ | ''Vacant''{{efn|name=PR}}<br />([[President's rule]])
+ | N/A
+ | 27 April 1979
+ | 16 January 1980
+ | {{Ayd|27 April 1979|16 January 1980}}
+|
+| N/A
+ | style="background-color: white" |
+|- align="center"
+ | rowspan="2" | 3
+ | rowspan="2" |[[File:Pratapsingh Rane.jpg|100x100px]]
+ | rowspan="2" | [[Pratapsingh Rane]]
+ | rowspan="2" |[[Sattari Assembly constituency|Sattari]]
+ | style="height: 30px;" | 16 January 1980
+ | 7 January 1985
+ | rowspan="2" | {{Ayd|16 January 1980|30 May 1987}}
+|4th
+<small>([[1980 Goa, Daman and Diu Legislative Assembly election|1980 election]])</small>
+| [[Indian National Congress (Urs)|Indian National Congress (U)]]
+ | style="background-color:{{party color|Indian National Congress (U)}}" |
+|- align="center"
+ | style="height: 30px;" | 7 January 1985
+ | 30 May 1987
+|5th
+<small>([[1984 Goa, Daman and Diu Legislative Assembly election|1984 election]])</small>
+| [[Indian National Congress]]
+ | style="background-color: {{party color|Indian National Congress}}" |
+|-
+|}
+
+==Chief ministers of Goa (1987-present)==
+On 30 May 1987, the union territory was split, and [[Goa]] was made India's twenty-fifth state, with [[Daman and Diu]] remaining a union territory
+{| class="wikitable" style="text-align:center"
+|-
+! rowspan="2" | #{{efn|name="no1"|A parenthetical number indicates that the incumbent has previously held office.}}
+! rowspan="2" | Portrait
+! rowspan="2" | Name<br>{{small|(Birth-Death)}}<br>
+! rowspan="2" | Constituency
+! colspan="3" | Term of office<ref name="CMs">[https://web.archive.org/web/20030824214302/http://www.goainformation.org/html/modules.php?name=Sections&sop=viewarticle&artid=41 Chief Ministers of Goa]. Department of Information and Publicity, [[Government of Goa]]. Retrieved on 20 March 2014.</ref>
+! rowspan="2" |[[Goa Legislative Assembly|Assembly]]
+<small>([[Elections in Goa|election]])</small>
+! colspan="2" rowspan="2" | Party{{efn|name=party|This column only names the chief minister's party. The state government he heads may be a complex coalition of several parties and independents; these are not listed here.}}
+|-
+! From
+! To
+! Days in office
+|-
+|-
+| rowspan="2" |1
+| rowspan="2" |[[File:Pratapsingh Rane.jpg|100x100px]]
+| rowspan="2" |[[Pratapsingh Rane]]<br>{{small|(born 1939)}}<br>
+| rowspan="2" |[[Poriem Assembly constituency|Poriem]]
+|30 May 1987
+|9 January 1990
+| rowspan="2" |{{Ayd|30 May 1987|27 March 1990}}
+|5th
+<small>([[1984 Goa, Daman and Diu Legislative Assembly election|1984 election]])</small>
+| rowspan="2" |[[Indian National Congress]]
+| rowspan="2" style="background-color: {{party color|Indian National Congress}}" |
+|-
+|9 January 1990
+|27 March 1990
+| rowspan="8" |1st
+<small>([[1989 Goa Legislative Assembly election|1989 election]])</small>
+|-
+|2
+| [[File:Renovated Margao Fish Market.jpg|75x75px]]
+|[[Churchill Alemao]]<br>{{small|(born 1949)}}<br>
+|[[Benaulim Assembly constituency|Benaulim]]
+|27 March 1990
+|14 April 1990
+|{{Age in years and days|27 March 1990|14 April 1990}}
+| rowspan="2" |Progressive Democratic Front
+| rowspan="2" style="background-color: green" |
+|-
+|3
+|[[File:Luis Proto Barbosa.jpg|75x75px]]
+|[[Luis Proto Barbosa]]<br>{{small|(1927{{ndash}}2011)}}<br>
+|[[Loutolim Assembly constituency|Loutolim]]
+|14 April 1990
+|14 December 1990
+|{{Age in years and days|14 April 1990|14 December 1990}}
+|-
+|–
+|[[File:Emblem of India.svg|120x120px]]
+|''Vacant''{{efn|name=PR}}<br />([[President's rule]])
+|N/A
+|14 December 1990
+|25 January 1991
+|{{age in days|1990|12|14|1991|1|25}} days
+|N/A
+|
+|-
+|4
+| [[File:Ravi Naik in the early 2010s.jpg|75x75px]]
+|[[Ravi Naik]]<br>{{small|(1946{{ndash}}2025)}}<br>
+|[[Marcaim Assembly constituency|Marcaim]]
+|25 January 1991
+|18 May 1993
+|{{age in years and days|1991|1|25|1993|5|18}}
+| rowspan="5" |[[Indian National Congress]]
+| rowspan="5" style="background-color: {{party color|Indian National Congress}}" |
+|-
+|5
+|[[File:Dr Wilfred de Souza, file photo (cropped).JPG|88x88px]]
+|[[Wilfred de Souza]]<br>{{small|(1927{{ndash}}2015)}}<br>
+|[[Saligao Assembly constituency|Saligao]]
+|18 May 1993
+|2 April 1994
+|{{Age in years and days|18 May 1993|2 April 1994}}
+|-
+|(4)
+| [[File:Ravi Naik in the early 2010s.jpg|75x75px]]
+|[[Ravi Naik]]<br>{{small|(1946{{ndash}}2025)}}<br>
+|[[Marcaim Assembly constituency|Marcaim]]
+|2 April 1994
+|8 April 1994
+|{{age in days|1994|4|2|1994|4|8}} days
+|-
+|(5)
+|[[File:Dr Wilfred de Souza, file photo (cropped).JPG|88x88px]]
+|[[Wilfred de Souza]]<br>{{small|(1927{{ndash}}2015)}}<br>
+|[[Saligao Assembly constituency|Saligao]]
+|8 April 1994
+|16 December 1994
+|{{age in days|1994|4|8|1994|12|16}} days
+|-
+|(1)
+|[[File:Pratapsingh Rane.jpg|100x100px]]
+|[[Pratapsingh Rane]]<br>{{small|(born 1939)}}<br>
+| [[Poriem Assembly constituency|Poriem]]
+|16 December 1994
+|29 July 1998
+|{{age in years and days|1994|12|16|1998|7|29}}
+| rowspan="3" |2nd
+<small>([[1994 Goa Legislative Assembly election|1994 election]])</small>
+|-
+|(5)
+|[[File:Dr Wilfred de Souza, file photo (cropped).JPG|88x88px]]
+|[[Wilfred de Souza]]<br>{{small|(1927{{ndash}}2015)}}<br>
+| [[Saligao Assembly constituency|Saligao]]
+|29 July 1998
+|26 November 1998
+|{{age in days|1998|7|29|1998|11|26}} days
+|[[Goa Rajiv Congress Party]]
+| style="background-color: {{party color|Goa Rajiv Congress Party}}" |
+|-
+|6
+| [[File:Luizinho_Faleiro_in_2016.jpg|75x75px]]
+|[[Luizinho Faleiro]]<br>{{small|(born 1951)}}<br>
+|[[Navelim Assembly constituency|Navelim]]
+|26 November 1998
+|10 February 1999
+|{{age in days|1998|11|23|1999|2|10}} days
+|[[Indian National Congress]]
+| style="background-color: {{party color|Indian National Congress}}" |
+|-
+|–
+|[[File:Emblem of India.svg|120x120px]]
+|''Vacant''{{efn|name=PR}}<br />([[President's rule]])
+|N/A
+|10 February 1999
+|9 June 1999
+|{{age in days|1999|2|8|1999|6|2}} days
+|
+|N/A
+|
+|-
+|(6)
+| [[File:Luizinho_Faleiro_in_2016.jpg|75x75px]]
+|[[Luizinho Faleiro]]<br>{{small|(born 1951)}}<br>
+|[[Navelim Assembly constituency|Navelim]]
+|9 June 1999
+|24 November 1999
+|{{Age in years and days|9 June 1999|24 November 1999}}
+| rowspan="3" |3rd
+<small>([[1999 Goa Legislative Assembly election|1999 election]])</small>
+|[[Indian National Congress]]
+| style="background-color: {{party color|Indian National Congress}}" |
+|-
+|7
+|[[File:Francisco Sardinha.jpg|75px]]
+|[[Francisco Sardinha]]<br>{{small|(1955{{ndash}})}}<br>
+|[[Curtorim Assembly constituency|Curtorim]]
+|24 November 1999
+|24 October 2000
+|{{Age in years and days|24 November 1999|24 October 2000}}
+|[[Goa People's Congress]]
+| style="background-color: red" |
+|-
+| rowspan="2" |8
+| rowspan="2" |[[File:The official photograph of the Union Minister for Defence, Shri Manohar Parrikar.jpg|107x107px]]
+| rowspan="2" |[[Manohar Parrikar]]
+| rowspan="2" |[[Panaji Assembly constituency|Panaji]]
+|24 October 2000
+|3 June 2002
+| rowspan="2" |{{age in years and days|2000|10|24|2005|2|3}}
+| rowspan="2" |[[Bharatiya Janata Party]]
+| rowspan="2" style="background-color: {{party color|Bharatiya Janata Party}}" |
+|-
+|3 June 2002<ref>{{cite news|date=3 June 2002|title=Parrikar sworn in|work=The Hindu|url=http://www.hindu.com/thehindu/2002/06/04/stories/2002060404590100.htm|access-date=19 April 2021|archive-url=https://web.archive.org/web/20020807195329/http://www.hindu.com/thehindu/2002/06/04/stories/2002060404590100.htm|archive-date=7 August 2002}}</ref>
+|3 February 2005
+| rowspan="4" |4th
+<small>([[2002 Goa Legislative Assembly election|2002 election]])</small>
+|-
+|(1)
+|[[File:Pratapsingh Rane.jpg|100x100px]]
+|[[Pratapsingh Rane]]<br>{{small|(born 1939)}}<br>
+| [[Poriem Assembly constituency|Poriem]]
+|3 February 2005
+|4 March 2005
+|{{age in days|2005|2|3|2005|3|4}} days
+|[[Indian National Congress]]
+|style="background-color: {{party color|Indian National Congress}}" |
+|-
+|–
+|[[File:Emblem of India.svg|120x120px]]
+|''Vacant''{{efn|name=PR}}<br />([[President's rule]])
+|N/A
+|4 March 2005
+|7 June 2005
+|{{age in days|2005|3|4|2005|6|7}} days
+|N/A
+|
+|-
+|(1)
+|[[File:Pratapsingh Rane.jpg|100x100px]]
+|[[Pratapsingh Rane]]<br>{{small|(born 1939)}}<br>
+| [[Poriem Assembly constituency|Poriem]]
+|7 June 2005
+|8 June 2007
+|{{age in years and days|2005|6|7|2007|6|8}}
+| rowspan="2" |[[Indian National Congress]]
+| rowspan="2" style="background-color: {{party color|Indian National Congress}}" |
+|-
+|9
+|[[File:Digambar Kamat.jpg|100x100px]]
+|[[Digambar Kamat]]<br>{{small|(born 1954)}}<br>
+|[[Margao Assembly constituency|Madgaon]]
+|8 June 2007
+|9 March 2012
+|{{age in years and days|2007|6|8|2012|3|9}}
+|5th
+<small>([[2007 Goa Legislative Assembly election|2007 election]])</small>
+|-
+|(8)
+|[[File:The official photograph of the Union Minister for Defence, Shri Manohar Parrikar.jpg|107x107px]]
+|[[Manohar Parrikar]]<br>{{small|(1955{{ndash}}2019)}}<br>
+|[[Panaji Assembly constituency|Panaji]]
+|9 March 2012
+|8 November 2014
+|{{age in years and days|2012|3|9|2014|11|8}}
+| rowspan="2" |6th
+<small>([[2012 Goa Legislative Assembly election|2012 election]])</small>
+| rowspan="5" |[[Bharatiya Janata Party]]
+| rowspan="5" style="background-color: {{party color|Bharatiya Janata Party}}" |
+|-
+|10
+|[[File:Laxmikant Parsekar.jpg|100x100px]]
+|[[Laxmikant Parsekar]]<br>{{small|(born 1956)}}<br>
+|[[Mandrem (Goa Assembly constituency)|Mandrem]]
+|8 November 2014<ref name="Laxmikant Parsekar sworn in as new Goa CM, Francis D’Souza falls in line">{{cite news |last1=Nair |first1=Shalini |date=9 November 2014 |title=Laxmikant Parsekar sworn in as new Goa CM, Francis D'Souza falls in line |url=https://indianexpress.com/article/india/politics/francis-dsouza-falls-in-line-parsekar-is-new-bjp-goa-cm/ |work=Indian Express |accessdate=13 March 2022 |archiveurl=https://web.archive.org/web/20220313065700/https://indianexpress.com/article/india/politics/francis-dsouza-falls-in-line-parsekar-is-new-bjp-goa-cm/ |archivedate=13 March 2022 |language=en}}</ref>
+|14 March 2017
+|{{age in years and days|2014|11|8|2017|03|14}}
+|-
+|(8)
+|[[File:The official photograph of the Union Minister for Defence, Shri Manohar Parrikar.jpg|107x107px]]
+|[[Manohar Parrikar]]<br>{{small|(1954{{ndash}}2019)}}<br>
+|[[Panaji Assembly constituency|Panaji]]
+|14 March 2017
+|17 March 2019
+|{{age in years and days|2017|03|14|2019|03|17}}
+| rowspan="2" |7th
+<small>([[2017 Goa Legislative Assembly election|2017 election]])</small>
+|-
+| rowspan="2" |11
+| rowspan="2" |[[File:The Chief Minister of Goa, Shri Pramod Sawant.jpg|96x96px]]
+| rowspan="2" |[[Pramod Sawant]]<br>{{small|(born 1973)}}<br>
+| rowspan="2" |[[Sanquelim Assembly constituency|Sanquelim]]
+|19 March 2019
+|28 March 2022
+| rowspan="2" |{{age in years and days|19 March 2019|}}
+|-align="center"
+|28 March 2022
+|''Incumbent''
+|8th<br />{{small|([[2022 Goa Legislative Assembly election|2022 election]])}}
+|}
+
+==Statistics==
+{{Pie chart
+ | | caption= Fraction of time of holding CMO in the state of [[Goa]] by party (as of March 2026)
+
+ | label1 = [[Bharatiya Janata Party]]
+ | value1 = 45.5  | color1 = {{party color|Bharatiya Janata Party}}
+ | label2 = [[Indian National Congress]]
+ | value2 = 49.34 | color2 = {{party color|Indian National Congress}}
+ | label3 = [[Goa People's Congress]]
+ | value3 = 2.44 | color3 = red
+ | label4 = [[Goa Rajiv Congress Party]]
+ | value4 = 0.88  | color4 = {{party color|Goa Rajiv Congress Party}}
+ | label5 = [[President's Rule]]
+ | value5 = 1.84  | color5 = grey
+}}
+{| class="wikitable sortable" style="text-align:center"
+! data-sort-type=number rowspan = "2" |#
+! rowspan="2" |Chief Minister
+! rowspan="2" colspan="2" |Party
+! colspan="2" |Length of term
+|-
+! Longest tenure
+! Total tenure
+|-
+| data-sort-value="1" | 1
+| [[Manohar Parrikar]]
+| {{Party name with color|Bharatiya Janata Party}}
+| {{age in years and days|2000|10|24|2005|2|3}}
+| 8 years, 349 days
+|-
+| data-sort-value="2" | 2
+| [[Pratapsingh Rane]]
+| {{Party name with color|Indian National Congress}}
+| {{age in years and days|1994|12|16|1998|7|29}}
+| 8 years, 251 days
+|-
+| data-sort-value="3" | 3
+| '''[[Pramod Sawant]]'''
+| {{Party name with color|Bharatiya Janata Party}}
+| '''{{age in years and days|19 March 2019|}}'''
+| '''{{age in years and days|19 March 2019|}}'''
+|-
+| data-sort-value="4" | 4
+| [[Digambar Kamat]]
+| {{Party name with color|Indian National Congress}}
+| {{age in years and days|2007|6|8|2012|3|9}}
+| {{age in years and days|2007|6|8|2012|3|9}}
+|-
+| data-sort-value="5" | 5
+| [[Laxmikant Parsekar]]
+| {{Party name with color|Bharatiya Janata Party}}
+| {{age in years and days|2014|11|8|2017|03|14}}
+| {{age in years and days|2014|11|8|2017|03|14}}
+|-
+| data-sort-value="6" | 6
+| [[Ravi Naik]]
+| {{Party name with color|Indian National Congress}}
+| {{age in years and days|1991|1|25|1993|5|18}}
+| 2 years, 119 days
+|-
+| data-sort-value="7" | 7
+| [[Wilfred de Souza]]
+| {{Party name with color|Indian National Congress}}/[[Goa Rajiv Congress Party|GRCP]]
+| {{Age in years and days|18 May 1993|2 April 1994}}
+| 1 year, 326 days
+|-
+| data-sort-value="8" | 8
+| [[Francisco Sardinha]]
+| style="background-color: red;" | 
+| style="text-align:left;" | [[Goa People's Congress|GPC]]
+| {{Age in years and days|24 November 1999|24 October 2000}}
+| {{Age in years and days|24 November 1999|24 October 2000}}
+|-
+| data-sort-value="9" | 9
+| [[Luis Proto Barbosa]]
+| {{Party name with color|Indian National Congress}}
+| {{Age in years and days|14 April 1990|14 December 1990}}
+| {{Age in years and days|14 April 1990|14 December 1990}}
+|-
+| data-sort-value="10" | 10
+| [[Luizinho Faleiro]]
+| {{Party name with color|Indian National Congress}}
+| {{Age in years and days|9 June 1999|24 November 1999}}
+| 247 days
+|-
+| data-sort-value="11" | 11
+| [[Churchill Alemao]]
+| {{Party name with color|Indian National Congress}}
+| {{Age in years and days|27 March 1990|14 April 1990}}
+| {{Age in years and days|27 March 1990|14 April 1990}}
+|-
+|}
+
+==Timeline==
+{{#tag:timeline
+|ImageSize = width:1000 height:auto barincrement:15
+PlotArea  = top:10 bottom:50 right:200 left:20
+AlignBars = late
+
+Colors    =
+
+  id:mgp    value:rgb(0.6,0.2,0.8) legend: MGP
+  id:urs    value:rgb(1,1,0) legend: INC(U)
+  id:inc    value:rgb(0,0.748,1) legend: INC
+  id:pdf    value:rgb(0,0.5,0) legend: PDF
+  id:grc    value:rgb(0,0,1) legend: GRCP
+  id:bjp    value:rgb(1,0.6,0.2) legend: BJP
+  id:gray1  value:gray(0.8)
+  id:gray2  value:gray(0.9)
+
+Define $today = {{#time:d/m/Y}}
+
+DateFormat = dd/mm/yyyy
+Period     = from:01/01/1963 till:$today
+TimeAxis   = orientation:horizontal
+ScaleMinor = gridcolor:gray2 unit:year increment:1 start:1963
+ScaleMajor = gridcolor:gray1 unit:year increment:5 start:1963
+
+Legend     = columns:4 left:150 top:24 columnwidth:150
+
+TextData =
+  pos:(20,27) textcolor:black fontsize:M
+  text: Political Party
+
+BarData =
+  bar:Bandodkar
+  bar:Kakodkar
+  bar:Rane
+  bar:Alemao
+  bar:Barbosa
+  bar:Naik
+  bar:DeSouza
+  bar:Faleiro
+  bar:Sardinha
+  bar:Parrikar
+  bar:Kamat
+  bar:Parsekar
+  bar:Sawant
+
+PlotData =
+  width:5 align:left fontsize:S shift:(5,-4) anchor:till
+
+  bar:Bandodkar
+ from: 20/12/1963 till: 02/12/1966 color:mgp
+ from: 05/04/1967 till: 12/08/1973 color:mgp text:"[[Dayanand Bandodkar]]" fontsize:10
+  bar:Kakodkar
+ from: 12/08/1973 till: 27/04/1979 color:mgp text:"[[Shashikala Kakodkar]]" fontsize:10
+  bar:Rane
+ from: 16/01/1980 till: 07/01/1985 color:urs
+ from: 07/01/1985 till: 27/03/1990 color:inc
+ from: 16/12/1994 till: 29/07/1998 color:inc
+ from: 03/02/2005 till: 04/03/2005 color:inc
+ from: 07/06/2005 till: 07/06/2007 color:inc text:"[[Pratapsingh Rane]]" fontsize:10
+  bar:Alemao
+ from: 27/03/1990 till: 14/04/1990 color:pdf text:"[[Churchill Alemao]]" fontsize:10
+  bar:Barbosa
+ from: 14/04/1990 till: 14/12/1990 color:pdf text:"[[Luis Proto Barbosa]]" fontsize:10
+  bar:Naik
+ from: 25/01/1991 till: 18/05/1993 color:inc
+ from: 02/04/1994 till: 08/04/1994 color:inc text:"[[Ravi Naik]]" fontsize:10
+  bar:DeSouza
+ from: 18/05/1993 till: 02/04/1994 color:inc
+ from: 08/04/1994 till: 16/12/1994 color:inc
+ from: 29/07/1998 till: 23/11/1998 color:grc text:"[[Wilfred De Souza]]" fontsize:10
+  bar:Faleiro
+ from: 26/11/1998 till: 08/02/1999 color:inc
+ from: 09/06/1999 till: 24/11/1999 color:inc text:"[[Luizinho Faleiro]]" fontsize:10
+  bar:Sardinha
+ from: 24/11/1999 till: 23/10/2000 color:inc text:"[[Francisco Sardinha]]" fontsize:10
+  bar:Parrikar
+ from: 23/10/2000 till: 02/02/2005 color:bjp
+ from: 08/03/2012 till: 08/12/2014 color:bjp
+ from: 11/03/2017 till: 19/03/2019 color:bjp text:"[[Manohar Parrikar]]" fontsize:10
+  bar:Kamat
+ from: 08/06/2007 till: 08/03/2012 color:inc text:"[[Digambar Kamat]]" fontsize:10
+  bar:Parsekar
+ from: 08/12/2014 till: 11/03/2017 color:bjp text:"[[Laxmikant Parsekar]]" fontsize:10
+  bar:Sawant
+ from: 19/03/2019 till: $today color:bjp text:"[[Pramod Sawant]]" fontsize:10
+
+}}
+
+==See also==
+* [[List of governors of Goa]]
+* [[Deputy Chief Minister of Goa]]
+
+==Notes==
+;Footnotes
+{{notelist}}
+
+;References
+{{Reflist}}
+
+==External links==
+{{commons category|Chief ministers of Goa}}
+* [http://www.worldstatesmen.org/India_states.html States of India Since 1947 page, useful info on Goa since 1961, including listings of the lone military governor, lieutenant governors, governors, and chief ministers]
+
+{{Current Indian chief ministers}}
+{{Goa topics}}
+
+[[Category:Chief ministers of Goa| ]]
+[[Category:Lists of chief ministers of Indian states|Goa]]
+[[Category:Lists of people from Goa|Chief Ministers]]

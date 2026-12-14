@@ -1,0 +1,805 @@
+{{Short description|Leader of the executive branch of Government of Maharashtra}}
+{{Use Indian English|date=August 2013}} 
+{{Use dmy dates|date=November 2020}}
+{{Infobox political post
+| post = Chief Minister
+| native_name = Mahārāṣṭrāce Mukhyamaṃtrī
+| body = Maharashtra
+| insignia = Seal of Maharashtra.svg
+| insignia_size = 125px
+| insignia_caption = [[Emblem of Maharashtra]]
+| flag = Flag of India.svg
+| flag_size = 100px
+| flag_border = yes
+| flag_caption = [[Flag of India]]
+| department = {{ubl|[[Chief Minister (India)|Chief Minister's Office]]|[[Government of Maharashtra]]}}
+| image_size = 200px
+| appointer = [[List of governors of Maharashtra|Governor of Maharashtra]]
+| incumbent = [[Devendra Fadnavis]]
+| incumbent_since = 5 December 2024
+| appointer_qualified = by [[Political convention|convention]] based on appointees ability to command [[confidence]] in the  Legislative Assembly
+| style = [[The Honourable]]<!--Should only be added with a reliable source-->
+| status = [[Head of Government]]
+| abbreviation = CMoMaharashtra
+| member_of = {{hlist|[[Maharashtra Legislature|State Legislature]]|[[Maharashtra Council of Ministers|StateCabinet]]}}
+| term_length = At the confidence of the assembly
+| term_length_qualified = 5 years and is subject to no [[term limit]]s.<ref name="term1"/>
+| inaugural = {{plainlist|
+*[[Dhanjishah Cooper|Dhanjishah Bomanjee Cooper]]<br>{{small|(as Prime Minister of Bombay State)}}
+*[[Balasaheb Gangadhar Kher]]<br>{{small|(as Chief Minister of Bombay State)}}
+*[[Yashwantrao Chavan]]<br>{{small|(as Chief Minister of Maharashtra)}}
+}}
+| reports_to = [[Governor of Maharashtra]]<br>[[Maharashtra Legislature]]
+| deputy = [[List of deputy chief ministers of Maharashtra|Deputy Chief Minister of Maharashtra]]
+| formation = {{start date and age|df=y|p=y|br=y|1960|05|01}}
+| residence = [[Varsha Bungalow]], [[Malabar Hill]], [[Mumbai]]
+| seat = [[Mantralaya, Mumbai]]
+| precursor = {{hlist|Prime Minister of [[Bombay Presidency]]|Chief Minister of [[Bombay State]]}}
+| salary = {{INRConvert|4.08|m}} annually
+| website = {{URL|https://cmo.maharashtra.gov.in/|CMO Maharashtra}}
+| image = File:Shri Devendra Gangadharrao Fadnavis.jpg
+}}
+
+The '''chief minister of Maharashtra''' ([[International Alphabet of Sanskrit Transliteration|IAST]]: Mahārāṣṭrāce Mukhyamaṃtrī) is the [[head of government]] of the Indian state of [[Maharashtra]]. As per the [[Constitution of India]], the [[governor of Maharashtra]] is the state's ''[[de jure]]'' head, but ''[[de facto]]'' executive authority rests with the chief minister, a template applicable to all other Indian states. Following elections to the [[Maharashtra Legislative Assembly]], the governor usually invites the political party (or a coalition of political parties) with a majority of assembly seats to form the government in the state. The governor appoints the chief minister, whose [[Cabinet (government)|council of ministers]] is [[Cabinet collective responsibility|collectively responsible]] to the assembly. If the appointee is not a member of either the [[Maharashtra Legislative Council|Legislative Council]] or the [[Maharashtra Legislative Assembly|Legislative Assembly]] of Maharashtra, then the [[Constitution of India|Constitution]] stipulates that they need to be elected within six months of being sworn in.<ref>{{cite news|url=https://www.thehindubusinessline.com/economy/policy/chavan-elected-to-legislative-council/article23050256.ece|title=Chavan elected to Legislative Council|work=[[Business Line]]|access-date=1 June 2019}}</ref> Given that they have the confidence of the assembly, the chief minister's term is for five years, renewable, and is subject to no [[term limit]]s.<ref name="term1">{{cite book|author=Durga Das Basu|author-link=Durga Das Basu|title=Introduction to the Constitution of India|year=2008|orig-year=1st pub. 1960|edition=20|pages=241-245|publisher=[[LexisNexis|LexisNexis Butterworths Wadhwa]]|isbn=978-81-8038-559-9|quote=Although the text talks about Indian state governments in general, it applies for the specific case of Maharashtra as well.}}</ref> Usually, the chief minister also serves as [[List of leaders of the house in the Maharashtra Legislative Assembly|leader of the house]] in the legislative assembly.<ref>{{cite web|url=https://apuat21.cgg.gov.in/web/legislative-assembly/leader-of-the-house|title=Leader of the House|work=[[Andhra Pradesh Legislative Assembly]]|access-date=1 June 2025}}</ref>
+
+The state of Maharashtra was formed from parts of [[Bombay State|Bombay]] and [[Hyderabad State]]s on 1 May 1960.<ref name="Bombay">{{cite web|url=https://indiacode.nic.in/bitstream/123456789/1535/1/196011.pdf|title=The Bombay Reorganisation Act, 1960|date=1960-04-25|website=India Code - Digital Repository of Legislation|archive-url=https://web.archive.org/web/20180524004247/https://indiacode.nic.in/bitstream/123456789/1535/1/196011.pdf|archive-date=24 May 2018|url-status=dead}}</ref> [[Yashwantrao Chavan]] of the [[Indian National Congress]], who was serving as the third chief minister of Bombay since 1956, became the first chief minister of the newly formed state. [[Marotrao Kannamwar]] succeeded him after the [[1962 Maharashtra Legislative Assembly election|1962 assembly elections]], and is the only chief minister to die while in office.<ref>{{cite web|url=http://indianexpress.com/article/india/before-jayalalithaa-aiadmk-leader-tamil-nadu-cm-15-chief-ministers-who-died-in-office-4414697/|title=Before Jayalalithaa, 16 chief ministers who died in office|date=7 December 2016|work=[[The Indian Express]]|access-date=22 May 2018}}</ref><ref>{{cite web|url=https://www.firstpost.com/politics/jayalalithaa-is-dead-here-are-other-chief-ministers-who-died-while-still-in-office-3143718.html|title=Jayalalithaa is dead: Here are other chief ministers who died while still in office|work=[[Firstpost]]|date=7 December 2016 |access-date=22 May 2018}}</ref> [[Vasantrao Naik]], whose term extended for more than 11 years from December 1963 to February 1975, has been the longest serving chief minister. With the exception of [[Devendra Fadnavis]] of the [[Bharatiya Janata Party]], and four people from [[Shiv Sena (1966–2022)|Shiv Sena]], all other chief ministers have been from the Congress and its [[Indian National Congress breakaway parties|breakaway parties]].<ref>{{cite web|url=https://www.telegraphindia.com/1110710/jsp/7days/story_14219143.jsp|archive-url=https://web.archive.org/web/20141129040803/http://www.telegraphindia.com/1110710/jsp/7days/story_14219143.jsp|url-status=dead|archive-date=29 November 2014|title=Down but not out|date=10 July 2011|work=[[The Telegraph (India)|The Telegraph]]}}</ref><ref name="Politics">{{cite report|url=https://www.unipune.ac.in/dept/mental_moral_and_social_science/politics_and_public_administration/ppa_webfiles/pdf/Link_Occ_Paper_Suhas_Palshikar_Coalition%20_CAS.pdf|title=Coalitions in Maharashtra Political fragmentation or Social Reconfiguration?|last1=Palshikar|first1=Suhas|last2=Birmal|first2=Nitin|last3=Ghotale|first3=Vivek|year=2010|publisher=Savitribai Phule University}}</ref><ref>{{cite web|url=https://www.indiatoday.in/magazine/cover-story/story/19780131-indira-gandhi-installed-as-president-of-break-away-faction-of-congress-party-818678-2015-04-21|title=Indira Gandhi installed as president of break-away faction of Congress Party|work=[[India Today]]|date=21 April 2015 |language=en|access-date=22 May 2018}}</ref> The [[President's rule]] has been imposed thrice in the state first from February to June 1980, second from September to October 2014, and lastly in November 2019.<ref>{{cite web|title=Use of President's Rule peaked on February 17, 1980: Some facts|url=https://www.indiatoday.in/education-today/gk-current-affairs/story/use-of-presidents-rule-309141-2016-02-17|access-date=1 March 2018|work=[[India Today]]|date=17 February 2016}}</ref><ref>{{cite news|title=President's rule: 'Unprecedented but logical'|url=https://www.thehindubusinessline.com/news/national/President’s-rule-‘Unprecedented-but-logical’/article20875429.ece|access-date=1 March 2018|work=[[Business Line]]}}</ref>
+
+Devendra Fadnavis is the current incumbent serving since 5 December 2024.<ref>{{cite news |title=Devendra Fadnavis takes oath as Maha CM, Shinde & Ajit his deputies |url=https://timesofindia.indiatimes.com/india/devendra-fadnavis-takes-oath-as-maha-cm-shinde-ajit-his-deputies/articleshow/116008177.cms |work=[[The Times of India]] |date=4 December 2024 |access-date=4 December 2024}}</ref>
+
+== Predecessors ==
+=== Prime ministers of Bombay (1937–47) ===
+The [[Bombay Presidency]], which existed during the [[British Raj]], was led by the prime minister of Bombay since the creation of the post in 1937.
+
+{| class="wikitable" align="center"
+!#{{efn|name=Term|A parenthetical number indicates that the incumbent has previously held office.}}
+!Portrait
+!Name
+! colspan="3" |Term of office
+!Assembly
+!Appointed
+by
+
+<small>(Governor)</small>
+! colspan="2" |Party
+|- align="center" style="height: 60px;"
+|1
+|[[File:Blank.svg|75x75px]]
+|[[Dhanjishah Cooper]]
+|1 April 1937
+|19 July 1937<ref name="RABP">{{cite book |url=https://archive.org/details/dli.granth.34595/page/160/mode/2up |title=Bombay 1937-1938: A Review of the Administration of the Bombay Presidency |date=1939 |publisher=Government Central Press, Bombay |location=[[Mumbai]] |pages=160–161}}</ref>
+|{{ayd|1937|03|1|1937|07|19}}
+| rowspan="2" |1st Provincial
+[[1937 Indian provincial elections|<small>(1937 Elections)</small>]]
+|[[Michael Knatchbull, 5th Baron Brabourne|The Lord Brabourne]]
+|[[Independent (politician)|Independent]]
+|style="background-color: {{party color|Independent}}" |
+|- align="center" style="height: 60px;"
+|2
+|[[File:BG Kher 1989 stamp of India (cropped).jpg|114x114px]]
+|[[B. G. Kher|Balasaheb Gangadhar Kher]]
+|19 July 1937<ref name="RABP" /><ref>{{cite web |title=Chief Ministers (1937 to 2019) |url=https://mls.org.in/pdf2020/Margadarshika%20Parishishta-%20Chief%20Minister%20list.pdf |access-date=15 May 2021 |website=[[Maharashtra Legislature]] |language=mr}}</ref>
+|2 November 1939<ref>{{Cite web |title=Forgotten fact: Most Mumbaiites are breaking the law when they grab a drink |date=17 May 2015 |url=https://scroll.in/article/727053/forgotten-fact-most-mumbaiites-are-breaking-the-law-when-they-grab-a-drink}}</ref>
+|{{ayd|1937|07|19|1939|11|2}}
+|[[Robert Duncan Bell]]
+|[[Indian National Congress]]
+|style="background-color: {{party color|Indian National Congress}}" |
+|- align="center"
+| -
+|[[File:Emblem_of_India.svg|120x120px]]
+|''Vacant''
+<small>(Governor's Rule)</small>
+|2 November
+1939
+|30 March 1946
+|{{ayd|1939|11|2|1946|3|30}}
+|''Dissolved''
+| -
+| colspan="2" |N/A
+|- align="center" style="height: 60px;"
+|(2)
+|[[File:BG Kher 1989 stamp of India (cropped).jpg|114x114px]]
+|[[B. G. Kher|Balasaheb Gangadhar Kher]]
+|30 March 1946
+|15 August 1947
+|{{age in years and days|30 March 1946|15 August 1947}}
+|2nd
+Provincial[[1946 Indian provincial elections|<small>(1946 Elections)</small>]]
+|[[John Colville, 1st Baron Clydesmuir|John Colville]]
+|[[Indian National Congress]]
+|style="background-color: {{party color|Indian National Congress}}" |
+|}
+
+=== Chief ministers of Bombay (1947–60) ===
+Following the [[Independence of India|Indian Independence]] in 1947, the province of Bombay was established from the erstwhile Bombay Presidency. The [[Bombay State]] was created in 1950 following the adoption of the [[Constitution of India]] and its territory underwent constant change in the following years. It comprised the Bombay province (roughly equating to the present-day Indian state of Maharashtra, excluding South Maharashtra and [[Vidarbha]]) and parts of the [[princely state]]s of the [[Baroda, Western India and Gujarat States Agency|Baroda, Western India and Gujarat]] (part of present-day [[Gujarat]]) and [[Deccan States Agency|Deccan states]] (parts of the present-day  Maharashtra and [[Karnataka]]).<ref>{{cite book|title=A critical study of the development of secondary education for girls in Gujarat its history and present day problems|last=Desai|first=S. H.|publisher=Maharaja Sayajirao University of Baroda|year=1972|pages=411–420|hdl=10603/57937}}</ref> During the [[States Reorganisation Act, 1956|reorganisation of Indian states]] in 1956, the Bombay state was enlarged by the addition of [[Saurashtra State|Saurashtra]] and [[Kutch State]]s, the Marathi-speaking districts of [[Nagpur Division]] of [[Madhya Pradesh]] and [[Marathwada]] region of [[Hyderabad State (1948–56)|Hyderabad State]], while the southernmost districts of the state were transferred to [[Mysore State]].<ref>{{cite web|url=https://indiacode.nic.in/bitstream/123456789/1680/1/195637.pdf|title=The States Reorganisation Act, 1956|date=31 August 1956|work=India Code|archive-url=https://web.archive.org/web/20180524004048/https://indiacode.nic.in/bitstream/123456789/1680/1/195637.pdf|archive-date=2018-05-24|url-status=dead}}</ref>
+
+{| class="wikitable"
+!#{{efn|name=Term}}
+!Portrait
+!Name
+!Constituency
+! colspan="3" |Term of office
+!Assembly
+!Appointed by
+<small>(Governor)</small>
+! colspan="2" |Party
+|- align="center" style="height: 60px;"
+|1
+|[[File:BG Kher 1989 stamp of India (cropped).jpg|114x114px]]
+|[[B. G. Kher|Balasaheb Gangadhar Kher]]
+|MLC
+|15 August 1947
+|21 April 1952
+|{{age in years and days|15 August 1947|21 April 1952}}
+|Provincial Assembly
+<small>([[1946 Indian provincial elections|1946 election]])</small>
+|[[John Colville, 1st Baron Clydesmuir|John Colville]]
+| rowspan="2" align="center" |[[Indian National Congress]]
+| rowspan="2" style="background-color: {{party color|Indian National Congress}}" |
+|- align="center" style="height: 60px;"
+|2
+|[[File:Morarji Desai During his visit to the United States of America .jpg|106x106px]]
+|[[Morarji Desai]]
+|Bulsar Chikhli
+|21 April 1952
+|31 October 1956
+|{{age in years and days|21 April 1952|31 October 1956}}
+|1st
+<small>([[1952 Bombay Legislative Assembly election|1952 elections]])</small>
+|[[Raja Maharaj Singh]]
+|- align="center"
+| rowspan="2" style="height: 60px;" |3
+| rowspan="2" |[[File:Yashwantrao Chavan.jpg|102x102px]]
+| rowspan="2" |[[Yashwantrao Chavan]]
+| rowspan="2" |[[Karad North Assembly constituency|Karad North]]
+|1 November 1956
+|5 April 1957
+| rowspan="2" |{{age in years and days|1 November 1956|30 April 1960}}
+|1st
+<small>([[1952 Bombay Legislative Assembly election|1952 elections]])</small>
+|[[Harekrushna Mahatab]]
+| rowspan="2" |[[Indian National Congress]]
+| rowspan="2" style="background-color: {{party color|Indian National Congress}}" |
+|- align="center"
+|5 April 1957
+|30 April 1960
+|2nd
+<small>([[1957 Bombay Legislative Assembly election|1957 elections]])</small>
+|[[Sri Prakasa]]
+|}
+
+== Chief ministers of Maharashtra (1960–present) ==
+The Bombay state was dissolved to form the present-day states of Maharashtra and Gujarat by the Bombay Reorganisation Act, 1960, which was enacted by the [[Parliament of India]] on 25 April 1960 and came into effect on 1 May 1960.<ref name="Bombay"/><ref>{{cite web |date=1 May 2019 |title=Explained: How Gujarat, Maharashtra came into being |url=https://indianexpress.com/article/explained/gujarat-maharashtra-foundation-day-5705120/ |access-date=1 June 2021 |work=[[The Indian Express]]}}</ref>
+
+{{Col-begin}}
+{{col-2}}
+;Key
+* No.: Incumbent number
+* {{note label|†|†|†}} Died in office
+* {{note label|§|§|§}} Returned to office after a previous non-consecutive term
+* {{note label|RES|RES|RES}} Resigned 
+* {{note label|NC|NC|NC}} Resigned following a [[no-confidence motion]]
+{{col-end}}
+*
+{| class="wikitable"
+|-
+! rowspan="2" |No
+! rowspan="2" |Portrait
+! rowspan="2" |Name
+! rowspan="2" |Constituency
+! colspan="3" |Term of office
+! rowspan="2" |Assembly
+! colspan="2" rowspan="2" |Party
+{{small|(Alliance)}}<ref name="Politics"/>
+|-
+!Took office
+!Left office
+!Duration
+|- align="center" style="height: 60px;"
+|1
+|[[File:Yashwantrao Chavan.jpg|102x102px]]
+|[[Yashwantrao Chavan]]
+|[[Karad North Assembly constituency|Karad North]]
+|1 May 1960
+|20 November 1962
+|{{age in years and days|1 May 1960|20 November 1962}}
+|1st
+<small>([[1957 Bombay Legislative Assembly election|1957 elections]])</small>
+| rowspan="8" |[[Indian National Congress]]
+| rowspan="8" style="background-color: {{party color|Indian National Congress}}" |
+|- align="center" style="height: 60px;"
+|2
+|
+|[[Marotrao Kannamwar]]
+|[[Saoli Assembly constituency|Saoli]]
+|20 November 1962
+|24 November 1963{{ref label|†|†|†}}
+|{{age in years and days|20 November 1962|24 November 1963}}
+| rowspan="3" |2nd
+<small>([[1962 Maharashtra Legislative Assembly election|1962 election]])</small>
+|- align="center" style="height: 60px;"
+| 3
+| 
+| [[P. K. Sawant]]
+| [[Chiplun Assembly constituency|Chiplun]]
+| 25 November 1963
+| 5 December 1963
+| {{age in years and days|25 November 1963|5 December 1963}}
+|- align="center"
+| rowspan="3" style="height: 60px;" |4
+| rowspan="3" |[[File:Vasantrao Naik portrait.jpg|100x100px]]
+| rowspan="3" |[[Vasantrao Naik]]
+| rowspan="3" |[[Pusad Assembly constituency|Pusad]]
+|5 December 1963
+|1 March 1967
+| rowspan="3" |{{age in years and days|5 December 1963|21 February 1975}}
+|- align="center"
+|1 March 1967
+|13 March 1972
+|3rd
+<small>([[1967 Maharashtra Legislative Assembly election|1967 election]])</small>
+|- align="center"
+|13 March 1972
+|21 February 1975
+| rowspan="3" |4th
+<small>([[1972 Maharashtra Legislative Assembly election|1972 election]])</small>
+|- align="center" style="height: 60px;"
+|5
+|[[File:Shankarrao Chavan 2007 stamp of India (cropped).jpg|97x97px]]
+|[[Shankarrao Chavan]]
+|[[Bhokar Assembly constituency|Bhokar]]
+|21 February 1975
+|17 May 1977
+|{{age in years and days|21 February 1975|17 May 1977}}
+|- align="center"
+| rowspan="2" style="height: 60px;" |6
+| rowspan="2" |[[File:Vasantdada Patil 2012 stamp of India (cropped).jpg|102x102px]]
+| rowspan="2" |[[Vasantdada Patil]]
+|[[Maharashtra Legislative Council|MLC]]
+|17 May 1977
+|5 March 1978
+| rowspan="2" |{{age in years and days|17 May 1977|18 July 1978}}
+|- align="center"
+|[[Sangli Assembly constituency|Sangli]]
+|5 March 1978
+|18 July 1978
+| rowspan="2" |5th
+<small>([[1978 Maharashtra Legislative Assembly election|1978 election]])</small>
+|[[Indian National Congress (U)]]
+| style="background-color: {{party color|Indian National Congress (U)}}" |
+|- align="center" style="height: 60px;"
+|7
+|[[File:The Union Minister for Agriculture and Food Processing Industries, Shri Sharad Pawar addressing at the launch of the Sahana Group’s New Marathi Channel “Jai Maharashtra”, in Mumbai on April 27, 2013 (cropped).jpg|96x96px]]
+|[[Sharad Pawar]]
+|[[Baramati Assembly constituency|Baramati]]
+|18 July 1978
+|17 February 1980
+|{{age in years and days|18 July 1978|17 February 1980}}
+|[[Indian Congress (Socialist)]]
+| style="background-color: {{party color|Indian Congress (Socialist)}}" |
+|- align="center" style="height: 60px;"
+|–
+|[[File:Emblem_of_India.svg|alt=State Emblem of India|120x120px]]
+|Vacant{{efn|name=PR|Under [[Article 356]] of the [[Constitution of India]], in the event that a [[State governments of India|state government]] is unable to function according to constitutional provisions, the [[Government of India|Central government]] can take direct control of the state machinery through the [[Governors of states of India|Governor]]. When [[President's rule]] is in force in a state, its council of ministers stands dissolved. The office of chief minister thus lies vacant. At times, the legislative assembly also stands dissolved.<ref>{{cite web|author=Amberish K. Diwanji|url=http://www.rediff.co.in/news/2005/mar/15spec1.htm|title=A dummy's guide to President's rule|work=[[Rediff.com]]|date=15 March 2005|access-date=3 March 2013}}</ref>}}
+([[President's rule]])
+|N/A
+|17 February 1980
+|8 June 1980
+|{{age in years and days|17 February 1980|8 June 1980}}
+|''Dissolved''
+| colspan="2" |N/A
+|- align="center" style="height: 60px;"
+|8
+|[[File:A. R. Antulay with Shivraj Patil (cropped).jpg|91x91px]]
+|[[A. R. Antulay]]
+|[[Shrivardhan Assembly constituency|Shrivardhan]]
+|9 June 1980
+|21 January 1982
+|{{age in years and days|9 June 1980|21 January 1982}}
+| rowspan="3" |6th
+<small>([[1980 Maharashtra Legislative Assembly election|1980 election]])</small>
+| rowspan="9" |[[Indian National Congress]]
+| rowspan="9" style="background-color: {{party color|Indian National Congress}}" |
+|- align="center" style="height: 60px;"
+|9
+|[[File:Babasaheb Bhosale.png|97x97px]]
+|[[Babasaheb Bhosale]]
+|[[Nehrunagar Assembly constituency|Nehrunagar]]
+|21 January 1982
+|2 February 1983
+|{{age in years and days|21 January 1982|2 February 1983}}
+|- align="center" style="height: 60px;"
+|(6)
+|[[File:Vasantdada Patil 2012 stamp of India (cropped).jpg|102x102px]]
+|[[Vasantdada Patil]]
+|[[Sangli (Vidhan Sabha constituency)|Sangli]]
+|2 February 1983
+|3 June 1985
+|{{age in years and days|2 February 1983|3 June 1985}}
+|- align="center" style="height: 60px;"
+|10
+| 
+|[[Shivajirao Patil Nilangekar|Shivajirao Patil]]
+|[[Nilanga Assembly constituency|Nilanga]]
+|3 June 1985
+|12 March 1986
+|{{age in years and days|3 June 1985|12 March 1986}}
+| rowspan="3" |7th
+<small>([[1985 Maharashtra Legislative Assembly election|1985 election]])</small>
+|- align="center" style="height: 60px;"
+|(5)
+|[[File:Shankarrao Chavan 2007 stamp of India (cropped).jpg|97x97px]]
+|[[Shankarrao Chavan]]
+|[[Maharashtra Legislative Council|MLC]]
+|12 March 1986
+|26 June 1988
+|{{age in years and days|12 March 1986|26 June 1988}}
+|- align="center" style="height: 60px;"
+| rowspan="2" |(7)
+| rowspan="2" |[[File:The Union Minister for Agriculture and Food Processing Industries, Shri Sharad Pawar addressing at the launch of the Sahana Group’s New Marathi Channel “Jai Maharashtra”, in Mumbai on April 27, 2013 (cropped).jpg|96x96px]]
+| rowspan="2" |[[Sharad Pawar]]
+| rowspan="2" |[[Baramati Assembly constituency|Baramati]]
+|26 June 1988
+|4 March 1990
+| rowspan="2" |{{age in years and days|26 June 1988|25 June 1991}}
+|- align="center"
+|4 March 1990
+|25 June 1991
+| rowspan="3" align="center" |8th
+<small>([[1990 Maharashtra Legislative Assembly election|1990 election]])</small>
+|- align="center" style="height: 60px;"
+|11
+|[[File:Sudhakarrao Naik Lok Sabha photo portrait 1998-03-18.jpg|84x84px]]
+|[[Sudhakarrao Naik]]
+|[[Pusad Assembly constituency|Pusad]]
+|25 June 1991
+|6 March 1993
+|{{age in years and days|25 June 1991|6 March 1993}}
+|- align="center" style="height: 60px;"
+|(7)
+|[[File:The Union Minister for Agriculture and Food Processing Industries, Shri Sharad Pawar addressing at the launch of the Sahana Group’s New Marathi Channel “Jai Maharashtra”, in Mumbai on April 27, 2013 (cropped).jpg|96x96px]]
+|[[Sharad Pawar]]
+|[[Maharashtra Legislative Council|MLC]]
+|6 March 1993{{ref label|§|§|§}}
+|14 March 1995
+|{{age in years and days|6 March 1993|14 March 1995}}
+|- align="center" style="height: 60px;"
+|12
+|[[File:Manohar Joshi cropped.jpg|92x92px]]
+|[[Manohar Joshi]]
+|[[Dadar Assembly constituency|Dadar]]
+|14 March 1995
+|1 February 1999
+|{{age in years and days|14 March 1995|1 February 1999}}
+| rowspan="2" |9th
+<small>([[1995 Maharashtra Legislative Assembly election|1995 election]])</small>
+| rowspan="2" |[[Shiv Sena (1966–2022)|Shiv Sena]]
+{{small|([[National Democratic Alliance|NDA]])}}
+| rowspan="2" style="background-color: {{party color|Shiv Sena}}" |
+|- align="center" style="height: 60px;"
+|13
+|[[File:Narayan Rane with PM Modi (cropped).jpg|90x90px]]
+|[[Narayan Rane]]
+|[[Malvan Assembly constituency|Malvan]]
+|1 February 1999
+|18 October 1999
+|{{age in years and days|1 February 1999|18 October 1999}}
+|- align="center" style="height: 60px;"
+|14
+|[[File:Vilasrao Deshmukh at Innovation Partnerships Event May 8, 2012.jpg|94x94px]]
+|[[Vilasrao Deshmukh]]
+|[[Latur Assembly constituency|Latur]]
+|18 October 1999
+|18 January 2003
+|{{age in years and days|18 October 1999|18 January 2003}}
+| rowspan="2" |10th
+<small>([[1999 Maharashtra Legislative Assembly election|1999 election]])</small>
+| rowspan="6" |[[Indian National Congress]]
+{{small|([[Democratic Front (India)|MA]])}}
+| rowspan="6" style="background-color: {{party color|Indian National Congress}}" |
+|- align="center" style="height: 60px;"
+|15
+|[[File:Sushilkumar Shinde.JPG|94x94px]]
+|[[Sushilkumar Shinde]]
+|[[Solapur South Assembly constituency|Solapur South]]
+|18 January 2003
+|1 November 2004
+|{{age in years and days|18 January 2003|1 November 2004}}
+|- align="center" style="height: 60px;"
+|(14)
+|[[File:Vilasrao Deshmukh at Innovation Partnerships Event May 8, 2012.jpg|94x94px]]
+|[[Vilasrao Deshmukh]]
+|[[Latur Assembly constituency|Latur]]
+|1 November 2004{{ref label|§|§|§}}
+|8 December 2008{{ref label|RES|RES|RES}}
+|{{age in years and days|1 November 2004|8 December 2008}}
+| rowspan="2" |11th
+<small>([[2004 Maharashtra Legislative Assembly election|2004 election]])</small>
+|- align="center" style="height: 60px;"
+| rowspan="2" |16
+| rowspan="2" |[[File:The Prime Minister, Dr. Manmohan Singh with the Chief Minister of Maharashtra, Shri Ashok Chavan and the Deputy Chief Minister of Maharashtra, Shri Chhagan Chandrakant Bhujbal, in New Delhi on December 12, 2008 (cropped) 1.jpg|103x103px]]
+| rowspan="2" |[[Ashok Chavan]]
+|[[Mudkhed Assembly constituency|Mudkhed]]
+|8 December 2008
+|7 November 2009 
+| rowspan="2" |{{age in years and days|8 December 2008|11 November 2010}}
+|- align="center" style="height: 60px;"
+|[[Bhokar Assembly constituency|Bhokar]]
+|7 November 2009
+|11 November 2010{{ref label|RES|RES|RES}}
+| rowspan="2" |12th
+<small>([[2009 Maharashtra Legislative Assembly election|2009 election]])</small>
+|- align="center" style="height: 60px;"
+|17
+|[[File:Prithviraj Chavan - India Economic Summit 2011.jpg|99x99px]]
+|[[Prithviraj Chavan]]
+|[[Maharashtra Legislative Council|MLC]]
+|11 November 2010
+|28 September 2014{{ref label|RES|RES|RES}}
+|{{age in years and days|11 November 2010|28 September 2014}}
+|- align="center" style="height: 60px;"
+|–
+|[[File:Emblem_of_India.svg|alt=State Emblem of India|120x120px]]
+|Vacant{{efn|name=PR}}
+([[President's rule]])
+|N/A
+|28 September 2014
+|30 October 2014
+|{{age in years and days|28 September 2014|30 October 2014}}
+|''Dissolved''
+| colspan="2" |N/A
+|- align="center" style="height: 60px;"
+|18
+|[[File:Shri Devendra Gangadharrao Fadnavis.jpg|101x101px]]
+|[[Devendra Fadnavis]]
+|[[Nagpur South West Assembly constituency|Nagpur South West]]
+|31 October 2014
+|12 November 2019
+|{{age in years and days|31 October 2014|12 November 2019}}
+|[[13th Maharashtra Assembly|13th]]
+<small>([[2014 Maharashtra Legislative Assembly election|2014 election]])</small>
+|[[Bharatiya Janata Party]]
+{{small|([[Maha Yuti|MY]])}}
+| style="background-color: {{party color|Bharatiya Janata Party}}" |
+|- align="center" style="height: 60px;"
+| -
+|[[File:Emblem_of_India.svg|alt=State Emblem of India|120x120px]]
+|Vacant{{efn|name=PR}}
+([[President's rule]])
+|
+|12 November 2019
+|23 November 2019
+|{{age in years and days|12 November 2019|23 November 2019}}
+| rowspan="4" |[[14th Maharashtra Assembly|14th]]
+<small>([[2019 Maharashtra Legislative Assembly election|2019 election]])</small>
+| colspan="2" |N/A
+|- align="center" style="height: 60px;"
+|(18)
+|[[File:Shri Devendra Gangadharrao Fadnavis.jpg|101x101px]]
+|[[Devendra Fadnavis]]
+|[[Nagpur South West Assembly constituency|Nagpur South West]]
+|23 November 2019
+|28 November 2019{{ref label|RES|RES|RES}}
+|{{age in years and days|23 November 2019|28 November 2019}}{{efn|Fadnavis sworn in as the chief minister on 23 November 2019 at 8:00 am and resigned on 26 November 2019 at 4:00 pm making him the chief minister with the shortest tenure across Indian states.<ref>{{cite web |title=Why Was Devendra Fadnavis Maharashtra CM For Just 80 Hours? BJP MP Answers |url=https://www.huffingtonpost.in/entry/why-was-devendra-fadnavis-maharashtra-cm-for-just-80-hours_in_5de4a683e4b0d50f32a4955f |access-date=20 December 2019 |work=Huffington Post |date=2 December 2019}}</ref><ref>{{cite news |title=After 80 hours as Maharashtra CM, Fadnavis submits resignation to governor |url=https://www.livemint.com/politics/news/after-80-hours-as-maharashtra-cm-fadnavis-submits-resignation-to-governor-11574771014091.html |access-date=20 December 2019 |work=[[Mint (newspaper)|Live Mint]] |date=26 November 2019}}</ref><ref>{{cite news |title=Only 80 hrs: Devendra Fadnavis becomes Maharashtra CM with shortest tenure ever |url=https://www.indiatoday.in/india/story/devendra-fadnavis-becomes-maharashtra-cm-with-shortest-tenure-1622775-2019-11-26 |access-date=20 December 2019 |work=[[India Today]]|date=26 November 2019}}</ref> [[P. K. Sawant]] from Congress, who had served from 25 November 1963 to 4 December 1963, had previously held the office of the chief minister of Maharashtra for the fewest days.<ref>{{cite web|title=Maharashtra: Only 80 hours – Fadnavis now CM for shortest tenure in state history |url=https://indianexpress.com/article/india/only-80-hours-fadnavis-now-cm-for-shortest-tenure-in-state-history-6138705/ |access-date=20 December 2019 |work=The Indian Express |date=27 November 2019}}</ref>}}
+|[[Bharatiya Janata Party]]
+{{small|([[Bharatiya Janata Party|BJP]]-[[Nationalist Congress Party|NCP]])}}
+| style="background-color: {{party color|Bharatiya Janata Party}}" |
+|- align="center" style="height: 60px;"
+|19
+|[[File:The Chief Minister of Maharashtra, Shri Uddhav Thackeray calling on the Prime Minister, Shri Narendra Modi, in New Delhi on February 21, 2020 (Uddhav Thackeray) (cropped).jpg|109x109px]]
+|[[Uddhav Thackeray]]
+|[[Maharashtra Legislative Council|MLC]]
+|28 November 2019
+|30 June 2022{{ref label|RES|RES|RES}}
+|{{age in years and days|28 November 2019|30 June 2022}}
+|[[Shiv Sena (1966-2022)|Shiv Sena]]
+{{small|([[Maha Vikas Aghadi|MVA]])}}
+| style="background-color:{{party color|Shiv Sena|rowspan=2}}" |
+|- align="center" style="height: 60px;"
+|20
+|[[File:Shri Eknath Sambhaji Shinde.jpg|92x92px]]
+|[[Eknath Shinde]]
+|[[Kopri-Pachpakhadi Assembly constituency|Kopri-Pachpakhadi]]
+|30 June 2022
+|5 December 2024
+|{{age in years and days|30 June 2022|5 December 2024}}
+|[[Shiv Sena (2022-present)|Shiv Sena]]
+{{small|([[Maha Yuti|MY]])}}
+| style="background-color:{{party color|Shiv Sena (2022–present)|rowspan=2}}" |
+|- align="center" style="height: 60px;"
+|(18)
+|[[File:Shri Devendra Gangadharrao Fadnavis.jpg|101x101px]]
+|[[Devendra Fadnavis]]
+|[[Nagpur South West Assembly constituency|Nagpur South West]]
+|5 December 2024
+|''Incumbent''
+|{{Age in years and days|5 December 2024}}
+|[[15th Maharashtra Legislative Assembly|15th]]
+<small>([[2024 Maharashtra Legislative Assembly election|2024 election]])</small>
+|[[Bharatiya Janata Party]]
+{{small|([[Maha Yuti|MY]])}}
+| style="background-color: {{party color|Bharatiya Janata Party}}" |
+|}
+
+==Statistics==
+{{Pie chart|
+| caption = Time of office by party (as of 21 August 2026)
+| label1 = [[Indian National Congress]]
+| color1 = {{party color|Indian National Congress}}
+| value1 = 71.71
+| label2 = [[Shiv Sena (1966–2022)|Shiv Sena]]
+| color2 = {{party color|Shiv Sena}}
+| value2 = 14.51
+| label3 = [[Bharatiya Janata Party]]
+| color3 = {{party color|Bharatiya Janata Party}}
+| value3 = 10.19
+| label4 = [[Indian Congress (Socialist)]]
+| color4 = {{party color|Indian Congress (Socialist)}}
+| value4 = 2.39
+| label5 = [[Indian National Congress (U)]]
+| color5 = {{party color|Indian National Congress (U)}}
+| value5 = 0.56
+| color6 = Gray
+| value6 = 0.65
+| label6 = [[President's Rule]]
+
+}}
+{| class="wikitable sortable" style="text-align:center"
+! data-sort-type=number rowspan = "2" |#
+! rowspan="2" |Chief Minister
+! rowspan="2" colspan=2 |Party
+! colspan="2" |Length of term
+|-
+! Longest tenure
+! Total tenure
+|-
+| data-sort-value="1" | 1
+| [[Vasantrao Naik]]
+| {{Party name with color|Indian National Congress}}
+| {{age in years and days|5 December 1963|21 February 1975}}
+| {{age in years and days|5 December 1963|21 February 1975}}
+|-
+| data-sort-value="2" | 2
+| [[Vilasrao Deshmukh]]
+| {{Party name with color|Indian National Congress}}
+| {{age in years and days|1 November 2004|8 December 2008}}
+| 7 years, 129 days
+|-
+| data-sort-value="3" | 3
+| '''[[Devendra Fadnavis]]'''
+| {{Party name with color|Bharatiya Janata Party}}
+| '''{{age in years and days|31 October 2014|12 November 2019}}'''
+| '''{{Age in years and days|18 November 2019}}'''
+|-
+| data-sort-value="4" | 4
+| [[Sharad Pawar]]
+| {{Party name with color|Indian National Congress}}/[[Indian Congress (Socialist)|IC(S)]]
+| {{age in years and days|26 June 1988|25 June 1991}}
+| 6 years, 221 days
+|-
+| data-sort-value="5" | 5
+| [[Shankarrao Chavan]]
+| {{Party name with color|Indian National Congress}}
+| {{age in years and days|12 March 1986|26 June 1988}}
+| 4 years, 191 days
+|-
+| data-sort-value="6" | 6
+| [[Manohar Joshi]]
+| {{Party name with color|Shiv Sena}}
+| {{age in years and days|14 March 1995|1 February 1999}}
+| {{age in years and days|14 March 1995|1 February 1999}}
+|-
+| data-sort-value="7" | 7
+| [[Prithviraj Chavan]]
+| {{Party name with color|Indian National Congress}}
+| {{age in years and days|11 November 2010|28 September 2014}}
+| {{age in years and days|11 November 2010|28 September 2014}}
+|-
+| data-sort-value="8" | 8
+| [[Vasantdada Patil]]
+| {{Party name with color|Indian National Congress (U)}}/[[Indian National Congress|INC]]
+| {{age in years and days|2 February 1983|3 June 1985}}
+| 3 years, 183 days
+|-
+| data-sort-value="9" | 9
+| [[Uddhav Thackeray]]
+| {{Party name with color|Shiv Sena}}
+| {{age in years and days|28 November 2019|30 June 2022}}
+| {{age in years and days|28 November 2019|30 June 2022}}
+|-
+| data-sort-value="10" | 10
+| [[Yashwantrao Chavan]]
+| {{Party name with color|Indian National Congress}}
+| {{age in years and days|1 May 1960|20 November 1962}}
+| {{age in years and days|1 May 1960|20 November 1962}}
+|-
+| data-sort-value="11" | 11
+| [[Eknath Shinde]]
+| {{Party name with color|Shiv Sena}}
+| {{age in years and days|30 June 2022|5 December 2024}}
+| {{age in years and days|30 June 2022|5 December 2024}}
+|-
+| data-sort-value="12" | 12
+| [[Ashok Chavan]]
+| {{Party name with color|Indian National Congress}}
+| {{age in years and days|8 December 2008|11 November 2010}}
+| {{age in years and days|8 December 2008|11 November 2010}}
+|-
+| data-sort-value="13" | 13
+| [[Sushilkumar Shinde]]
+| {{Party name with color|Indian National Congress}}
+| {{age in years and days|18 January 2003|1 November 2004}}
+| {{age in years and days|18 January 2003|1 November 2004}}
+|-
+| data-sort-value="14" | 14
+| [[Sudhakarrao Naik]]
+| {{Party name with color|Indian National Congress}}
+| {{age in years and days|25 June 1991|6 March 1993}}
+| {{age in years and days|25 June 1991|6 March 1993}}
+|-
+| data-sort-value="15" | 15
+| [[A. R. Antulay]]
+| {{Party name with color|Indian National Congress}}
+| {{age in years and days|9 June 1980|21 January 1982}}
+| {{age in years and days|9 June 1980|21 January 1982}}
+|-
+| data-sort-value="16" | 16
+| [[Babasaheb Bhosale]]
+| {{Party name with color|Indian National Congress}}
+| {{age in years and days|21 January 1982|2 February 1983}}
+| {{age in years and days|21 January 1982|2 February 1983}}
+|-
+| data-sort-value="17" | 17
+| [[Marotrao Kannamwar]]
+| {{Party name with color|Indian National Congress}}
+| {{age in years and days|20 November 1962|24 November 1963}}
+| {{age in years and days|20 November 1962|24 November 1963}}
+|-
+| data-sort-value="18" | 18
+| [[Shivajirao Patil Nilangekar|Shivajirao Patil]]
+| {{Party name with color|Indian National Congress}}
+| {{age in years and days|3 June 1985|12 March 1986}}
+| {{age in years and days|3 June 1985|12 March 1986}}
+|-
+| data-sort-value="19" | 19
+| [[Narayan Rane]]
+| {{Party name with color|Shiv Sena}}
+| {{age in years and days|1 February 1999|18 October 1999}}
+| {{age in years and days|1 February 1999|18 October 1999}}
+|-
+| data-sort-value="20" | 20
+| [[P. K. Sawant]]
+| {{Party name with color|Indian National Congress}}
+| {{age in years and days|25 November 1963|5 December 1963}}
+| {{age in years and days|25 November 1963|5 December 1963}}
+|-
+|}
+
+==Timeline==
+{{#tag:timeline
+|ImageSize = width:1100 height:auto barincrement:20
+PlotArea  = top:10 bottom:50 right:300 left:15
+AlignBars = late
+
+Colors    =
+
+  id:inc    value:rgb(0,0.748,1) legend: INC
+  id:urs    value:rgb(1,0,0) legend: INC(U)
+  id:soc    value:rgb(0,0,0) legend: INC(S)
+  id:shs    value:rgb(0.949,0.435,0.129) legend: SS
+  id:bjp    value:rgb(1,0.6,0.2) legend: BJP
+  id:gray1  value:gray(0.8)
+  id:gray2  value:gray(0.9)
+
+Define $today = {{#time:d/m/Y}}
+
+DateFormat = dd/mm/yyyy
+Period     = from:01/01/1960 till:$today
+TimeAxis   = orientation:horizontal
+ScaleMinor = gridcolor:gray2 unit:year increment:1 start:1960
+ScaleMajor = gridcolor:gray1 unit:year increment:5 start:1960
+
+Legend     = columns:4 left:150 top:24 columnwidth:150
+
+TextData =
+  pos:(20,27) textcolor:black fontsize:M
+  text: Political Party
+
+BarData =
+  bar:YChavan
+  bar:Kannamwar
+  bar:Sawant
+  bar:VNaik
+  bar:SChavan
+  bar:Patil
+  bar:Pawar
+  bar:Antulay
+  bar:Bhosale
+  bar:Nilangekar
+  bar:SNaik
+  bar:Joshi
+  bar:Rane
+  bar:Deshmukh
+  bar:Shinde
+  bar:AChavan
+  bar:PChavan
+  bar:Fadnavis
+  bar:Thackeray
+  bar:EShinde
+
+PlotData =
+  width:5 align:Left fontsize:S shift:(5,-4) anchor:till
+
+  bar:YChavan
+ from: 01/05/1960 till: 20/11/1962 color:inc text:"[[Yashwantrao Chavan]]" fontsize:10
+  bar:Kannamwar
+ from: 20/11/1962 till: 24/11/1963 color:inc text:"[[Marotrao Kannamwar]]" fontsize:10
+  bar:Sawant
+ from: 25/11/1963 till: 05/12/1963 color:inc text:"[[P. K. Sawant]]" fontsize:10
+  bar:VNaik
+ from: 05/12/1963 till: 21/02/1975 color:inc text:"[[Vasantrao Naik]]" fontsize:10
+  bar:SChavan
+ from: 21/02/1975 till: 17/05/1977 color:inc
+ from: 12/03/1986 till: 26/06/1988 color:inc text:"[[Shankarrao Chavan]]" fontsize:10
+  bar:Patil
+ from: 17/05/1977 till: 05/03/1978 color:inc
+ from: 05/03/1978 till: 18/07/1978 color:urs
+ from: 02/02/1983 till: 03/06/1985 color:inc text:"[[Vasantdada Patil]]" fontsize:10
+  bar:Pawar
+ from: 18/07/1978 till: 17/02/1980 color:soc
+ from: 26/06/1988 till: 25/06/1991 color:inc
+ from: 06/03/1993 till: 14/03/1995 color:inc text:"[[Sharad Pawar]]" fontsize:10
+  bar:Antulay
+ from: 09/06/1980 till: 21/01/1982 color:inc text:"[[A R Antulay]]" fontsize:10
+  bar:Bhosale
+ from: 21/01/1982 till: 01/02/1983 color:inc text:"[[Babasaheb Bhosale]]" fontsize:10
+  bar:Nilangekar
+ from: 03/06/1985 till: 12/03/1986 color:inc text:"[[Shivajirao Patil Nilangekar]]" fontsize:10
+  bar:SNaik
+ from: 25/06/1991 till: 06/03/1993 color:inc text:"[[Sudhakarrao Naik]]" fontsize:10
+  bar:Joshi
+ from: 14/03/1995 till: 01/02/1999 color:shs text:"[[Manohar Joshi]]" fontsize:10
+  bar:Rane
+ from: 01/02/1999 till: 18/10/1999 color:shs text:"[[Narayan Rane]]" fontsize:10
+  bar:Deshmukh
+ from: 18/10/1999 till: 18/01/2003 color:inc
+ from: 01/11/2004 till: 08/12/2008 color:inc text:"[[Vilasrao Deshmukh]]" fontsize:10
+  bar:Shinde
+ from: 18/01/2003 till: 01/11/2004 color:inc text:"[[Sushilkumar Shinde]]" fontsize:10
+  bar:AChavan
+ from: 08/12/2008 till: 11/11/2010 color:inc text:"[[Ashok Chavan]]" fontsize:10
+  bar:PChavan
+ from: 11/11/2010 till: 28/09/2014 color:inc text:"[[Prithviraj Chavan]]" fontsize:10
+  bar:Fadnavis
+ from: 31/10/2014 till: 12/11/2019 color:bjp
+ from: 23/11/2019 till: 28/11/2019 color:bjp
+ from: 05/12/2024 till: $today color:bjp text:"[[Devendra Fadnavis]]" fontsize:10
+  bar:Thackeray
+ from: 28/11/2019 till: 30/06/2022 color:shs text:"[[Uddhav Thackeray]]" fontsize:10
+  bar:EShinde
+ from: 30/06/2022 till: 05/12/2024 color:shs text:"[[Eknath Shinde]]" fontsize:10
+
+}}
+
+==See also==
+* [[List of chairmen of the Maharashtra Legislative Council]]
+* [[List of leaders of the house in the Maharashtra Legislative Council]]
+* [[List of leaders of the opposition in the Maharashtra Legislative Council]]
+* [[List of speakers of the Maharashtra Legislative Assembly]]
+* [[List of deputy speakers of the Maharashtra Legislative Assembly]]
+* [[List of leaders of the opposition in the Maharashtra Legislative Assembly]]
+
+==Notes==
+{{notelist}}
+
+==References==
+{{reflist}}
+
+{{Commons category|Chief ministers of Maharashtra}}
+{{Chief Ministers of Maharashtra}}
+{{Current Indian chief ministers}}
+{{Maharashtra}}
+
+[[Category:Government of Maharashtra]]
+[[Category:Lists of chief ministers of Indian states|Maharashtra]]
+[[Category:Chief ministers of Maharashtra|*]]
+[[Category:Lists of people from Maharashtra|Chief Ministers]]

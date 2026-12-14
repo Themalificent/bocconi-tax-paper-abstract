@@ -1,0 +1,334 @@
+{{short description|Leader of the executive branch of Government of Sikkim}}
+{{Use dmy dates|date=August 2019}}
+{{Use Indian English|date=August 2019}}
+{{Infobox official post
+| post = Chief Minister
+| body = Sikkim
+| native_name = '''सिक्किम के मुख्यमंत्री'''
+| insignia = Seal of Sikkim.svg
+| insignia_size = 125px
+| insignia_caption = [[Emblem of Sikkim]]
+| flag = Flag of India (Websafe).svg
+| flag_size = 100px
+| flag_border = yes
+| flag_caption = [[Flag of India]]
+| image = Prem Singh Tamang, Chief Minister of Sikkim.jpg
+| image_size = 200px
+| incumbent = [[Prem Singh Tamang]]
+| incumbent_since = 27 May 2019
+| department = {{ubl|[[Chief Minister (India)|Chief Minister]]|[[Government of Sikkim]]}}
+| style = [[The Honourable]] {{small|(formal)}}<br />[[Mister|Mr. Chief Minister]] {{small|(informal)}}
+| type = [[Head of government]]
+| status = Leader of the Executive
+| abbreviation = CMoSikkim
+| member_of = *[[Sikkim Legislative Assembly|Legislative Assembly]]
+*[[Second Tamang ministry|State Cabinet]]
+| reports_to = [[Governor of Sikkim]]<br />[[Sikkim Legislative Assembly]]
+| residence = [[Gangtok]]
+| seat = State Secretariat, [[Gangtok]]
+| nominator = MLAs of the majority party or alliance
+| appointer = [[Governor of Sikkim]]
+| appointer_qualified = by [[Political convention|convention]] based on appointees ability to command [[confidence]] in the Legislative Assembly
+| term_length = At the confidence of the assembly
+| term_length_qualified = Chief minister's term is for five years and is subject to no [[term limit]]s.<ref name="term1">[[Durga Das Basu]]. ''Introduction to the Constitution of India''. 1960. 20th Edition, 2011 Reprint. pp. 241, 245. LexisNexis Butterworths Wadhwa Nagpur. {{ISBN|978-81-8038-559-9}}. Note: although the text talks about Indian state governments in general, it applies to the specific case of Sikkim as well.</ref>
+| constituting_instrument = 
+| precursor = 
+| formation = {{Start date and age|1974|05|16|df=y|p=y|br=y}}
+| first = [[Kazi Lhendup Dorjee]]
+| last = 
+| abolished = 
+| superseded_by = 
+| succession = 
+| unofficial_names = 
+| deputy = [[List of deputy chief ministers of Sikkim|Deputy Chief Minister of Sikkim]]
+| salary = ₹187,000/month
+| website = <!-- {{url|https://www.sikkim.gov.in/mygovernment/whos-who/hcm-profile}}-->
+| footnotes =
+}}
+
+The '''chief minister of Sikkim''' is the head of the executive branch of the [[Government of Sikkim]], the subnational authority of the [[India]]n state of [[Sikkim]]. As per the [[Constitution of India]], the [[Governor of Sikkim|governor]] is the state's ''de jure'' head, but ''de facto'' executive authority rests with the [[Chief minister (India)|chief minister]]. The chief minister has formal presidency over the Council of Ministers and governs with the [[Confidence and supply|confidence]] of a majority in the elected [[Sikkim Legislative Assembly]]. 
+
+Following elections to the [[Sikkim Legislative Assembly]], the governor usually invites the party (or coalition) with a majority of seats to form the government. As such, the chief minister typically sits as a [[Member of the Legislative Assembly]] (MLA) and leads the largest party or a coalition of parties. The governor appoints the chief minister, whose [[Cabinet (government)|council of ministers]] are [[Cabinet collective responsibility|collectively responsible]] to the assembly. Given that he has the confidence of the assembly, the chief minister's term is for five years and is subject to no [[term limit]]s.<ref name="term1" /> The chief minister also serves as Leader of the House in the Legislative Assembly.<ref>{{Cite web | title=Leader of the House - Legislative Assembly - Liferay | url=https://apuat21.cgg.gov.in/web/legislative-assembly/leader-of-the-house | archive-url=https://web.archive.org/web/20260103100906/https://apuat21.cgg.gov.in/web/legislative-assembly/leader-of-the-house | access-date=2026-10-03 | archive-date=2026-01-03}}</ref> 
+
+Since 1974, Sikkim has had five chief ministers. The first was [[Kazi Lhendup Dorjee]] of the [[Indian National Congress]]. [[Pawan Kumar Chamling]] of the [[Sikkim Democratic Front]] was the longest serving chief minister of Sikkim from 1994 to 2019. He occupied the office longer than all his predecessors put together and currently holds the record for longest serving CM in India. The 24 year old rule of [[Pawan Kumar Chamling]] ended in the 2019 Vidhan Sabha elections where [[Sikkim Krantikari Morcha]] emerged victorious. [[Prem Singh Tamang]] became chief minister on 27 May 2019.
+
+== Oath as the state  chief minister ==
+The chief minister serves five years in the office. The following is the oath of the  chief minister of state:
+{{Blockquote|text= I, <Name of  Chief Minister>, do swear in the name of God/solemnly affirm that I will bear true faith and allegiance to the Constitution of India as by law established, that I will uphold the sovereignty and integrity of India, that I will faithfully and conscientiously discharge my duties as a Minister for the State of () and that I will do right to all manner of people in accordance with the Constitution and the law without fear or favour, affection or ill-will.|sign=|source=}}Oath of Secrecy
+"I, [Name], do swear in the name of God / solemnly affirm that I will not directly or indirectly communicate or reveal to any person or persons any matter which shall be brought under my consideration or shall become known to me as a Minister for the State of [Name of State] except as may be required for the due discharge of my duties as such Minister.A. Oath of Office (Karyalay ko Sapath)
+"Ma, [CM ko Naam], Ishwarka naam ma sapath khanchhu (or: dharma purwak pratigya garchhu) ki ma biddhi dwara sthapit Bharatko Sambidhan prati sacho shraddha ra nishtha rakhnechhu, ki ma Bharatko prabhusatta ra akhandatalaai akshunna rakhnechhu, ki ma [State ko Naam] rajyako mantri ko rupma aafno kartabyaharuko nishthapurwak ra bibechanasankalp dhangale nirbahan garnechhu ra ma bhaya ba pakshapat, anurag ba dwesh bina, sabai prakarka manisaharuko nimti Sambidhan ra kaanoon anusar nayaay garnechhu."
+B. Oath of Secrecy (Gopanityata ko Sapath)
+"Ma, [CM ko Naam], Ishwarka naam ma sapath khanchhu (or: dharma purwak pratigya garchhu) ki jo bishay [State ko Naam] rajyako mantri ko rupma mero bichardhin lyaeenechha ba malaai gyaat hunechha, tyaslaai ma kunai pani byakti ba byaktiharulaai, tyo mantri ko rupma aafno kartabyaharuko uchit nirbahan ko lagi aabsyak bhaeebahorba bahek, apratyakshya ba pratyakshya rupma sanchar ba prakat garnechhainu."
+
+==Chief Ministers Of Sikkim (1975-present) ==
+{| class="wikitable" style="text-align:center"
+! rowspan=2| No
+! rowspan=2| Portrait
+! rowspan=2| Name
+! rowspan=2| [[List of constituencies of the Sikkim Legislative Assembly|Constituency]]
+! colspan=3| Term of office
+! rowspan="2" |Elections
+! colspan="2" rowspan="2" | Party
+|-
+! Took office
+! Left office
+! Time in office
+|-
+|- align=center style="height: 60px;"
+| rowspan="2" |1
+| rowspan="2" |[[File:Kazi Lhendup Dorjee .jpg|100x100px]]
+| rowspan="2" |[[Kazi Lhendup Dorjee]]
+| rowspan="2" |[[Tashiding]]
+| rowspan="2" |16 May 1975
+| rowspan="2" |17 August 1979
+| rowspan="2" |{{Ayd|16 may 1975|17 august 1979}}
+| rowspan="2" | [[1974 Sikkimese general election|1974]] 
+<small>(Sikkim National Elections)</small>
+|[[Sikkim National Congress]]
+| style="background-color: {{party color|Sikkim National Congress}}" |
+|- align="center" style="height: 60px;"
+| [[Indian National Congress]]
+ | style="background-color: {{party color|Indian National Congress}}" |
+|- align=center style="height: 60px;"
+| –
+|[[File:Emblem of India.svg|frameless|100x100px]]
+| ''Vacant''{{efn|name=PR|When [[President's rule]] is in force in a state, its council of ministers stands dissolved. The office of chief minister thus lies vacant. At times, the legislative assembly also stands dissolved.<ref>Amberish K. Diwanji. "[http://www.rediff.co.in/news/2005/mar/15spec1.htm A dummy's guide to President's rule]". Rediff.com. 15 March 2005. Retrieved on 3 March 2013.</ref>}}<br />([[President's rule]])
+ | N/A
+ | 18 August 1979
+ | 17 October 1979
+|{{Ayd|18 august 1979|17 october 1979}}
+| -
+| ''N/A''
+|
+|- align=center style="height: 60px;"
+| 2
+|
+| [[Nar Bahadur Bhandari]]
+ | [[Soreong Assembly constituency|Soreong]]
+ | 18 October 1979
+ | 11 May 1984
+|{{Ayd|18 october 1979|11 may 1984}}
+| rowspan="2" | [[1979 Sikkim Legislative Assembly election|1979]] 
+<small>(1st)</small>
+| [[Sikkim Janata Parishad]]
+ | style="background-color: green" |
+|- align=center style="height: 60px;"
+| 3
+|
+| [[B. B. Gurung|Bhim Bahadur Gurung]]
+ | [[Jorthang–Nayabazar Assembly constituency|Jorthang-Nayabazar]]
+ | 11 May 1984
+ | 25 May 1984
+|{{Ayd|11 may 1984|25 may 1984}}
+| [[Indian National Congress]]
+ | style="background-color: {{party color|Indian National Congress}}" |
+|- align=center style="height: 60px;"
+| –
+|[[File:Emblem of India.svg|frameless|100x100px]]
+| ''Vacant''{{efn|name=PR}}<br />([[President's rule]])
+ | N/A
+ | 25 May 1984
+ | 8 March 1985
+|{{Ayd|25 may 1984|8 march 1985}}
+| -
+| ''N/A''
+|
+|- align=center style="height: 60px;"
+| rowspan=2|(2)
+| rowspan="2" |
+| rowspan=2|[[Nar Bahadur Bhandari]]
+ | rowspan=2|[[Soreong Assembly constituency|Soreong]]
+ | 8 March 1985
+ | 25 November 1989
+| rowspan="2" |{{Ayd|8 march 1985|17 may 1994}}
+|[[1985 Sikkim Legislative Assembly election|1985]] 
+<small>(2nd)</small>
+| rowspan="3" |[[Sikkim Sangram Parishad]]
+ |rowspan=3 style="background-color: {{party color|Sikkim Sangram Parishad}}" |
+|- align=center style="height: 60px;"
+ |26 November 1989
+ |17 May 1994
+| rowspan="2" |[[1989 Sikkim Legislative Assembly election|1989]] 
+<small>(3rd)</small>
+|- |- align=center style="height: 60px;" 
+| 4
+|
+| [[Sanchaman Limboo]]
+ |
+ | 18 May 1994
+ | 12 December 1994
+|{{Ayd|18 may 1994|12 december 1994}}
+|- align=center style="height: 60px;"
+| rowspan=5|5
+| rowspan="5" |[[File:PawanKumarChamling.jpg|100x100px]]
+| rowspan=5|[[Pawan Kumar Chamling]]
+| rowspan=3|[[Damthang Assembly constituency|Damthang]]
+ | 13 December 1994
+ | 10 October 1999
+| rowspan="5" |{{Ayd|13 december 1994|27 may 2019}}
+|[[1994 Sikkim Legislative Assembly election|1994]] 
+<small>(4th)</small>
+| rowspan="5" |[[Sikkim Democratic Front]]
+ |rowspan=5 style="background-color: {{party color|Sikkim Democratic Front}}" |
+|- align=center style="height: 60px;" 
+|11 October 1999
+|21 May 2004
+|[[1999 Sikkim Legislative Assembly election|1999]] 
+<small>(5th)</small>
+|- align=center style="height: 60px;" 
+|21 May 2004
+|20 May 2009
+|[[2004 Sikkim Legislative Assembly election|2004]] 
+<small>(6th)</small>
+|- align=center style="height: 60px;" 
+|[[Poklok-Kamrang (Vidhan Sabha constituency)|Poklok-Kamrang]]
+|20 May 2009
+|21 May 2014
+| [[2009 Sikkim Legislative Assembly election|2009]] 
+<small>(7th)</small>
+|- align=center style="height: 60px;"
+|[[Namchi-Singhithang (Vidhan Sabha constituency)|Namchi-Singhithang]] 
+|21 May 2014
+|27 May 2019
+|[[2014 Sikkim Legislative Assembly election|2014]]
+<small>(8th)</small>
+|- align=center style="height: 60px;" 
+| rowspan=2| 6
+| rowspan="2" |[[File:Prem Singh Tamang, Chief Minister of Sikkim.jpg|100x100px]]
+| rowspan=2|[[Prem Singh Tamang]]
+| [[Poklok-Kamrang (Vidhan Sabha constituency)|Poklok-Kamrang]]
+| 27 May 2019
+| 10 June 2024
+| rowspan=2|{{Ayd|27 may 2019|}}
+|[[2019 Sikkim Legislative Assembly election|2019]] 
+<small>(9th)</small>
+| rowspan=2| [[Sikkim Krantikari Morcha]]
+| rowspan=2 style="background-color: {{party color|Sikkim Krantikari Morcha}}" |
+|- align=center style="height: 60px;"
+| [[Rhenock Assembly constituency|Rhenock]]
+| 10 June 2024
+| ''Incumbent'' 
+|[[2024 Sikkim Legislative Assembly election|2024]] 
+<small>(10th)</small>
+|}
+
+==Statistics==
+{| class="wikitable sortable" style="line-height:1.4em; text-align:center"
+! data-sort-type=number rowspan = "2" |#
+! rowspan="2" style="width:16em" |Chief Minister
+! rowspan="2" colspan=2 style="width:8em" |Party
+! colspan="2" |Term of office
+|-
+! Longest continuous term
+! Total duration of chief ministership
+|-
+! data-sort-value="1" | 1
+| [[Pawan Kumar Chamling]]
+| {{Party name with color|Sikkim Democratic Front}}
+| 24 years, 165 days
+| 24 years, 165 days
+|-
+! data-sort-value="2" |2 
+| [[Nar Bahadur Bhandari]]
+| {{Party name with color|Sikkim Janata Parishad}}/[[Sikkim Sangram Parishad|SSP]]
+| 9 years, 70 days
+| 13 years, 276 days
+|-
+! data-sort-value="3" | 3
+| [[Prem Singh Tamang]]*
+| {{Party name with color|Sikkim Krantikari Morcha}}*
+| '''{{ayd|2019|5|27}}'''*
+| '''{{ayd|2019|5|27}}'''*
+|-
+! data-sort-value="4" | 4
+| [[Kazi Lhendup Dorjee]]
+| {{Party name with color|Sikkim National Congress}}/[[Indian National Congress|INC]]
+| 4 years, 93 days
+| 4 years, 93 days
+|-
+! data-sort-value="5" | 5
+| [[Sanchaman Limboo]]
+| {{Party name with color|Sikkim Sangram Parishad}}
+| 208 days
+| 208 days
+|-
+! data-sort-value="6" | 6
+| [[B. B. Gurung|Bhim Bahadur Gurung]]
+| {{Party name with color|Indian National Congress}}
+| 14 days
+| 14 days
+|-
+|}
+
+==Timeline==
+{{#tag:timeline
+|ImageSize = width:1000 height:auto barincrement:20
+PlotArea  = top:10 bottom:50 right:300 left:15
+AlignBars = late
+
+Colors    =
+
+  id:inc    value:rgb(0,0.748,1) legend: INC
+  id:snc    value:rgb(0,0.496,1) legend: SNC
+  id:sjp    value:rgb(0,0.5,0) legend: SJP
+  id:ssp    value:rgb(0.398,0.199,0) legend: SSP
+  id:sdf    value:rgb(0.996,0.984,0.02) legend: SDF
+  id:skm    value:rgb(0.925,0.117,0.148) legend: SKM
+  id:gray1  value:gray(0.8)
+  id:gray2  value:gray(0.9)
+
+Define $today = {{#time:d/m/Y}}
+
+DateFormat = dd/mm/yyyy
+Period     = from:01/01/1974 till:$today
+TimeAxis   = orientation:horizontal
+ScaleMinor = gridcolor:gray2 unit:year increment:1 start:1974
+ScaleMajor = gridcolor:gray1 unit:year increment:5 start:1974
+
+Legend     = columns:4 left:150 top:24 columnwidth:150
+
+TextData =
+  pos:(20,27) textcolor:black fontsize:M
+  text: Political Party
+
+BarData =
+  bar:Dorjee
+  bar:Bhandari
+  bar:Gurung
+  bar:Limboo
+  bar:Chamling
+  bar:Tamang
+
+PlotData =
+  width:5 align:Left fontsize:S shift:(5,-4) anchor:till
+
+  bar:Dorjee
+ from: 16/05/1974 till: 17/08/1979 color:snc text:"[[Kazi Lhendup Dorjee]]" fontsize:10
+  bar:Bhandari
+ from: 18/12/1979 till: 11/05/1984 color:sjp
+ from: 08/03/1985 till: 17/05/1994 color:ssp text:"[[Nar Bahadur Bhandari]]" fontsize:10
+  bar:Gurung
+ from: 11/05/1984 till: 25/05/1984 color:inc text:"[[Bhim Bahadur Gurung]]" fontsize:10
+  bar:Limboo
+ from: 18/05/1994 till: 12/12/1994 color:ssp text:"[[Sanchaman Limboo]]" fontsize:10
+  bar:Chamling
+ from: 13/12/1994 till: 27/05/2019 color:sdf text:"[[Pawan Kumar Chamling]]" fontsize:10
+  bar:Tamang
+ from: 27/05/2019 till: $today color:skm text:"[[Prem Singh Tamang]]" fontsize:10
+
+}}
+
+==Notes==
+{{notelist}}
+
+==References==
+{{reflist}}
+
+==External links==
+* [http://www.worldstatesmen.org/India_states.html List on worldstatesmen.org]
+
+{{Current Indian chief ministers}}
+
+[[Category:Lists of chief ministers of Indian states|Sikkim]]
+[[Category:Chief ministers of Sikkim| ]]
+[[Category:Sikkim-related lists|Chief Ministers]]

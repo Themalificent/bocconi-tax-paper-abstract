@@ -1,0 +1,19 @@
+# Decisions, one line each
+- 2026-12-14 No new software installed (the permission check refused it): pandas/statsmodels come from the Anaconda already on this PC's Windows side, PDF text from Git's pdftotext.
+- Main evidence = annexures of Parliament answers (LS/RS), because they are official, state-wise, dated and downloadable.
+- SASCI part-wise series taken from LS Q.4865 (23.03.2026): one table family for all six years.
+- "Non-formula" is decided part by part from each year's guidelines, not as "everything outside Part-I": some later parts are also shared out by Finance Commission shares.
+- Scheme-level CSS series = Samagra Shiksha (education): the only CSS found with approved AND released central share per state, with a 2025-26 figure published after year-end (RS Q.2747, 12.08.2026).
+- SASCI parts tested against Finance Commission shares (code/formula_test.py): Part-I every year, 2022-23 Part-II, 2024-25 Part-IX and 2025-26 Part-III follow the formula; the rest is the non-formula outcome. Every part column re-adds to the total printed in the answer.
+- Alignment = the Chief Minister's party belongs to the ruling Union coalition (NDA) for most of the fiscal year; the coding is the same in FY2024-25 and FY2025-26 for every state, so no state switches at the treatment date.
+- Title and fiscal federalism framing kept; baseline ₹7 to ₹12 lakh kept; both outcomes kept.
+- Exposure split in two: the formula loss (what the state treasury pays) and filers in the band (where gainers live). One measure cannot stand for both.
+- Band ₹7.5-12 lakh used because it is the closest published one; other bands and other cut-offs give the same picture (data/results_robust.txt).
+- Loss put at ₹38,000 crore, not ₹41,000 crore: only the shareable part of income tax counts.
+- Results are included because data and code are here; the weak ones are reported as weak.
+- Secondary monthly GST panel and the "eight states" compensation story dropped: unchecked, and they do not fit in 500 words.
+- FY2025-26 school funds use the August 2026 answer, not the March 2026 interim one.
+- "Three states" described by a documented fact (no signed agreement), not by a motive.
+- Triple-difference weakness is stated in the abstract, so nobody has to discover it.
+- No challenge page or site block was worked around; blocked places are listed in call.md.
+- raw/ keeps every opened source with its link in raw/urls.tsv; the 53 MB accounts workbook was deleted as unused.
